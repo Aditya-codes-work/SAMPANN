@@ -1,0 +1,8 @@
+# Python 3.10+
+ultralytics>=8.3,<9      # pulls in torch
+numpy>=1.24
+pillow>=10
+imagehash>=4.3
+pyyaml>=6
+opencv-python-headless>=4.8
+pytest>=7                # tests only

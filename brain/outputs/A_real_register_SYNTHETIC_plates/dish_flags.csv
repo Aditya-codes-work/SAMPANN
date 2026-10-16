@@ -1,0 +1,49 @@
+dish,slot,period,avg_waste_kg,trend,suggestion,is_synthetic,visual_class,n_appearances,n_above_in_last_n,avg_share,avg_waste_index,class_median_index,any_low_sample
+Ajwaini paratha,breakfast,2026-10-16 to 2026-10-16,1.971,insufficient,Not enough history yet (1 of 3 appearances needed).,True,flatbread,1,0,0.4107,1.232,1.232,False
+Aloo beans,lunch,2026-10-15 to 2026-10-15,1.179,insufficient,Not enough history yet (1 of 3 appearances needed).,True,sabzi,1,0,0.2106,1.053,1.151,False
+Aloo bhaji,breakfast,2026-10-16 to 2026-10-16,0.928,insufficient,Not enough history yet (1 of 3 appearances needed).,True,sabzi,1,0,0.1933,0.58,0.58,False
+Aloo mutter,lunch,2026-10-14 to 2026-10-14,1.247,insufficient,Not enough history yet (1 of 3 appearances needed).,True,sabzi,1,0,0.1918,1.151,1.151,False
+Aloo paratha,breakfast,2026-10-13 to 2026-10-13,2.13,insufficient,Not enough history yet (1 of 3 appearances needed).,True,flatbread,1,1,0.6455,1.936,1.232,False
+Black chana,lunch,2026-10-16 to 2026-10-16,0.182,insufficient,Not enough history yet (1 of 3 appearances needed).,True,dal_legume,1,0,0.0379,0.227,0.89,True
+Black masoor ki dal,lunch,2026-10-13 to 2026-10-13,2.004,insufficient,Not enough history yet (1 of 3 appearances needed).,True,dal_legume,1,1,0.2637,1.582,0.89,False
+Bombay sandwich; Banana; Boiled egg; Omelette,breakfast,2026-10-14 to 2026-10-14,0.726,insufficient,Not enough history yet (1 of 3 appearances needed).,True,other,1,0,0.2593,0.778,1.094,False
+Boondi raita,lunch,2026-10-12 to 2026-10-12,0.682,insufficient,Not enough history yet (1 of 3 appearances needed).,True,curd,1,0,0.1287,0.515,0.477,False
+Chapati,dinner,2026-10-12 to 2026-10-13,0.934,insufficient,Not enough history yet (2 of 3 appearances needed).,True,flatbread,2,0,0.1338,0.669,0.737,True
+Chapati,lunch,2026-10-13 to 2026-10-16,1.304,one-off,,True,flatbread,4,1,0.2238,1.293,1.157,True
+Curd,breakfast,2026-10-12 to 2026-10-15,0.705,one-off,,True,curd,4,1,0.233,0.699,0.709,False
+Dal bukhara,dinner,2026-10-13 to 2026-10-13,3.074,insufficient,Not enough history yet (1 of 3 appearances needed).,True,dal_legume,1,1,0.4269,2.134,0.775,True
+Dal punjabi,dinner,2026-10-12 to 2026-10-12,0.797,insufficient,Not enough history yet (1 of 3 appearances needed).,True,dal_legume,1,0,0.1172,0.586,0.775,False
+Dal pyaz paratha,breakfast,2026-10-14 to 2026-10-14,1.175,insufficient,Not enough history yet (1 of 3 appearances needed).,True,flatbread,1,0,0.4195,1.258,1.232,False
+Fryums,lunch,2026-10-15 to 2026-10-15,0.86,insufficient,Not enough history yet (1 of 3 appearances needed).,True,other,1,0,0.1536,0.768,1.057,False
+Fryums; Jalebi,dinner,2026-10-12 to 2026-10-12,1.295,insufficient,Not enough history yet (1 of 3 appearances needed).,True,other,1,1,0.1904,0.952,0.612,False
+Ghiya kofta,dinner,2026-10-12 to 2026-10-12,2.959,insufficient,Not enough history yet (1 of 3 appearances needed).,True,sabzi,1,1,0.4351,2.176,0.892,False
+Green chutney; Banana; Boiled egg; Omelette,breakfast,2026-10-12 to 2026-10-12,1.13,insufficient,Not enough history yet (1 of 3 appearances needed).,True,other,1,0,0.3646,1.094,1.094,False
+Green salad,lunch,2026-10-13 to 2026-10-14,1.45,insufficient,Not enough history yet (2 of 3 appearances needed).,True,other,2,1,0.2036,1.221,1.057,False
+Jeera rice,lunch,2026-10-13 to 2026-10-13,1.357,insufficient,Not enough history yet (1 of 3 appearances needed).,True,rice,1,0,0.1785,1.071,1.071,False
+Kadhai paneer,dinner,2026-10-15 to 2026-10-15,0.824,insufficient,Not enough history yet (1 of 3 appearances needed).,True,sabzi,1,0,0.1194,0.597,0.892,True
+Kadhai soya,dinner,2026-10-13 to 2026-10-13,1.285,insufficient,Not enough history yet (1 of 3 appearances needed).,True,sabzi,1,0,0.1785,0.892,0.892,True
+Macaroni; Boiled egg; Bhurji; Cut fruit,breakfast,2026-10-15 to 2026-10-15,1.319,insufficient,Not enough history yet (1 of 3 appearances needed).,True,other,1,0,0.4253,1.276,1.094,False
+Mint and cucumber raita,lunch,2026-10-14 to 2026-10-14,0.475,insufficient,Not enough history yet (1 of 3 appearances needed).,True,curd,1,0,0.0731,0.439,0.477,False
+Mix dal,dinner,2026-10-15 to 2026-10-15,1.069,insufficient,Not enough history yet (1 of 3 appearances needed).,True,dal_legume,1,0,0.1549,0.775,0.775,True
+Mix veg paratha,breakfast,2026-10-15 to 2026-10-15,1.183,insufficient,Not enough history yet (1 of 3 appearances needed).,True,flatbread,1,0,0.3816,1.145,1.232,False
+Mix veg raita,lunch,2026-10-16 to 2026-10-16,0.775,insufficient,Not enough history yet (1 of 3 appearances needed).,True,curd,1,1,0.1615,0.969,0.477,True
+Mutter paneer,lunch,2026-10-13 to 2026-10-13,0.973,insufficient,Not enough history yet (1 of 3 appearances needed).,True,sabzi,1,0,0.1281,0.769,1.151,False
+Naan,dinner,2026-10-15 to 2026-10-15,2.776,insufficient,Not enough history yet (1 of 3 appearances needed).,True,flatbread,1,1,0.4024,2.012,0.737,True
+OTC raita,lunch,2026-10-13 to 2026-10-13,0.47,insufficient,Not enough history yet (1 of 3 appearances needed).,True,curd,1,0,0.0618,0.371,0.477,False
+Paneer paratha,breakfast,2026-10-12 to 2026-10-12,1.102,insufficient,Not enough history yet (1 of 3 appearances needed).,True,flatbread,1,0,0.3556,1.067,1.232,False
+Pav bhaji,lunch,2026-10-12 to 2026-10-12,1.702,insufficient,Not enough history yet (1 of 3 appearances needed).,True,sabzi,1,0,0.3212,1.285,1.151,False
+Pav; Green chutney; Laccha onion,lunch,2026-10-12 to 2026-10-12,1.51,insufficient,Not enough history yet (1 of 3 appearances needed).,True,other,1,0,0.2849,1.14,1.057,False
+Peanut poha; Cut fruit; Boiled egg; Bhurji,breakfast,2026-10-13 to 2026-10-13,0.715,insufficient,Not enough history yet (1 of 3 appearances needed).,True,other,1,0,0.2166,0.65,1.094,False
+Plain rice,dinner,2026-10-15 to 2026-10-15,1.386,insufficient,Not enough history yet (1 of 3 appearances needed).,True,rice,1,0,0.2009,1.004,0.879,True
+Plain rice,lunch,2026-10-12 to 2026-10-15,1.422,insufficient,Not enough history yet (2 of 3 appearances needed).,True,rice,2,0,0.2609,1.172,1.071,False
+Punjabi kadhi pakoda,lunch,2026-10-15 to 2026-10-15,1.022,insufficient,Not enough history yet (1 of 3 appearances needed).,True,dal_legume,1,0,0.1826,0.913,0.89,False
+Rajma raseela,lunch,2026-10-14 to 2026-10-14,0.938,insufficient,Not enough history yet (1 of 3 appearances needed).,True,dal_legume,1,0,0.1444,0.866,0.89,False
+Salad (name unclear),lunch,2026-10-16 to 2026-10-16,0.485,insufficient,Not enough history yet (1 of 3 appearances needed).,True,other,1,0,0.1011,0.607,1.057,True
+Sirka onion; Fruit custard; Egg curry,dinner,2026-10-15 to 2026-10-15,0.844,insufficient,Not enough history yet (1 of 3 appearances needed).,True,other,1,0,0.1224,0.612,0.612,True
+Steam rice,dinner,2026-10-12 to 2026-10-12,0.747,insufficient,Not enough history yet (1 of 3 appearances needed).,True,rice,1,0,0.1098,0.549,0.879,False
+Steam rice,lunch,2026-10-14 to 2026-10-14,1.254,insufficient,Not enough history yet (1 of 3 appearances needed).,True,rice,1,0,0.193,1.158,1.071,False
+Steamed rice,lunch,2026-10-16 to 2026-10-16,0.518,insufficient,Not enough history yet (1 of 3 appearances needed).,True,rice,1,0,0.108,0.648,1.071,True
+Tossed salad; Suji halwa,dinner,2026-10-13 to 2026-10-13,0.71,insufficient,Not enough history yet (1 of 3 appearances needed).,True,other,1,0,0.0986,0.493,0.612,True
+Veg pulao,dinner,2026-10-13 to 2026-10-13,1.266,insufficient,Not enough history yet (1 of 3 appearances needed).,True,rice,1,0,0.1758,0.879,0.879,True
+Veg soya keema,lunch,2026-10-16 to 2026-10-16,1.208,insufficient,Not enough history yet (1 of 3 appearances needed).,True,sabzi,1,1,0.2517,1.51,1.151,True
+Vermicelli; Banana,breakfast,2026-10-16 to 2026-10-16,1.901,insufficient,Not enough history yet (1 of 3 appearances needed).,True,other,1,0,0.3961,1.188,1.094,False

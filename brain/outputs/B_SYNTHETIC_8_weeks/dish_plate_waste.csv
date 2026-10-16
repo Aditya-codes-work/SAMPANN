@@ -1,0 +1,733 @@
+date,meal,dish,visual_class,est_plate_waste_kg,method,n_plates,scale_ref,low_sample,is_synthetic,share,is_special
+2026-08-03,breakfast,Paneer paratha,flatbread,2.081,area_share,9,image,True,True,0.5337,False
+2026-08-03,breakfast,Cornflakes; Green chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,1.819,area_share,9,image,True,True,0.4663,False
+2026-08-03,dinner,Dal punjabi,dal_legume,1.011,area_share,23,image,False,True,0.1136,False
+2026-08-03,dinner,Chapati,flatbread,1.221,area_share,23,image,False,True,0.1372,False
+2026-08-03,dinner,Fryums; Jalebi,other,0.594,area_share,23,image,False,True,0.0668,False
+2026-08-03,dinner,Steam rice,rice,1.741,area_share,23,image,False,True,0.1956,False
+2026-08-03,dinner,Ghiya kofta,sabzi,4.333,area_share,23,image,False,True,0.4868,False
+2026-08-03,lunch,Pav; Green chutney; Laccha onion,other,0.992,area_share,18,image,False,True,0.1907,False
+2026-08-03,lunch,Veg biryani,rice,1.561,area_share,18,image,False,True,0.3002,False
+2026-08-03,lunch,Pav bhaji,sabzi,2.647,area_share,18,image,False,True,0.509,False
+2026-08-04,breakfast,Plain curd,curd,1.099,area_share,18,image,False,True,0.2443,False
+2026-08-04,breakfast,Aloo paratha,flatbread,2.072,area_share,18,image,False,True,0.4605,False
+2026-08-04,breakfast,Peanut poha; Atta bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,1.329,area_share,18,image,False,True,0.2952,False
+2026-08-04,dinner,Dal bukhara,dal_legume,3.269,area_share,9,image,True,True,0.4418,False
+2026-08-04,dinner,Chapati,flatbread,1.433,area_share,9,image,True,True,0.1937,False
+2026-08-04,dinner,Tossed salad; Suji halwa,other,0.763,area_share,9,image,True,True,0.1031,False
+2026-08-04,dinner,Veg pulao,rice,0.968,area_share,9,image,True,True,0.1308,False
+2026-08-04,dinner,Kadhai soya,sabzi,0.967,area_share,9,image,True,True,0.1306,False
+2026-08-04,lunch,OTC raita,curd,0.154,area_share,11,image,False,True,0.026,False
+2026-08-04,lunch,Black masoor ki dal,dal_legume,0.588,area_share,11,image,False,True,0.0996,False
+2026-08-04,lunch,Chapati,flatbread,1.591,area_share,11,image,False,True,0.2696,False
+2026-08-04,lunch,Green salad,other,0.844,area_share,11,image,False,True,0.143,False
+2026-08-04,lunch,Jeera rice,rice,1.667,area_share,11,image,False,True,0.2826,False
+2026-08-04,lunch,Mutter paneer,sabzi,1.057,area_share,11,image,False,True,0.1792,False
+2026-08-05,breakfast,Curd,curd,0.541,area_share,15,image,False,True,0.164,False
+2026-08-05,breakfast,Dal pyaz paratha,flatbread,1.178,area_share,15,image,False,True,0.357,False
+2026-08-05,breakfast,Bombay sandwich; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Whole fruit,other,1.581,area_share,15,image,False,True,0.479,False
+2026-08-05,dinner,Chana dal,dal_legume,1.912,area_share,15,image,False,True,0.2583,False
+2026-08-05,dinner,Chapati,flatbread,1.055,area_share,15,image,False,True,0.1425,False
+2026-08-05,dinner,Green salad; Besan barfi,other,1.443,area_share,15,image,False,True,0.195,False
+2026-08-05,dinner,Masala pulao,rice,1.582,area_share,15,image,False,True,0.2138,False
+2026-08-05,dinner,Veg kohlapuri,sabzi,1.409,area_share,15,image,False,True,0.1903,False
+2026-08-05,lunch,Mint and cucumber raita,curd,1.156,area_share,6,image,True,True,0.2101,False
+2026-08-05,lunch,Rajma raseela,dal_legume,0.934,area_share,6,image,True,True,0.1699,False
+2026-08-05,lunch,Chapati,flatbread,0.315,area_share,6,image,True,True,0.0573,False
+2026-08-05,lunch,Green salad,other,1.669,area_share,6,image,True,True,0.3034,False
+2026-08-05,lunch,Plain rice,rice,0.925,area_share,6,image,True,True,0.1682,False
+2026-08-05,lunch,Aloo mutter,sabzi,0.501,area_share,6,image,True,True,0.0912,False
+2026-08-06,breakfast,Curd,curd,1.202,area_share,19,image,False,True,0.2732,False
+2026-08-06,breakfast,Mix veg paratha,flatbread,1.711,area_share,19,image,False,True,0.3888,False
+2026-08-06,breakfast,Macaroni; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,1.488,area_share,19,image,False,True,0.3381,False
+2026-08-06,dinner,Mix dal,dal_legume,1.602,area_share,16,image,False,True,0.2289,False
+2026-08-06,dinner,Tandoori roti,flatbread,1.123,area_share,16,image,False,True,0.1604,False
+2026-08-06,dinner,Sirka onion; Egg curry; Fruit custard,other,1.721,area_share,16,image,False,True,0.2459,False
+2026-08-06,dinner,Steam rice,rice,1.182,area_share,16,image,False,True,0.1689,False
+2026-08-06,dinner,Kadhai paneer,sabzi,1.371,area_share,16,image,False,True,0.1958,False
+2026-08-06,lunch,Punjabi kadhi pakoda,dal_legume,0.785,area_share,16,image,False,True,0.1378,False
+2026-08-06,lunch,Chapati,flatbread,1.207,area_share,16,image,False,True,0.2118,False
+2026-08-06,lunch,Fryums,other,1.105,area_share,16,image,False,True,0.1939,False
+2026-08-06,lunch,Plain rice,rice,1.15,area_share,16,image,False,True,0.2018,False
+2026-08-06,lunch,Aloo beans,sabzi,1.452,area_share,16,image,False,True,0.2547,False
+2026-08-07,breakfast,Ajwaini paratha,flatbread,2.667,area_share,10,image,False,True,0.6349,False
+2026-08-07,breakfast,Vermicelli; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,0.973,area_share,10,image,False,True,0.2317,False
+2026-08-07,breakfast,Aloo bhaji,sabzi,0.56,area_share,10,image,False,True,0.1333,False
+2026-08-07,dinner,Black masoor dal,dal_legume,0.515,area_share,15,image,False,True,0.0696,False
+2026-08-07,dinner,Chapati,flatbread,2.678,area_share,15,image,False,True,0.3619,False
+2026-08-07,dinner,Sprout salad; Ice cream,other,1.387,area_share,15,image,False,True,0.1874,False
+2026-08-07,dinner,Mint and onion pulao,rice,1.39,area_share,15,image,False,True,0.1878,False
+2026-08-07,dinner,Malai kofta,sabzi,1.43,area_share,15,image,False,True,0.1933,False
+2026-08-07,lunch,Mix veg raita,curd,0.621,area_share,21,image,False,True,0.0862,False
+2026-08-07,lunch,Black chana,dal_legume,1.334,area_share,21,image,False,True,0.1853,False
+2026-08-07,lunch,Chapati,flatbread,0.76,area_share,21,image,False,True,0.1055,False
+2026-08-07,lunch,Green salad,other,1.397,area_share,21,image,False,True,0.1941,False
+2026-08-07,lunch,Steamed rice,rice,1.494,area_share,21,image,False,True,0.2075,False
+2026-08-07,lunch,Veg soya keema,sabzi,1.594,area_share,21,image,False,True,0.2213,False
+2026-08-08,breakfast,Curd,curd,0.968,area_share,12,image,False,True,0.2199,False
+2026-08-08,breakfast,Aloo pyaz paratha,flatbread,1.621,area_share,12,image,False,True,0.3685,False
+2026-08-08,breakfast,Bread pakoda; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette,other,1.811,area_share,12,image,False,True,0.4116,False
+2026-08-08,dinner,Dal panchratan mix,dal_legume,1.466,area_share,24,image,False,True,0.1904,False
+2026-08-08,dinner,Chapati,flatbread,1.362,area_share,24,image,False,True,0.1769,False
+2026-08-08,dinner,Three bean salad; Rice kheer,other,1.367,area_share,24,image,False,True,0.1776,False
+2026-08-08,dinner,Jeera rice,rice,1.95,area_share,24,image,False,True,0.2533,False
+2026-08-08,dinner,Mix veg handi,sabzi,1.554,area_share,24,image,False,True,0.2018,False
+2026-08-08,lunch,OTC raita,curd,0.441,area_share,22,image,False,True,0.0774,False
+2026-08-08,lunch,Rajma masala,dal_legume,1.133,area_share,22,image,False,True,0.1987,False
+2026-08-08,lunch,Chapati,flatbread,0.675,area_share,22,image,False,True,0.1185,False
+2026-08-08,lunch,Green salad,other,1.181,area_share,22,image,False,True,0.2071,False
+2026-08-08,lunch,Plain rice,rice,0.996,area_share,22,image,False,True,0.1747,False
+2026-08-08,lunch,Aloo beans,sabzi,1.274,area_share,22,image,False,True,0.2236,False
+2026-08-09,breakfast,Sambhar,dal_legume,1.194,area_share,17,image,False,True,0.3316,False
+2026-08-09,breakfast,Uttapam,flatbread,1.075,area_share,17,image,False,True,0.2985,False
+2026-08-09,breakfast,Veg upma; Coconut chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji,other,1.331,area_share,17,image,False,True,0.3698,False
+2026-08-09,dinner,Dal makhani,dal_legume,2.255,area_share,10,image,False,True,0.3268,False
+2026-08-09,dinner,Chapati,flatbread,1.134,area_share,10,image,False,True,0.1644,False
+2026-08-09,dinner,White sauce pasta; Green salad; Gulab jamun,other,1.333,area_share,10,image,False,True,0.1932,False
+2026-08-09,dinner,Veg fried rice,rice,2.178,area_share,10,image,False,True,0.3156,False
+2026-08-09,lunch,Chole,dal_legume,1.242,area_share,17,image,False,True,0.2218,False
+2026-08-09,lunch,Bhature,flatbread,1.685,area_share,17,image,False,True,0.3009,False
+2026-08-09,lunch,Laccha onion; Green chutney,other,1.508,area_share,17,image,False,True,0.2692,False
+2026-08-09,lunch,Steamed rice,rice,1.165,area_share,17,image,False,True,0.2081,False
+2026-08-10,breakfast,Paneer paratha,flatbread,2.797,area_share,20,image,False,True,0.6358,False
+2026-08-10,breakfast,Cornflakes; Green chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,1.603,area_share,20,image,False,True,0.3642,False
+2026-08-10,dinner,Dal punjabi,dal_legume,0.818,area_share,13,image,False,True,0.1121,False
+2026-08-10,dinner,Chapati,flatbread,1.29,area_share,13,image,False,True,0.1767,False
+2026-08-10,dinner,Fryums; Jalebi,other,0.654,area_share,13,image,False,True,0.0896,False
+2026-08-10,dinner,Steam rice,rice,0.509,area_share,13,image,False,True,0.0698,False
+2026-08-10,dinner,Ghiya kofta,sabzi,4.028,area_share,13,image,False,True,0.5518,False
+2026-08-10,lunch,Boondi raita,curd,2.263,area_share,16,image,False,True,0.328,False
+2026-08-10,lunch,Kulche,flatbread,0.713,area_share,16,image,False,True,0.1033,False
+2026-08-10,lunch,Laccha onion,other,1.351,area_share,16,image,False,True,0.1958,False
+2026-08-10,lunch,Plain rice,rice,1.201,area_share,16,image,False,True,0.174,False
+2026-08-10,lunch,Kulche chole,sabzi,1.372,area_share,16,image,False,True,0.1988,False
+2026-08-11,breakfast,Plain curd,curd,1.609,area_share,13,image,False,True,0.383,False
+2026-08-11,breakfast,Aloo paratha,flatbread,1.173,area_share,13,image,False,True,0.2793,False
+2026-08-11,breakfast,Peanut poha; Atta bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,1.418,area_share,13,image,False,True,0.3377,False
+2026-08-11,dinner,Dal bukhara,dal_legume,2.324,area_share,6,image,True,True,0.3417,False
+2026-08-11,dinner,Chapati,flatbread,1.472,area_share,6,image,True,True,0.2165,False
+2026-08-11,dinner,Tossed salad; Brownie,other,0.347,area_share,6,image,True,True,0.0511,False
+2026-08-11,dinner,Veg pulao,rice,1.498,area_share,6,image,True,True,0.2202,False
+2026-08-11,dinner,Kadhai soya,sabzi,1.159,area_share,6,image,True,True,0.1705,False
+2026-08-11,lunch,OTC raita,curd,0.601,area_share,14,image,False,True,0.1156,False
+2026-08-11,lunch,Black masoor ki dal,dal_legume,1.065,area_share,14,image,False,True,0.2048,False
+2026-08-11,lunch,Chapati,flatbread,0.875,area_share,14,image,False,True,0.1683,False
+2026-08-11,lunch,Green salad,other,0.757,area_share,14,image,False,True,0.1457,False
+2026-08-11,lunch,Jeera rice,rice,1.433,area_share,14,image,False,True,0.2755,False
+2026-08-11,lunch,Mutter paneer,sabzi,0.469,area_share,14,image,False,True,0.0901,False
+2026-08-12,breakfast,Curd,curd,0.528,area_share,20,image,False,True,0.1426,False
+2026-08-12,breakfast,Dal pyaz paratha,flatbread,1.531,area_share,20,image,False,True,0.4139,False
+2026-08-12,breakfast,Bombay sandwich; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Whole fruit,other,1.641,area_share,20,image,False,True,0.4435,False
+2026-08-12,dinner,Chana dal,dal_legume,2.178,area_share,13,image,False,True,0.2943,False
+2026-08-12,dinner,Chapati,flatbread,1.652,area_share,13,image,False,True,0.2232,False
+2026-08-12,dinner,Green salad; Coconut barfi,other,1.281,area_share,13,image,False,True,0.1731,False
+2026-08-12,dinner,Masala pulao,rice,1.298,area_share,13,image,False,True,0.1754,False
+2026-08-12,dinner,Veg kohlapuri,sabzi,0.991,area_share,13,image,False,True,0.1339,False
+2026-08-12,lunch,Mint and cucumber raita,curd,0.828,area_share,18,image,False,True,0.1255,False
+2026-08-12,lunch,Rajma raseela,dal_legume,0.819,area_share,18,image,False,True,0.124,False
+2026-08-12,lunch,Chapati,flatbread,1.346,area_share,18,image,False,True,0.204,False
+2026-08-12,lunch,Green salad,other,0.959,area_share,18,image,False,True,0.1453,False
+2026-08-12,lunch,Plain rice,rice,1.326,area_share,18,image,False,True,0.2008,False
+2026-08-12,lunch,Aloo mutter,sabzi,1.322,area_share,18,image,False,True,0.2003,False
+2026-08-13,breakfast,Curd,curd,0.55,area_share,19,image,False,True,0.1249,False
+2026-08-13,breakfast,Mix veg paratha,flatbread,1.766,area_share,19,image,False,True,0.4013,False
+2026-08-13,breakfast,Macaroni; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,2.085,area_share,19,image,False,True,0.4738,False
+2026-08-13,dinner,Dahi bhalla,curd,0.298,area_share,6,image,True,True,0.036,False
+2026-08-13,dinner,Mix dal,dal_legume,0.987,area_share,6,image,True,True,0.1189,False
+2026-08-13,dinner,Naan,flatbread,3.78,area_share,6,image,True,True,0.4555,False
+2026-08-13,dinner,Sirka onion; Fruit custard,other,0.658,area_share,6,image,True,True,0.0793,False
+2026-08-13,dinner,Steam rice,rice,2.033,area_share,6,image,True,True,0.245,False
+2026-08-13,dinner,Kadhai paneer,sabzi,0.543,area_share,6,image,True,True,0.0655,False
+2026-08-13,lunch,Punjabi kadhi pakoda,dal_legume,1.588,area_share,14,image,False,True,0.2646,False
+2026-08-13,lunch,Chapati,flatbread,1.218,area_share,14,image,False,True,0.203,False
+2026-08-13,lunch,Fryums,other,0.83,area_share,14,image,False,True,0.1384,False
+2026-08-13,lunch,Plain rice,rice,1.783,area_share,14,image,False,True,0.2972,False
+2026-08-13,lunch,Aloo beans,sabzi,0.581,area_share,14,image,False,True,0.0968,False
+2026-08-14,breakfast,Ajwaini paratha,flatbread,1.707,area_share,22,image,False,True,0.3794,False
+2026-08-14,breakfast,Vermicelli; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,1.113,area_share,22,image,False,True,0.2474,False
+2026-08-14,breakfast,Aloo bhaji,sabzi,1.679,area_share,22,image,False,True,0.3732,False
+2026-08-14,dinner,Black masoor dal,dal_legume,2.068,area_share,23,image,False,True,0.2794,False
+2026-08-14,dinner,Chapati,flatbread,1.362,area_share,23,image,False,True,0.184,False
+2026-08-14,dinner,Sprout salad; Ice cream,other,1.265,area_share,23,image,False,True,0.1709,False
+2026-08-14,dinner,Mint and onion pulao,rice,0.992,area_share,23,image,False,True,0.134,False
+2026-08-14,dinner,Malai kofta,sabzi,1.714,area_share,23,image,False,True,0.2316,False
+2026-08-14,lunch,Mix veg raita,curd,1.379,area_share,6,image,True,True,0.2463,False
+2026-08-14,lunch,Black chana,dal_legume,0.646,area_share,6,image,True,True,0.1154,False
+2026-08-14,lunch,Chapati,flatbread,1.449,area_share,6,image,True,True,0.2588,False
+2026-08-14,lunch,Green salad,other,0.729,area_share,6,image,True,True,0.1302,False
+2026-08-14,lunch,Steamed rice,rice,0.482,area_share,6,image,True,True,0.0862,False
+2026-08-14,lunch,Veg soya keema,sabzi,0.914,area_share,6,image,True,True,0.1632,False
+2026-08-15,breakfast,Curd,curd,1.519,area_share,20,image,False,True,0.3533,False
+2026-08-15,breakfast,Aloo pyaz paratha,flatbread,1.717,area_share,20,image,False,True,0.3994,False
+2026-08-15,breakfast,Veg cutlet; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette,other,1.063,area_share,20,image,False,True,0.2473,False
+2026-08-15,dinner,Dal panchratan mix,dal_legume,0.768,area_share,12,image,False,True,0.0903,False
+2026-08-15,dinner,Chapati,flatbread,1.689,area_share,12,image,False,True,0.1987,False
+2026-08-15,dinner,Three bean salad; Seviyan kheer,other,1.882,area_share,12,image,False,True,0.2214,False
+2026-08-15,dinner,Jeera rice,rice,2.031,area_share,12,image,False,True,0.2389,False
+2026-08-15,dinner,Mix veg handi,sabzi,2.13,area_share,12,image,False,True,0.2506,False
+2026-08-15,lunch,OTC raita,curd,0.0,area_share,6,image,True,True,0.0,False
+2026-08-15,lunch,Rajma masala,dal_legume,0.724,area_share,6,image,True,True,0.1228,False
+2026-08-15,lunch,Chapati,flatbread,1.724,area_share,6,image,True,True,0.2922,False
+2026-08-15,lunch,Green salad,other,1.476,area_share,6,image,True,True,0.2501,False
+2026-08-15,lunch,Plain rice,rice,0.808,area_share,6,image,True,True,0.1369,False
+2026-08-15,lunch,Aloo beans,sabzi,1.168,area_share,6,image,True,True,0.198,False
+2026-08-16,breakfast,Sambhar,dal_legume,1.264,area_share,24,image,False,True,0.351,False
+2026-08-16,breakfast,Uttapam,flatbread,0.986,area_share,24,image,False,True,0.2738,False
+2026-08-16,breakfast,Veg upma; Coconut chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji,other,1.351,area_share,24,image,False,True,0.3752,False
+2026-08-16,dinner,Dal makhani,dal_legume,2.335,area_share,12,image,False,True,0.3198,False
+2026-08-16,dinner,Chapati,flatbread,1.622,area_share,12,image,False,True,0.2223,False
+2026-08-16,dinner,Red sauce pasta; Green salad; Gulab jamun,other,1.915,area_share,12,image,False,True,0.2624,False
+2026-08-16,dinner,Veg fried rice,rice,1.427,area_share,12,image,False,True,0.1955,False
+2026-08-16,lunch,Poori,flatbread,0.735,area_share,19,image,False,True,0.15,False
+2026-08-16,lunch,Laccha onion; Green chutney,other,1.324,area_share,19,image,False,True,0.2703,False
+2026-08-16,lunch,Steamed rice,rice,1.211,area_share,19,image,False,True,0.2472,False
+2026-08-16,lunch,Aloo bhaji,sabzi,1.629,area_share,19,image,False,True,0.3325,False
+2026-08-17,breakfast,Paneer paratha,flatbread,1.317,area_share,17,image,False,True,0.4704,False
+2026-08-17,breakfast,Cornflakes; Green chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,1.483,area_share,17,image,False,True,0.5296,False
+2026-08-17,dinner,Dal punjabi,dal_legume,1.229,area_share,17,image,False,True,0.1397,False
+2026-08-17,dinner,Chapati,flatbread,1.364,area_share,17,image,False,True,0.155,False
+2026-08-17,dinner,Fryums; Jalebi,other,0.956,area_share,17,image,False,True,0.1086,False
+2026-08-17,dinner,Steam rice,rice,1.271,area_share,17,image,False,True,0.1444,False
+2026-08-17,dinner,Ghiya kofta,sabzi,3.98,area_share,17,image,False,True,0.4523,False
+2026-08-17,lunch,Pav; Green chutney; Laccha onion,other,1.701,area_share,16,image,False,True,0.2882,False
+2026-08-17,lunch,Veg biryani,rice,2.02,area_share,16,image,False,True,0.3424,False
+2026-08-17,lunch,Pav bhaji,sabzi,2.179,area_share,16,image,False,True,0.3693,False
+2026-08-18,breakfast,Plain curd,curd,0.358,area_share,12,image,False,True,0.0968,False
+2026-08-18,breakfast,Aloo paratha,flatbread,2.244,area_share,12,image,False,True,0.6065,False
+2026-08-18,breakfast,Peanut poha; Atta bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,1.098,area_share,12,image,False,True,0.2967,False
+2026-08-18,dinner,Dal bukhara,dal_legume,3.128,area_share,12,image,False,True,0.3515,False
+2026-08-18,dinner,Chapati,flatbread,1.473,area_share,12,image,False,True,0.1655,False
+2026-08-18,dinner,Tossed salad; Suji halwa,other,2.128,area_share,12,image,False,True,0.2391,False
+2026-08-18,dinner,Veg pulao,rice,1.328,area_share,12,image,False,True,0.1492,False
+2026-08-18,dinner,Kadhai soya,sabzi,0.843,area_share,12,image,False,True,0.0947,False
+2026-08-18,lunch,OTC raita,curd,0.366,area_share,13,image,False,True,0.0581,False
+2026-08-18,lunch,Black masoor ki dal,dal_legume,0.854,area_share,13,image,False,True,0.1355,False
+2026-08-18,lunch,Chapati,flatbread,1.309,area_share,13,image,False,True,0.2077,False
+2026-08-18,lunch,Green salad,other,1.391,area_share,13,image,False,True,0.2207,False
+2026-08-18,lunch,Jeera rice,rice,1.356,area_share,13,image,False,True,0.2152,False
+2026-08-18,lunch,Mutter paneer,sabzi,1.025,area_share,13,image,False,True,0.1627,False
+2026-08-19,breakfast,Curd,curd,0.958,area_share,19,image,False,True,0.3194,False
+2026-08-19,breakfast,Dal pyaz paratha,flatbread,1.093,area_share,19,image,False,True,0.3643,False
+2026-08-19,breakfast,Bombay sandwich; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Whole fruit,other,0.949,area_share,19,image,False,True,0.3163,False
+2026-08-19,dinner,Chana dal,dal_legume,1.029,area_share,13,image,False,True,0.1492,False
+2026-08-19,dinner,Chapati,flatbread,1.411,area_share,13,image,False,True,0.2045,False
+2026-08-19,dinner,Green salad; Besan barfi,other,1.061,area_share,13,image,False,True,0.1538,False
+2026-08-19,dinner,Masala pulao,rice,1.545,area_share,13,image,False,True,0.2239,False
+2026-08-19,dinner,Veg kohlapuri,sabzi,1.854,area_share,13,image,False,True,0.2687,False
+2026-08-19,lunch,Mint and cucumber raita,curd,0.838,area_share,8,image,True,True,0.142,False
+2026-08-19,lunch,Rajma raseela,dal_legume,0.897,area_share,8,image,True,True,0.152,False
+2026-08-19,lunch,Chapati,flatbread,1.756,area_share,8,image,True,True,0.2976,False
+2026-08-19,lunch,Green salad,other,0.504,area_share,8,image,True,True,0.0855,False
+2026-08-19,lunch,Plain rice,rice,0.894,area_share,8,image,True,True,0.1516,False
+2026-08-19,lunch,Aloo mutter,sabzi,1.011,area_share,8,image,True,True,0.1713,False
+2026-08-20,breakfast,Curd,curd,0.868,area_share,8,image,True,True,0.2893,False
+2026-08-20,breakfast,Mix veg paratha,flatbread,1.16,area_share,8,image,True,True,0.3866,False
+2026-08-20,breakfast,Macaroni; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,0.972,area_share,8,image,True,True,0.3241,False
+2026-08-20,dinner,Mix dal,dal_legume,1.171,area_share,12,image,False,True,0.1411,False
+2026-08-20,dinner,Tandoori roti,flatbread,2.106,area_share,12,image,False,True,0.2537,False
+2026-08-20,dinner,Sirka onion; Egg curry; Fruit custard,other,0.971,area_share,12,image,False,True,0.117,False
+2026-08-20,dinner,Steam rice,rice,1.469,area_share,12,image,False,True,0.1769,False
+2026-08-20,dinner,Kadhai paneer,sabzi,2.583,area_share,12,image,False,True,0.3113,False
+2026-08-20,lunch,Punjabi kadhi pakoda,dal_legume,1.363,area_share,20,image,False,True,0.235,False
+2026-08-20,lunch,Chapati,flatbread,0.689,area_share,20,image,False,True,0.1188,False
+2026-08-20,lunch,Fryums,other,1.487,area_share,20,image,False,True,0.2564,False
+2026-08-20,lunch,Plain rice,rice,1.391,area_share,20,image,False,True,0.2398,False
+2026-08-20,lunch,Aloo beans,sabzi,0.87,area_share,20,image,False,True,0.15,False
+2026-08-21,breakfast,Ajwaini paratha,flatbread,1.203,area_share,10,image,False,True,0.4147,False
+2026-08-21,breakfast,Vermicelli; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,0.357,area_share,10,image,False,True,0.123,False
+2026-08-21,breakfast,Aloo bhaji,sabzi,1.341,area_share,10,image,False,True,0.4623,False
+2026-08-21,dinner,Black masoor dal,dal_legume,1.707,area_share,5,image,True,True,0.2134,False
+2026-08-21,dinner,Chapati,flatbread,1.988,area_share,5,image,True,True,0.2484,False
+2026-08-21,dinner,Sprout salad; Ice cream,other,1.206,area_share,5,image,True,True,0.1508,False
+2026-08-21,dinner,Mint and onion pulao,rice,0.144,area_share,5,image,True,True,0.0179,False
+2026-08-21,dinner,Malai kofta,sabzi,2.955,area_share,5,image,True,True,0.3694,False
+2026-08-21,lunch,Mix veg raita,curd,0.554,area_share,14,image,False,True,0.1131,False
+2026-08-21,lunch,Black chana,dal_legume,1.014,area_share,14,image,False,True,0.207,False
+2026-08-21,lunch,Chapati,flatbread,0.666,area_share,14,image,False,True,0.136,False
+2026-08-21,lunch,Green salad,other,0.9,area_share,14,image,False,True,0.1837,False
+2026-08-21,lunch,Steamed rice,rice,0.98,area_share,14,image,False,True,0.1999,False
+2026-08-21,lunch,Veg soya keema,sabzi,0.786,area_share,14,image,False,True,0.1603,False
+2026-08-22,breakfast,Curd,curd,0.966,area_share,9,image,True,True,0.2476,False
+2026-08-22,breakfast,Aloo pyaz paratha,flatbread,1.439,area_share,9,image,True,True,0.3689,False
+2026-08-22,breakfast,Bread pakoda; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette,other,1.495,area_share,9,image,True,True,0.3834,False
+2026-08-22,dinner,Dal panchratan mix,dal_legume,0.71,area_share,7,image,True,True,0.1028,False
+2026-08-22,dinner,Chapati,flatbread,1.57,area_share,7,image,True,True,0.2275,False
+2026-08-22,dinner,Three bean salad; Rice kheer,other,0.747,area_share,7,image,True,True,0.1083,False
+2026-08-22,dinner,Jeera rice,rice,1.671,area_share,7,image,True,True,0.2422,False
+2026-08-22,dinner,Mix veg handi,sabzi,2.203,area_share,7,image,True,True,0.3192,False
+2026-08-22,lunch,OTC raita,curd,1.382,area_share,21,image,False,True,0.2032,False
+2026-08-22,lunch,Rajma masala,dal_legume,0.741,area_share,21,image,False,True,0.1089,False
+2026-08-22,lunch,Chapati,flatbread,1.306,area_share,21,image,False,True,0.192,False
+2026-08-22,lunch,Green salad,other,1.514,area_share,21,image,False,True,0.2227,False
+2026-08-22,lunch,Plain rice,rice,0.967,area_share,21,image,False,True,0.1422,False
+2026-08-22,lunch,Aloo beans,sabzi,0.891,area_share,21,image,False,True,0.131,False
+2026-08-23,breakfast,Sambhar,dal_legume,1.132,area_share,18,image,False,True,0.2902,False
+2026-08-23,breakfast,Uttapam,flatbread,1.735,area_share,18,image,False,True,0.4448,False
+2026-08-23,breakfast,Veg upma; Coconut chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji,other,1.033,area_share,18,image,False,True,0.265,False
+2026-08-23,dinner,Dal makhani,dal_legume,1.834,area_share,14,image,False,True,0.2133,False
+2026-08-23,dinner,Chapati,flatbread,2.418,area_share,14,image,False,True,0.2811,False
+2026-08-23,dinner,White sauce pasta; Green salad; Gulab jamun,other,1.976,area_share,14,image,False,True,0.2298,False
+2026-08-23,dinner,Veg fried rice,rice,2.372,area_share,14,image,False,True,0.2758,False
+2026-08-23,lunch,Chole,dal_legume,0.737,area_share,9,image,True,True,0.1152,False
+2026-08-23,lunch,Bhature,flatbread,1.497,area_share,9,image,True,True,0.2339,False
+2026-08-23,lunch,Laccha onion; Green chutney,other,1.869,area_share,9,image,True,True,0.292,False
+2026-08-23,lunch,Steamed rice,rice,2.298,area_share,9,image,True,True,0.359,False
+2026-08-24,breakfast,Paneer paratha,flatbread,1.294,area_share,10,image,False,True,0.3921,False
+2026-08-24,breakfast,Cornflakes; Green chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,2.006,area_share,10,image,False,True,0.6079,False
+2026-08-24,dinner,Dal punjabi,dal_legume,0.723,area_share,16,image,False,True,0.0893,False
+2026-08-24,dinner,Chapati,flatbread,1.042,area_share,16,image,False,True,0.1286,False
+2026-08-24,dinner,Fryums; Jalebi,other,1.579,area_share,16,image,False,True,0.1949,False
+2026-08-24,dinner,Steam rice,rice,0.899,area_share,16,image,False,True,0.111,False
+2026-08-24,dinner,Ghiya kofta,sabzi,3.857,area_share,16,image,False,True,0.4762,False
+2026-08-24,lunch,Boondi raita,curd,1.006,area_share,8,image,True,True,0.1548,False
+2026-08-24,lunch,Kulche,flatbread,0.881,area_share,8,image,True,True,0.1356,False
+2026-08-24,lunch,Laccha onion,other,2.274,area_share,8,image,True,True,0.3498,False
+2026-08-24,lunch,Plain rice,rice,1.066,area_share,8,image,True,True,0.1641,False
+2026-08-24,lunch,Kulche chole,sabzi,1.272,area_share,8,image,True,True,0.1957,False
+2026-08-25,breakfast,Plain curd,curd,0.488,area_share,25,image,False,True,0.1681,False
+2026-08-25,breakfast,Aloo paratha,flatbread,1.421,area_share,25,image,False,True,0.49,False
+2026-08-25,breakfast,Peanut poha; Atta bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,0.991,area_share,25,image,False,True,0.3419,False
+2026-08-25,dinner,Dal bukhara,dal_legume,4.29,area_share,12,image,False,True,0.5107,False
+2026-08-25,dinner,Chapati,flatbread,0.946,area_share,12,image,False,True,0.1126,False
+2026-08-25,dinner,Tossed salad; Brownie,other,1.217,area_share,12,image,False,True,0.1448,False
+2026-08-25,dinner,Veg pulao,rice,0.692,area_share,12,image,False,True,0.0824,False
+2026-08-25,dinner,Kadhai soya,sabzi,1.256,area_share,12,image,False,True,0.1495,False
+2026-08-25,lunch,OTC raita,curd,0.473,area_share,14,image,False,True,0.0666,False
+2026-08-25,lunch,Black masoor ki dal,dal_legume,0.686,area_share,14,image,False,True,0.0966,False
+2026-08-25,lunch,Chapati,flatbread,3.075,area_share,14,image,False,True,0.4332,False
+2026-08-25,lunch,Green salad,other,0.888,area_share,14,image,False,True,0.1251,False
+2026-08-25,lunch,Jeera rice,rice,0.847,area_share,14,image,False,True,0.1192,False
+2026-08-25,lunch,Mutter paneer,sabzi,1.131,area_share,14,image,False,True,0.1594,False
+2026-08-26,breakfast,Curd,curd,1.728,area_share,9,image,True,True,0.3928,False
+2026-08-26,breakfast,Dal pyaz paratha,flatbread,1.358,area_share,9,image,True,True,0.3085,False
+2026-08-26,breakfast,Bombay sandwich; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Whole fruit,other,1.314,area_share,9,image,True,True,0.2986,False
+2026-08-26,dinner,Chana dal,dal_legume,1.345,area_share,24,image,False,True,0.1949,False
+2026-08-26,dinner,Chapati,flatbread,1.226,area_share,24,image,False,True,0.1777,False
+2026-08-26,dinner,Green salad; Coconut barfi,other,1.267,area_share,24,image,False,True,0.1836,False
+2026-08-26,dinner,Masala pulao,rice,1.371,area_share,24,image,False,True,0.1987,False
+2026-08-26,dinner,Veg kohlapuri,sabzi,1.691,area_share,24,image,False,True,0.245,False
+2026-08-26,lunch,Mint and cucumber raita,curd,0.497,area_share,16,image,False,True,0.1035,False
+2026-08-26,lunch,Rajma raseela,dal_legume,0.945,area_share,16,image,False,True,0.1969,False
+2026-08-26,lunch,Chapati,flatbread,0.652,area_share,16,image,False,True,0.1358,False
+2026-08-26,lunch,Green salad,other,1.003,area_share,16,image,False,True,0.209,False
+2026-08-26,lunch,Plain rice,rice,0.945,area_share,16,image,False,True,0.1969,False
+2026-08-26,lunch,Aloo mutter,sabzi,0.758,area_share,16,image,False,True,0.158,False
+2026-08-27,breakfast,Curd,curd,0.0,area_share,6,image,True,True,0.0,False
+2026-08-27,breakfast,Mix veg paratha,flatbread,1.4,area_share,6,image,True,True,0.4828,False
+2026-08-27,breakfast,Macaroni; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,1.5,area_share,6,image,True,True,0.5172,False
+2026-08-27,dinner,Dahi bhalla,curd,0.281,area_share,6,image,True,True,0.036,False
+2026-08-27,dinner,Mix dal,dal_legume,2.416,area_share,6,image,True,True,0.3098,False
+2026-08-27,dinner,Naan,flatbread,1.877,area_share,6,image,True,True,0.2407,False
+2026-08-27,dinner,Sirka onion; Fruit custard,other,0.914,area_share,6,image,True,True,0.1171,False
+2026-08-27,dinner,Steam rice,rice,1.004,area_share,6,image,True,True,0.1287,False
+2026-08-27,dinner,Kadhai paneer,sabzi,1.308,area_share,6,image,True,True,0.1677,False
+2026-08-27,lunch,Punjabi kadhi pakoda,dal_legume,0.984,area_share,6,image,True,True,0.1426,False
+2026-08-27,lunch,Chapati,flatbread,1.085,area_share,6,image,True,True,0.1573,False
+2026-08-27,lunch,Fryums,other,2.091,area_share,6,image,True,True,0.303,False
+2026-08-27,lunch,Plain rice,rice,0.925,area_share,6,image,True,True,0.134,False
+2026-08-27,lunch,Aloo beans,sabzi,1.815,area_share,6,image,True,True,0.2631,False
+2026-08-28,breakfast,Ajwaini paratha,flatbread,1.572,area_share,8,image,True,True,0.4491,False
+2026-08-28,breakfast,Vermicelli; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,0.907,area_share,8,image,True,True,0.2591,False
+2026-08-28,breakfast,Aloo bhaji,sabzi,1.021,area_share,8,image,True,True,0.2917,False
+2026-08-28,dinner,Black masoor dal,dal_legume,1.37,area_share,21,image,False,True,0.1985,False
+2026-08-28,dinner,Chapati,flatbread,1.409,area_share,21,image,False,True,0.2043,False
+2026-08-28,dinner,Sprout salad; Ice cream,other,0.978,area_share,21,image,False,True,0.1418,False
+2026-08-28,dinner,Mint and onion pulao,rice,1.607,area_share,21,image,False,True,0.2328,False
+2026-08-28,dinner,Malai kofta,sabzi,1.536,area_share,21,image,False,True,0.2226,False
+2026-08-28,lunch,Mix veg raita,curd,0.284,area_share,14,image,False,True,0.0438,False
+2026-08-28,lunch,Black chana,dal_legume,1.24,area_share,14,image,False,True,0.1907,False
+2026-08-28,lunch,Chapati,flatbread,1.772,area_share,14,image,False,True,0.2725,False
+2026-08-28,lunch,Green salad,other,1.648,area_share,14,image,False,True,0.2536,False
+2026-08-28,lunch,Steamed rice,rice,0.906,area_share,14,image,False,True,0.1393,False
+2026-08-28,lunch,Veg soya keema,sabzi,0.65,area_share,14,image,False,True,0.1,False
+2026-08-29,breakfast,Curd,curd,1.737,area_share,9,image,True,True,0.404,False
+2026-08-29,breakfast,Aloo pyaz paratha,flatbread,1.27,area_share,9,image,True,True,0.2954,False
+2026-08-29,breakfast,Veg cutlet; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette,other,1.293,area_share,9,image,True,True,0.3006,False
+2026-08-29,dinner,Dal panchratan mix,dal_legume,1.406,area_share,20,image,False,True,0.185,False
+2026-08-29,dinner,Chapati,flatbread,1.732,area_share,20,image,False,True,0.2279,False
+2026-08-29,dinner,Three bean salad; Seviyan kheer,other,1.806,area_share,20,image,False,True,0.2376,False
+2026-08-29,dinner,Jeera rice,rice,1.198,area_share,20,image,False,True,0.1576,False
+2026-08-29,dinner,Mix veg handi,sabzi,1.458,area_share,20,image,False,True,0.1918,False
+2026-08-29,lunch,OTC raita,curd,0.974,area_share,16,image,False,True,0.1334,False
+2026-08-29,lunch,Rajma masala,dal_legume,1.754,area_share,16,image,False,True,0.2403,False
+2026-08-29,lunch,Chapati,flatbread,0.718,area_share,16,image,False,True,0.0984,False
+2026-08-29,lunch,Green salad,other,1.445,area_share,16,image,False,True,0.198,False
+2026-08-29,lunch,Plain rice,rice,0.792,area_share,16,image,False,True,0.1085,False
+2026-08-29,lunch,Aloo beans,sabzi,1.616,area_share,16,image,False,True,0.2214,False
+2026-08-30,breakfast,Sambhar,dal_legume,1.188,area_share,15,image,False,True,0.2898,False
+2026-08-30,breakfast,Uttapam,flatbread,1.666,area_share,15,image,False,True,0.4064,False
+2026-08-30,breakfast,Veg upma; Coconut chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji,other,1.246,area_share,15,image,False,True,0.3039,False
+2026-08-30,dinner,Dal makhani,dal_legume,3.499,area_share,9,image,True,True,0.432,False
+2026-08-30,dinner,Chapati,flatbread,1.185,area_share,9,image,True,True,0.1463,False
+2026-08-30,dinner,Red sauce pasta; Green salad; Gulab jamun,other,2.127,area_share,9,image,True,True,0.2626,False
+2026-08-30,dinner,Veg fried rice,rice,1.289,area_share,9,image,True,True,0.1591,False
+2026-08-30,lunch,Poori,flatbread,2.271,area_share,11,image,False,True,0.4453,False
+2026-08-30,lunch,Laccha onion; Green chutney,other,0.589,area_share,11,image,False,True,0.1154,False
+2026-08-30,lunch,Steamed rice,rice,1.041,area_share,11,image,False,True,0.2042,False
+2026-08-30,lunch,Aloo bhaji,sabzi,1.199,area_share,11,image,False,True,0.2351,False
+2026-08-31,breakfast,Paneer paratha,flatbread,1.812,area_share,8,image,True,True,0.4646,False
+2026-08-31,breakfast,Cornflakes; Green chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,2.088,area_share,8,image,True,True,0.5354,False
+2026-08-31,dinner,Dal punjabi,dal_legume,0.84,area_share,22,image,False,True,0.105,False
+2026-08-31,dinner,Chapati,flatbread,1.351,area_share,22,image,False,True,0.1689,False
+2026-08-31,dinner,Fryums; Jalebi,other,1.456,area_share,22,image,False,True,0.182,False
+2026-08-31,dinner,Steam rice,rice,1.871,area_share,22,image,False,True,0.2339,False
+2026-08-31,dinner,Ghiya kofta,sabzi,2.482,area_share,22,image,False,True,0.3102,False
+2026-08-31,lunch,Pav; Green chutney; Laccha onion,other,2.861,area_share,8,image,True,True,0.4208,False
+2026-08-31,lunch,Veg biryani,rice,2.52,area_share,8,image,True,True,0.3706,False
+2026-08-31,lunch,Pav bhaji,sabzi,1.418,area_share,8,image,True,True,0.2086,False
+2026-09-01,breakfast,Plain curd,curd,0.956,area_share,7,image,True,True,0.2223,False
+2026-09-01,breakfast,Aloo paratha,flatbread,2.607,area_share,7,image,True,True,0.6063,False
+2026-09-01,breakfast,Peanut poha; Atta bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,0.737,area_share,7,image,True,True,0.1714,False
+2026-09-01,dinner,Dal bukhara,dal_legume,3.743,area_share,21,image,False,True,0.4205,False
+2026-09-01,dinner,Chapati,flatbread,1.428,area_share,21,image,False,True,0.1605,False
+2026-09-01,dinner,Tossed salad; Suji halwa,other,1.28,area_share,21,image,False,True,0.1438,False
+2026-09-01,dinner,Veg pulao,rice,1.243,area_share,21,image,False,True,0.1396,False
+2026-09-01,dinner,Kadhai soya,sabzi,1.206,area_share,21,image,False,True,0.1355,False
+2026-09-01,lunch,OTC raita,curd,0.637,area_share,13,image,False,True,0.1249,False
+2026-09-01,lunch,Black masoor ki dal,dal_legume,1.332,area_share,13,image,False,True,0.2613,False
+2026-09-01,lunch,Chapati,flatbread,0.554,area_share,13,image,False,True,0.1087,False
+2026-09-01,lunch,Green salad,other,0.595,area_share,13,image,False,True,0.1168,False
+2026-09-01,lunch,Jeera rice,rice,1.059,area_share,13,image,False,True,0.2077,False
+2026-09-01,lunch,Mutter paneer,sabzi,0.922,area_share,13,image,False,True,0.1807,False
+2026-09-02,breakfast,Curd,curd,0.772,area_share,25,image,False,True,0.2272,False
+2026-09-02,breakfast,Dal pyaz paratha,flatbread,1.668,area_share,25,image,False,True,0.4907,False
+2026-09-02,breakfast,Bombay sandwich; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Whole fruit,other,0.959,area_share,25,image,False,True,0.2821,False
+2026-09-02,dinner,Chana dal,dal_legume,1.08,area_share,20,image,False,True,0.148,False
+2026-09-02,dinner,Chapati,flatbread,1.616,area_share,20,image,False,True,0.2214,False
+2026-09-02,dinner,Green salad; Besan barfi,other,1.712,area_share,20,image,False,True,0.2346,False
+2026-09-02,dinner,Masala pulao,rice,1.465,area_share,20,image,False,True,0.2007,False
+2026-09-02,dinner,Veg kohlapuri,sabzi,1.426,area_share,20,image,False,True,0.1954,False
+2026-09-02,lunch,Mint and cucumber raita,curd,0.108,area_share,5,image,True,True,0.0164,False
+2026-09-02,lunch,Rajma raseela,dal_legume,0.61,area_share,5,image,True,True,0.0925,False
+2026-09-02,lunch,Chapati,flatbread,1.532,area_share,5,image,True,True,0.2321,False
+2026-09-02,lunch,Green salad,other,2.699,area_share,5,image,True,True,0.409,False
+2026-09-02,lunch,Plain rice,rice,1.101,area_share,5,image,True,True,0.1669,False
+2026-09-02,lunch,Aloo mutter,sabzi,0.549,area_share,5,image,True,True,0.0831,False
+2026-09-03,breakfast,Curd,curd,1.19,area_share,10,image,False,True,0.2975,False
+2026-09-03,breakfast,Mix veg paratha,flatbread,1.809,area_share,10,image,False,True,0.4524,False
+2026-09-03,breakfast,Macaroni; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,1.0,area_share,10,image,False,True,0.2501,False
+2026-09-03,dinner,Mix dal,dal_legume,1.535,area_share,19,image,False,True,0.1872,False
+2026-09-03,dinner,Tandoori roti,flatbread,1.717,area_share,19,image,False,True,0.2094,False
+2026-09-03,dinner,Sirka onion; Egg curry; Fruit custard,other,1.688,area_share,19,image,False,True,0.2059,False
+2026-09-03,dinner,Steam rice,rice,1.96,area_share,19,image,False,True,0.239,False
+2026-09-03,dinner,Kadhai paneer,sabzi,1.3,area_share,19,image,False,True,0.1585,False
+2026-09-03,lunch,Punjabi kadhi pakoda,dal_legume,0.923,area_share,11,image,False,True,0.1421,False
+2026-09-03,lunch,Chapati,flatbread,1.062,area_share,11,image,False,True,0.1633,False
+2026-09-03,lunch,Fryums,other,0.81,area_share,11,image,False,True,0.1247,False
+2026-09-03,lunch,Plain rice,rice,1.575,area_share,11,image,False,True,0.2423,False
+2026-09-03,lunch,Aloo beans,sabzi,2.13,area_share,11,image,False,True,0.3276,False
+2026-09-04,breakfast,Ajwaini paratha,flatbread,2.404,area_share,5,image,True,True,0.6009,False
+2026-09-04,breakfast,Vermicelli; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,0.642,area_share,5,image,True,True,0.1604,False
+2026-09-04,breakfast,Aloo bhaji,sabzi,0.955,area_share,5,image,True,True,0.2387,False
+2026-09-04,dinner,Black masoor dal,dal_legume,1.139,area_share,5,image,True,True,0.148,False
+2026-09-04,dinner,Chapati,flatbread,1.939,area_share,5,image,True,True,0.2518,False
+2026-09-04,dinner,Sprout salad; Ice cream,other,0.327,area_share,5,image,True,True,0.0425,False
+2026-09-04,dinner,Mint and onion pulao,rice,1.305,area_share,5,image,True,True,0.1695,False
+2026-09-04,dinner,Malai kofta,sabzi,2.99,area_share,5,image,True,True,0.3883,False
+2026-09-04,lunch,Mix veg raita,curd,0.371,area_share,25,image,False,True,0.0598,False
+2026-09-04,lunch,Black chana,dal_legume,1.845,area_share,25,image,False,True,0.2976,False
+2026-09-04,lunch,Chapati,flatbread,1.304,area_share,25,image,False,True,0.2103,False
+2026-09-04,lunch,Green salad,other,1.039,area_share,25,image,False,True,0.1676,False
+2026-09-04,lunch,Steamed rice,rice,0.917,area_share,25,image,False,True,0.148,False
+2026-09-04,lunch,Veg soya keema,sabzi,0.724,area_share,25,image,False,True,0.1168,False
+2026-09-05,breakfast,Curd,curd,0.62,area_share,21,image,False,True,0.1477,False
+2026-09-05,breakfast,Aloo pyaz paratha,flatbread,2.024,area_share,21,image,False,True,0.482,False
+2026-09-05,breakfast,Bread pakoda; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette,other,1.555,area_share,21,image,False,True,0.3703,False
+2026-09-05,dinner,Dal panchratan mix,dal_legume,1.516,area_share,7,image,True,True,0.1994,False
+2026-09-05,dinner,Chapati,flatbread,1.706,area_share,7,image,True,True,0.2245,False
+2026-09-05,dinner,Three bean salad; Rice kheer,other,1.786,area_share,7,image,True,True,0.235,False
+2026-09-05,dinner,Jeera rice,rice,1.788,area_share,7,image,True,True,0.2353,False
+2026-09-05,dinner,Mix veg handi,sabzi,0.804,area_share,7,image,True,True,0.1057,False
+2026-09-05,lunch,OTC raita,curd,0.855,area_share,23,image,False,True,0.1276,False
+2026-09-05,lunch,Rajma masala,dal_legume,1.031,area_share,23,image,False,True,0.1538,False
+2026-09-05,lunch,Chapati,flatbread,1.147,area_share,23,image,False,True,0.1712,False
+2026-09-05,lunch,Green salad,other,1.263,area_share,23,image,False,True,0.1885,False
+2026-09-05,lunch,Plain rice,rice,0.912,area_share,23,image,False,True,0.1362,False
+2026-09-05,lunch,Aloo beans,sabzi,1.492,area_share,23,image,False,True,0.2227,False
+2026-09-06,breakfast,Sambhar,dal_legume,1.621,area_share,8,image,True,True,0.386,False
+2026-09-06,breakfast,Uttapam,flatbread,1.787,area_share,8,image,True,True,0.4256,False
+2026-09-06,breakfast,Veg upma; Coconut chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji,other,0.791,area_share,8,image,True,True,0.1884,False
+2026-09-06,dinner,Dal makhani,dal_legume,1.973,area_share,9,image,True,True,0.2377,False
+2026-09-06,dinner,Chapati,flatbread,3.958,area_share,9,image,True,True,0.4769,False
+2026-09-06,dinner,White sauce pasta; Green salad; Gulab jamun,other,0.747,area_share,9,image,True,True,0.0899,False
+2026-09-06,dinner,Veg fried rice,rice,1.622,area_share,9,image,True,True,0.1954,False
+2026-09-06,lunch,Chole,dal_legume,1.194,area_share,11,image,False,True,0.1838,False
+2026-09-06,lunch,Bhature,flatbread,2.405,area_share,11,image,False,True,0.3699,False
+2026-09-06,lunch,Laccha onion; Green chutney,other,1.981,area_share,11,image,False,True,0.3047,False
+2026-09-06,lunch,Steamed rice,rice,0.92,area_share,11,image,False,True,0.1416,False
+2026-09-07,breakfast,Paneer paratha,flatbread,3.12,area_share,22,image,False,True,0.7609,False
+2026-09-07,breakfast,Cornflakes; Green chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,0.98,area_share,22,image,False,True,0.2391,False
+2026-09-07,dinner,Dal punjabi,dal_legume,0.732,area_share,15,image,False,True,0.0882,False
+2026-09-07,dinner,Chapati,flatbread,1.074,area_share,15,image,False,True,0.1294,False
+2026-09-07,dinner,Fryums; Jalebi,other,1.232,area_share,15,image,False,True,0.1484,False
+2026-09-07,dinner,Steam rice,rice,0.856,area_share,15,image,False,True,0.1031,False
+2026-09-07,dinner,Ghiya kofta,sabzi,4.406,area_share,15,image,False,True,0.5309,False
+2026-09-07,lunch,Boondi raita,curd,0.017,area_share,5,image,True,True,0.0028,False
+2026-09-07,lunch,Kulche,flatbread,1.972,area_share,5,image,True,True,0.3232,False
+2026-09-07,lunch,Laccha onion,other,1.203,area_share,5,image,True,True,0.1972,False
+2026-09-07,lunch,Plain rice,rice,1.534,area_share,5,image,True,True,0.2515,False
+2026-09-07,lunch,Kulche chole,sabzi,1.374,area_share,5,image,True,True,0.2253,False
+2026-09-08,breakfast,Plain curd,curd,0.94,area_share,25,image,False,True,0.2187,False
+2026-09-08,breakfast,Aloo paratha,flatbread,1.903,area_share,25,image,False,True,0.4425,False
+2026-09-08,breakfast,Peanut poha; Atta bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,1.457,area_share,25,image,False,True,0.3389,False
+2026-09-08,dinner,Dal bukhara,dal_legume,2.875,area_share,19,image,False,True,0.3549,False
+2026-09-08,dinner,Chapati,flatbread,1.006,area_share,19,image,False,True,0.1242,False
+2026-09-08,dinner,Tossed salad; Brownie,other,1.249,area_share,19,image,False,True,0.1541,False
+2026-09-08,dinner,Veg pulao,rice,1.546,area_share,19,image,False,True,0.1908,False
+2026-09-08,dinner,Kadhai soya,sabzi,1.424,area_share,19,image,False,True,0.1759,False
+2026-09-08,lunch,OTC raita,curd,0.979,area_share,13,image,False,True,0.1288,False
+2026-09-08,lunch,Black masoor ki dal,dal_legume,1.314,area_share,13,image,False,True,0.1729,False
+2026-09-08,lunch,Chapati,flatbread,1.35,area_share,13,image,False,True,0.1776,False
+2026-09-08,lunch,Green salad,other,1.289,area_share,13,image,False,True,0.1695,False
+2026-09-08,lunch,Jeera rice,rice,0.617,area_share,13,image,False,True,0.0812,False
+2026-09-08,lunch,Mutter paneer,sabzi,2.052,area_share,13,image,False,True,0.27,False
+2026-09-09,breakfast,Curd,curd,0.711,area_share,17,image,False,True,0.1735,False
+2026-09-09,breakfast,Dal pyaz paratha,flatbread,2.218,area_share,17,image,False,True,0.541,False
+2026-09-09,breakfast,Bombay sandwich; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Whole fruit,other,1.17,area_share,17,image,False,True,0.2855,False
+2026-09-09,dinner,Chana dal,dal_legume,2.126,area_share,15,image,False,True,0.2657,False
+2026-09-09,dinner,Chapati,flatbread,1.175,area_share,15,image,False,True,0.1469,False
+2026-09-09,dinner,Green salad; Coconut barfi,other,1.161,area_share,15,image,False,True,0.1452,False
+2026-09-09,dinner,Masala pulao,rice,2.049,area_share,15,image,False,True,0.2561,False
+2026-09-09,dinner,Veg kohlapuri,sabzi,1.489,area_share,15,image,False,True,0.1862,False
+2026-09-09,lunch,Mint and cucumber raita,curd,0.611,area_share,23,image,False,True,0.1131,False
+2026-09-09,lunch,Rajma raseela,dal_legume,1.174,area_share,23,image,False,True,0.2174,False
+2026-09-09,lunch,Chapati,flatbread,0.877,area_share,23,image,False,True,0.1623,False
+2026-09-09,lunch,Green salad,other,0.872,area_share,23,image,False,True,0.1615,False
+2026-09-09,lunch,Plain rice,rice,0.959,area_share,23,image,False,True,0.1775,False
+2026-09-09,lunch,Aloo mutter,sabzi,0.908,area_share,23,image,False,True,0.1681,False
+2026-09-10,breakfast,Curd,curd,0.579,area_share,9,image,True,True,0.1378,False
+2026-09-10,breakfast,Mix veg paratha,flatbread,0.805,area_share,9,image,True,True,0.1917,False
+2026-09-10,breakfast,Macaroni; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,2.816,area_share,9,image,True,True,0.6705,False
+2026-09-10,dinner,Dahi bhalla,curd,0.924,area_share,19,image,False,True,0.1127,False
+2026-09-10,dinner,Mix dal,dal_legume,1.418,area_share,19,image,False,True,0.1729,False
+2026-09-10,dinner,Naan,flatbread,1.602,area_share,19,image,False,True,0.1954,False
+2026-09-10,dinner,Sirka onion; Fruit custard,other,1.677,area_share,19,image,False,True,0.2045,False
+2026-09-10,dinner,Steam rice,rice,1.436,area_share,19,image,False,True,0.1751,False
+2026-09-10,dinner,Kadhai paneer,sabzi,1.143,area_share,19,image,False,True,0.1394,False
+2026-09-10,lunch,Punjabi kadhi pakoda,dal_legume,1.024,area_share,10,image,False,True,0.1706,False
+2026-09-10,lunch,Chapati,flatbread,1.116,area_share,10,image,False,True,0.1859,False
+2026-09-10,lunch,Fryums,other,0.997,area_share,10,image,False,True,0.1662,False
+2026-09-10,lunch,Plain rice,rice,1.39,area_share,10,image,False,True,0.2316,False
+2026-09-10,lunch,Aloo beans,sabzi,1.474,area_share,10,image,False,True,0.2456,False
+2026-09-11,breakfast,Ajwaini paratha,flatbread,0.843,area_share,19,image,False,True,0.272,False
+2026-09-11,breakfast,Vermicelli; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,0.835,area_share,19,image,False,True,0.2693,False
+2026-09-11,breakfast,Aloo bhaji,sabzi,1.422,area_share,19,image,False,True,0.4587,False
+2026-09-11,dinner,Black masoor dal,dal_legume,1.497,area_share,20,image,False,True,0.1803,False
+2026-09-11,dinner,Chapati,flatbread,2.438,area_share,20,image,False,True,0.2937,False
+2026-09-11,dinner,Sprout salad; Ice cream,other,0.938,area_share,20,image,False,True,0.113,False
+2026-09-11,dinner,Mint and onion pulao,rice,1.545,area_share,20,image,False,True,0.1861,False
+2026-09-11,dinner,Malai kofta,sabzi,1.882,area_share,20,image,False,True,0.2268,False
+2026-09-11,lunch,Mix veg raita,curd,0.338,area_share,5,image,True,True,0.0593,False
+2026-09-11,lunch,Black chana,dal_legume,0.288,area_share,5,image,True,True,0.0505,False
+2026-09-11,lunch,Chapati,flatbread,0.459,area_share,5,image,True,True,0.0805,False
+2026-09-11,lunch,Green salad,other,1.364,area_share,5,image,True,True,0.2393,False
+2026-09-11,lunch,Steamed rice,rice,2.038,area_share,5,image,True,True,0.3576,False
+2026-09-11,lunch,Veg soya keema,sabzi,1.213,area_share,5,image,True,True,0.2129,False
+2026-09-12,breakfast,Curd,curd,0.956,area_share,18,image,False,True,0.2033,False
+2026-09-12,breakfast,Aloo pyaz paratha,flatbread,2.532,area_share,18,image,False,True,0.5387,False
+2026-09-12,breakfast,Veg cutlet; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette,other,1.213,area_share,18,image,False,True,0.258,False
+2026-09-12,dinner,Dal panchratan mix,dal_legume,1.837,area_share,8,image,True,True,0.2624,False
+2026-09-12,dinner,Chapati,flatbread,0.858,area_share,8,image,True,True,0.1225,False
+2026-09-12,dinner,Three bean salad; Seviyan kheer,other,2.338,area_share,8,image,True,True,0.334,False
+2026-09-12,dinner,Jeera rice,rice,1.37,area_share,8,image,True,True,0.1957,False
+2026-09-12,dinner,Mix veg handi,sabzi,0.598,area_share,8,image,True,True,0.0854,False
+2026-09-12,lunch,OTC raita,curd,0.19,area_share,7,image,True,True,0.0307,False
+2026-09-12,lunch,Rajma masala,dal_legume,1.521,area_share,7,image,True,True,0.2453,False
+2026-09-12,lunch,Chapati,flatbread,1.307,area_share,7,image,True,True,0.2108,False
+2026-09-12,lunch,Green salad,other,1.088,area_share,7,image,True,True,0.1755,False
+2026-09-12,lunch,Plain rice,rice,1.568,area_share,7,image,True,True,0.2529,False
+2026-09-12,lunch,Aloo beans,sabzi,0.526,area_share,7,image,True,True,0.0848,False
+2026-09-13,breakfast,Sambhar,dal_legume,0.934,area_share,8,image,True,True,0.2594,False
+2026-09-13,breakfast,Uttapam,flatbread,1.863,area_share,8,image,True,True,0.5174,False
+2026-09-13,breakfast,Veg upma; Coconut chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji,other,0.803,area_share,8,image,True,True,0.2232,False
+2026-09-13,dinner,Dal makhani,dal_legume,2.259,area_share,16,image,False,True,0.3094,False
+2026-09-13,dinner,Chapati,flatbread,1.929,area_share,16,image,False,True,0.2643,False
+2026-09-13,dinner,Red sauce pasta; Green salad; Gulab jamun,other,1.504,area_share,16,image,False,True,0.206,False
+2026-09-13,dinner,Veg fried rice,rice,1.608,area_share,16,image,False,True,0.2203,False
+2026-09-13,lunch,Poori,flatbread,2.466,area_share,23,image,False,True,0.3245,False
+2026-09-13,lunch,Laccha onion; Green chutney,other,1.795,area_share,23,image,False,True,0.2362,False
+2026-09-13,lunch,Steamed rice,rice,1.57,area_share,23,image,False,True,0.2066,False
+2026-09-13,lunch,Aloo bhaji,sabzi,1.769,area_share,23,image,False,True,0.2327,False
+2026-09-14,breakfast,Paneer paratha,flatbread,2.704,area_share,5,image,True,True,0.6145,False
+2026-09-14,breakfast,Cornflakes; Green chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,1.696,area_share,5,image,True,True,0.3855,False
+2026-09-14,dinner,Dal punjabi,dal_legume,1.378,area_share,19,image,False,True,0.1566,False
+2026-09-14,dinner,Chapati,flatbread,1.043,area_share,19,image,False,True,0.1185,False
+2026-09-14,dinner,Fryums; Jalebi,other,1.553,area_share,19,image,False,True,0.1764,False
+2026-09-14,dinner,Steam rice,rice,1.347,area_share,19,image,False,True,0.1531,False
+2026-09-14,dinner,Ghiya kofta,sabzi,3.48,area_share,19,image,False,True,0.3954,False
+2026-09-14,lunch,Pav; Green chutney; Laccha onion,other,1.241,area_share,9,image,True,True,0.1939,False
+2026-09-14,lunch,Veg biryani,rice,2.264,area_share,9,image,True,True,0.3537,False
+2026-09-14,lunch,Pav bhaji,sabzi,2.895,area_share,9,image,True,True,0.4524,False
+2026-09-15,breakfast,Plain curd,curd,0.775,area_share,20,image,False,True,0.1986,False
+2026-09-15,breakfast,Aloo paratha,flatbread,1.929,area_share,20,image,False,True,0.4946,False
+2026-09-15,breakfast,Peanut poha; Atta bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,1.196,area_share,20,image,False,True,0.3068,False
+2026-09-15,dinner,Dal bukhara,dal_legume,3.082,area_share,22,image,False,True,0.3804,False
+2026-09-15,dinner,Chapati,flatbread,1.248,area_share,22,image,False,True,0.1541,False
+2026-09-15,dinner,Tossed salad; Suji halwa,other,1.353,area_share,22,image,False,True,0.1671,False
+2026-09-15,dinner,Veg pulao,rice,1.545,area_share,22,image,False,True,0.1907,False
+2026-09-15,dinner,Kadhai soya,sabzi,0.872,area_share,22,image,False,True,0.1077,False
+2026-09-15,lunch,OTC raita,curd,1.047,area_share,18,image,False,True,0.1474,False
+2026-09-15,lunch,Black masoor ki dal,dal_legume,1.13,area_share,18,image,False,True,0.1592,False
+2026-09-15,lunch,Chapati,flatbread,1.178,area_share,18,image,False,True,0.166,False
+2026-09-15,lunch,Green salad,other,1.225,area_share,18,image,False,True,0.1725,False
+2026-09-15,lunch,Jeera rice,rice,1.418,area_share,18,image,False,True,0.1998,False
+2026-09-15,lunch,Mutter paneer,sabzi,1.102,area_share,18,image,False,True,0.1551,False
+2026-09-16,breakfast,Curd,curd,0.629,area_share,10,image,False,True,0.2028,False
+2026-09-16,breakfast,Dal pyaz paratha,flatbread,1.043,area_share,10,image,False,True,0.3364,False
+2026-09-16,breakfast,Bombay sandwich; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Whole fruit,other,1.429,area_share,10,image,False,True,0.4609,False
+2026-09-16,dinner,Chana dal,dal_legume,2.548,area_share,15,image,False,True,0.3267,False
+2026-09-16,dinner,Chapati,flatbread,1.709,area_share,15,image,False,True,0.2191,False
+2026-09-16,dinner,Green salad; Besan barfi,other,1.161,area_share,15,image,False,True,0.1488,False
+2026-09-16,dinner,Masala pulao,rice,1.033,area_share,15,image,False,True,0.1324,False
+2026-09-16,dinner,Veg kohlapuri,sabzi,1.349,area_share,15,image,False,True,0.173,False
+2026-09-16,lunch,Mint and cucumber raita,curd,0.286,area_share,13,image,False,True,0.0454,False
+2026-09-16,lunch,Rajma raseela,dal_legume,1.454,area_share,13,image,False,True,0.2308,False
+2026-09-16,lunch,Chapati,flatbread,0.831,area_share,13,image,False,True,0.1319,False
+2026-09-16,lunch,Green salad,other,1.013,area_share,13,image,False,True,0.1607,False
+2026-09-16,lunch,Plain rice,rice,1.951,area_share,13,image,False,True,0.3098,False
+2026-09-16,lunch,Aloo mutter,sabzi,0.765,area_share,13,image,False,True,0.1215,False
+2026-09-17,breakfast,Curd,curd,1.009,area_share,17,image,False,True,0.2242,False
+2026-09-17,breakfast,Mix veg paratha,flatbread,1.849,area_share,17,image,False,True,0.4109,False
+2026-09-17,breakfast,Macaroni; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,1.642,area_share,17,image,False,True,0.3649,False
+2026-09-17,dinner,Mix dal,dal_legume,3.2,area_share,10,image,False,True,0.3856,False
+2026-09-17,dinner,Tandoori roti,flatbread,1.339,area_share,10,image,False,True,0.1613,False
+2026-09-17,dinner,Sirka onion; Egg curry; Fruit custard,other,1.455,area_share,10,image,False,True,0.1753,False
+2026-09-17,dinner,Steam rice,rice,1.275,area_share,10,image,False,True,0.1536,False
+2026-09-17,dinner,Kadhai paneer,sabzi,1.03,area_share,10,image,False,True,0.1241,False
+2026-09-17,lunch,Punjabi kadhi pakoda,dal_legume,1.765,area_share,6,image,True,True,0.2386,False
+2026-09-17,lunch,Chapati,flatbread,1.712,area_share,6,image,True,True,0.2313,False
+2026-09-17,lunch,Fryums,other,1.409,area_share,6,image,True,True,0.1904,False
+2026-09-17,lunch,Plain rice,rice,1.543,area_share,6,image,True,True,0.2085,False
+2026-09-17,lunch,Aloo beans,sabzi,0.972,area_share,6,image,True,True,0.1313,False
+2026-09-18,breakfast,Ajwaini paratha,flatbread,1.571,area_share,17,image,False,True,0.4365,False
+2026-09-18,breakfast,Vermicelli; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,0.647,area_share,17,image,False,True,0.1797,False
+2026-09-18,breakfast,Aloo bhaji,sabzi,1.382,area_share,17,image,False,True,0.3838,False
+2026-09-18,dinner,Black masoor dal,dal_legume,1.39,area_share,23,image,False,True,0.1878,False
+2026-09-18,dinner,Chapati,flatbread,2.337,area_share,23,image,False,True,0.3158,False
+2026-09-18,dinner,Sprout salad; Ice cream,other,0.715,area_share,23,image,False,True,0.0966,False
+2026-09-18,dinner,Mint and onion pulao,rice,1.307,area_share,23,image,False,True,0.1766,False
+2026-09-18,dinner,Malai kofta,sabzi,1.652,area_share,23,image,False,True,0.2232,False
+2026-09-18,lunch,Mix veg raita,curd,1.083,area_share,13,image,False,True,0.1968,False
+2026-09-18,lunch,Black chana,dal_legume,1.565,area_share,13,image,False,True,0.2845,False
+2026-09-18,lunch,Chapati,flatbread,0.801,area_share,13,image,False,True,0.1456,False
+2026-09-18,lunch,Green salad,other,0.765,area_share,13,image,False,True,0.1391,False
+2026-09-18,lunch,Steamed rice,rice,0.562,area_share,13,image,False,True,0.1022,False
+2026-09-18,lunch,Veg soya keema,sabzi,0.725,area_share,13,image,False,True,0.1318,False
+2026-09-19,breakfast,Curd,curd,0.536,area_share,8,image,True,True,0.1675,False
+2026-09-19,breakfast,Aloo pyaz paratha,flatbread,1.323,area_share,8,image,True,True,0.4135,False
+2026-09-19,breakfast,Bread pakoda; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette,other,1.341,area_share,8,image,True,True,0.419,False
+2026-09-19,dinner,Dal panchratan mix,dal_legume,1.157,area_share,14,image,False,True,0.1652,False
+2026-09-19,dinner,Chapati,flatbread,1.524,area_share,14,image,False,True,0.2177,False
+2026-09-19,dinner,Three bean salad; Rice kheer,other,1.615,area_share,14,image,False,True,0.2307,False
+2026-09-19,dinner,Jeera rice,rice,1.593,area_share,14,image,False,True,0.2276,False
+2026-09-19,dinner,Mix veg handi,sabzi,1.111,area_share,14,image,False,True,0.1588,False
+2026-09-19,lunch,OTC raita,curd,0.702,area_share,20,image,False,True,0.135,False
+2026-09-19,lunch,Rajma masala,dal_legume,1.275,area_share,20,image,False,True,0.2452,False
+2026-09-19,lunch,Chapati,flatbread,0.986,area_share,20,image,False,True,0.1895,False
+2026-09-19,lunch,Green salad,other,0.637,area_share,20,image,False,True,0.1224,False
+2026-09-19,lunch,Plain rice,rice,0.607,area_share,20,image,False,True,0.1166,False
+2026-09-19,lunch,Aloo beans,sabzi,0.995,area_share,20,image,False,True,0.1913,False
+2026-09-20,breakfast,Sambhar,dal_legume,0.979,area_share,6,image,True,True,0.2447,False
+2026-09-20,breakfast,Uttapam,flatbread,0.828,area_share,6,image,True,True,0.207,False
+2026-09-20,breakfast,Veg upma; Coconut chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji,other,2.193,area_share,6,image,True,True,0.5483,False
+2026-09-20,dinner,Dal makhani,dal_legume,1.843,area_share,13,image,False,True,0.2247,False
+2026-09-20,dinner,Chapati,flatbread,2.333,area_share,13,image,False,True,0.2846,False
+2026-09-20,dinner,White sauce pasta; Green salad; Gulab jamun,other,2.669,area_share,13,image,False,True,0.3255,False
+2026-09-20,dinner,Veg fried rice,rice,1.355,area_share,13,image,False,True,0.1652,False
+2026-09-20,lunch,Chole,dal_legume,1.297,area_share,22,image,False,True,0.1706,False
+2026-09-20,lunch,Bhature,flatbread,2.236,area_share,22,image,False,True,0.2942,False
+2026-09-20,lunch,Laccha onion; Green chutney,other,1.61,area_share,22,image,False,True,0.2118,False
+2026-09-20,lunch,Steamed rice,rice,2.457,area_share,22,image,False,True,0.3233,False
+2026-09-21,breakfast,Paneer paratha,flatbread,2.665,area_share,23,image,False,True,0.567,False
+2026-09-21,breakfast,Cornflakes; Green chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,2.035,area_share,23,image,False,True,0.433,False
+2026-09-21,dinner,Dal punjabi,dal_legume,1.0,area_share,23,image,False,True,0.1219,False
+2026-09-21,dinner,Chapati,flatbread,1.788,area_share,23,image,False,True,0.2181,False
+2026-09-21,dinner,Fryums; Jalebi,other,0.927,area_share,23,image,False,True,0.113,False
+2026-09-21,dinner,Steam rice,rice,0.669,area_share,23,image,False,True,0.0816,False
+2026-09-21,dinner,Ghiya kofta,sabzi,3.816,area_share,23,image,False,True,0.4654,False
+2026-09-21,lunch,Boondi raita,curd,1.182,area_share,9,image,True,True,0.1906,False
+2026-09-21,lunch,Kulche,flatbread,1.447,area_share,9,image,True,True,0.2334,False
+2026-09-21,lunch,Laccha onion,other,0.801,area_share,9,image,True,True,0.1292,False
+2026-09-21,lunch,Plain rice,rice,0.984,area_share,9,image,True,True,0.1587,False
+2026-09-21,lunch,Kulche chole,sabzi,1.786,area_share,9,image,True,True,0.2881,False
+2026-09-22,breakfast,Plain curd,curd,0.599,area_share,22,image,False,True,0.1872,False
+2026-09-22,breakfast,Aloo paratha,flatbread,1.113,area_share,22,image,False,True,0.3479,False
+2026-09-22,breakfast,Peanut poha; Atta bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,1.487,area_share,22,image,False,True,0.4648,False
+2026-09-22,dinner,Dal bukhara,dal_legume,3.603,area_share,6,image,True,True,0.5148,False
+2026-09-22,dinner,Chapati,flatbread,0.281,area_share,6,image,True,True,0.0401,False
+2026-09-22,dinner,Tossed salad; Brownie,other,1.64,area_share,6,image,True,True,0.2343,False
+2026-09-22,dinner,Veg pulao,rice,0.22,area_share,6,image,True,True,0.0314,False
+2026-09-22,dinner,Kadhai soya,sabzi,1.256,area_share,6,image,True,True,0.1794,False
+2026-09-22,lunch,OTC raita,curd,0.558,area_share,7,image,True,True,0.1163,False
+2026-09-22,lunch,Black masoor ki dal,dal_legume,0.7,area_share,7,image,True,True,0.1458,False
+2026-09-22,lunch,Chapati,flatbread,0.864,area_share,7,image,True,True,0.1799,False
+2026-09-22,lunch,Green salad,other,0.819,area_share,7,image,True,True,0.1707,False
+2026-09-22,lunch,Jeera rice,rice,1.11,area_share,7,image,True,True,0.2313,False
+2026-09-22,lunch,Mutter paneer,sabzi,0.748,area_share,7,image,True,True,0.1559,False
+2026-09-23,breakfast,Curd,curd,0.105,area_share,7,image,True,True,0.0301,False
+2026-09-23,breakfast,Dal pyaz paratha,flatbread,2.603,area_share,7,image,True,True,0.7437,False
+2026-09-23,breakfast,Bombay sandwich; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Whole fruit,other,0.792,area_share,7,image,True,True,0.2262,False
+2026-09-23,dinner,Chana dal,dal_legume,1.002,area_share,14,image,False,True,0.1319,False
+2026-09-23,dinner,Chapati,flatbread,1.747,area_share,14,image,False,True,0.2298,False
+2026-09-23,dinner,Green salad; Coconut barfi,other,1.21,area_share,14,image,False,True,0.1593,False
+2026-09-23,dinner,Masala pulao,rice,1.904,area_share,14,image,False,True,0.2506,False
+2026-09-23,dinner,Veg kohlapuri,sabzi,1.736,area_share,14,image,False,True,0.2285,False
+2026-09-23,lunch,Mint and cucumber raita,curd,0.778,area_share,18,image,False,True,0.1037,False
+2026-09-23,lunch,Rajma raseela,dal_legume,1.131,area_share,18,image,False,True,0.1508,False
+2026-09-23,lunch,Chapati,flatbread,1.246,area_share,18,image,False,True,0.1661,False
+2026-09-23,lunch,Green salad,other,1.27,area_share,18,image,False,True,0.1694,False
+2026-09-23,lunch,Plain rice,rice,1.327,area_share,18,image,False,True,0.1769,False
+2026-09-23,lunch,Aloo mutter,sabzi,1.748,area_share,18,image,False,True,0.2331,False
+2026-09-24,breakfast,Curd,curd,0.305,area_share,19,image,False,True,0.1052,False
+2026-09-24,breakfast,Mix veg paratha,flatbread,1.211,area_share,19,image,False,True,0.4176,False
+2026-09-24,breakfast,Macaroni; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette; Cut fruit,other,1.384,area_share,19,image,False,True,0.4772,False
+2026-09-24,dinner,Dahi bhalla,curd,1.082,area_share,25,image,False,True,0.1369,False
+2026-09-24,dinner,Mix dal,dal_legume,1.008,area_share,25,image,False,True,0.1276,False
+2026-09-24,dinner,Naan,flatbread,1.922,area_share,25,image,False,True,0.2433,False
+2026-09-24,dinner,Sirka onion; Fruit custard,other,1.532,area_share,25,image,False,True,0.1939,False
+2026-09-24,dinner,Steam rice,rice,1.178,area_share,25,image,False,True,0.1492,False
+2026-09-24,dinner,Kadhai paneer,sabzi,1.178,area_share,25,image,False,True,0.1491,False
+2026-09-24,lunch,Punjabi kadhi pakoda,dal_legume,0.497,area_share,8,image,True,True,0.092,False
+2026-09-24,lunch,Chapati,flatbread,1.005,area_share,8,image,True,True,0.1862,False
+2026-09-24,lunch,Fryums,other,1.193,area_share,8,image,True,True,0.2209,False
+2026-09-24,lunch,Plain rice,rice,1.171,area_share,8,image,True,True,0.2168,False
+2026-09-24,lunch,Aloo beans,sabzi,1.534,area_share,8,image,True,True,0.2841,False
+2026-09-25,breakfast,Ajwaini paratha,flatbread,1.143,area_share,24,image,False,True,0.2857,False
+2026-09-25,breakfast,Vermicelli; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji; Banana,other,1.685,area_share,24,image,False,True,0.4211,False
+2026-09-25,breakfast,Aloo bhaji,sabzi,1.173,area_share,24,image,False,True,0.2932,False
+2026-09-25,dinner,Black masoor dal,dal_legume,1.353,area_share,19,image,False,True,0.1592,False
+2026-09-25,dinner,Chapati,flatbread,1.891,area_share,19,image,False,True,0.2224,False
+2026-09-25,dinner,Sprout salad; Ice cream,other,1.744,area_share,19,image,False,True,0.2052,False
+2026-09-25,dinner,Mint and onion pulao,rice,1.633,area_share,19,image,False,True,0.1922,False
+2026-09-25,dinner,Malai kofta,sabzi,1.878,area_share,19,image,False,True,0.221,False
+2026-09-25,lunch,Mix veg raita,curd,0.879,area_share,22,image,False,True,0.1204,False
+2026-09-25,lunch,Black chana,dal_legume,2.027,area_share,22,image,False,True,0.2777,False
+2026-09-25,lunch,Chapati,flatbread,1.442,area_share,22,image,False,True,0.1975,False
+2026-09-25,lunch,Green salad,other,1.068,area_share,22,image,False,True,0.1464,False
+2026-09-25,lunch,Steamed rice,rice,0.897,area_share,22,image,False,True,0.1229,False
+2026-09-25,lunch,Veg soya keema,sabzi,0.986,area_share,22,image,False,True,0.1351,False
+2026-09-26,breakfast,Curd,curd,0.959,area_share,9,image,True,True,0.2663,False
+2026-09-26,breakfast,Aloo pyaz paratha,flatbread,1.19,area_share,9,image,True,True,0.3305,False
+2026-09-26,breakfast,Veg cutlet; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Omelette,other,1.451,area_share,9,image,True,True,0.4032,False
+2026-09-26,dinner,Dal panchratan mix,dal_legume,1.293,area_share,17,image,False,True,0.168,False
+2026-09-26,dinner,Chapati,flatbread,1.322,area_share,17,image,False,True,0.1717,False
+2026-09-26,dinner,Three bean salad; Seviyan kheer,other,0.97,area_share,17,image,False,True,0.126,False
+2026-09-26,dinner,Jeera rice,rice,1.963,area_share,17,image,False,True,0.2549,False
+2026-09-26,dinner,Mix veg handi,sabzi,2.152,area_share,17,image,False,True,0.2794,False
+2026-09-26,lunch,OTC raita,curd,0.373,area_share,24,image,False,True,0.0549,False
+2026-09-26,lunch,Rajma masala,dal_legume,1.579,area_share,24,image,False,True,0.2323,False
+2026-09-26,lunch,Chapati,flatbread,1.198,area_share,24,image,False,True,0.1762,False
+2026-09-26,lunch,Green salad,other,1.165,area_share,24,image,False,True,0.1714,False
+2026-09-26,lunch,Plain rice,rice,1.378,area_share,24,image,False,True,0.2027,False
+2026-09-26,lunch,Aloo beans,sabzi,1.105,area_share,24,image,False,True,0.1625,False
+2026-09-27,breakfast,Sambhar,dal_legume,1.32,area_share,10,image,False,True,0.3299,False
+2026-09-27,breakfast,Uttapam,flatbread,1.133,area_share,10,image,False,True,0.2832,False
+2026-09-27,breakfast,Veg upma; Coconut chutney; Bread; Mix fruit jam; Pickle; Butter; Boiled egg; Bhurji,other,1.547,area_share,10,image,False,True,0.3869,False
+2026-09-27,dinner,Dal makhani,dal_legume,1.892,area_share,17,image,False,True,0.2664,False
+2026-09-27,dinner,Chapati,flatbread,2.318,area_share,17,image,False,True,0.3264,False
+2026-09-27,dinner,Red sauce pasta; Green salad; Gulab jamun,other,2.011,area_share,17,image,False,True,0.2833,False
+2026-09-27,dinner,Veg fried rice,rice,0.879,area_share,17,image,False,True,0.1238,False
+2026-09-27,lunch,Poori,flatbread,2.161,area_share,18,image,False,True,0.3179,False
+2026-09-27,lunch,Laccha onion; Green chutney,other,1.585,area_share,18,image,False,True,0.2331,False
+2026-09-27,lunch,Steamed rice,rice,1.764,area_share,18,image,False,True,0.2594,False
+2026-09-27,lunch,Aloo bhaji,sabzi,1.29,area_share,18,image,False,True,0.1897,False

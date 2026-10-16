@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+
+*.pt
+runs/
+data/raw/
+/outputs/
+vision/data/
+vision/outputs/

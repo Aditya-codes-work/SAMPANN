@@ -1,0 +1,67 @@
+# Thresholds under split/trends are first guesses; there isn't enough real data to tune them.
+
+# Must match ../classes.yaml
+emitted_classes: [rice, flatbread, dal_legume, sabzi, curd, other]
+
+# Menu class -> vision class
+menu_class_to_emitted:
+  rice: rice
+  flatbread: flatbread
+  bread_slice: other
+  dal_legume: dal_legume
+  sabzi: sabzi
+  curd: curd
+  grain_dish: other
+  egg_boiled: other
+  egg_cooked: other
+  fried_snack: other
+  sweet: other
+  salad: other
+  fruit: other
+  condiment: other
+  unknown: other
+
+# Not on the thali, so no share of plate waste
+not_on_thali_classes: [drink]
+
+# Area -> mass factor per class. All 1.0 until we measure it.
+density: {rice: 1.0, flatbread: 1.0, dal_legume: 1.0, sabzi: 1.0, curd: 1.0, other: 1.0}
+
+split:
+  min_plates: 10            # fewer ok plates than this -> low_sample
+
+trends:
+  min_appearances: 3        # fewer -> insufficient
+  last_n: 4                 # look at the last n appearances
+  m_above: 3                # above median in >= m of them -> persistent
+  margin: 0.25              # above = index > median * (1 + margin)
+
+# Repeat items: quantity notes only, never swaps
+repeat_items: [Chapati, Curd, Plain curd, Tea, Hot milk, Cold milk]
+
+menu_match_warn_below: 0.5  # warn when fewer than half a meal's dishes are on that day's printed menu
+
+paths:
+  menu: data/real/menu.csv
+  special_meals: data/real/special_meals.csv
+  dish_aliases: mappings/dish_aliases.csv
+  dish_class_overrides: mappings/dish_class_overrides.csv
+
+# SYNTHETIC data generator only. These values are assumptions.
+synthetic:
+  seed: 42
+  plates_population: 300        # plates in the whole meal (assumed)
+  plates_sampled: [5, 25]       # photographed pairs per meal, drawn uniformly (assumed)
+  p_failed_pair: 0.05
+  p_low_conf_row: 0.05
+  take_prob: {rice: 0.9, flatbread: 0.9, dal_legume: 0.85, sabzi: 0.85, curd: 0.5, other: 0.8}
+  area_before: [0.05, 0.25]     # fraction of thali per class
+  leftover_mean_default: 0.15
+  leftover_mean_planted: 0.45
+  leftover_concentration: 6     # Beta(a, b) with a + b = this
+  mask_noise_sd: 0.01           # absolute noise on each measured area
+  true_density: {rice: 1.0, flatbread: 0.6, dal_legume: 1.2, sabzi: 1.1, curd: 1.05, other: 0.9}
+  scale_ref: image              # no thali labels yet
+  planted_dishes: [Ghiya kofta, Dal bukhara, Macaroni]
+  weeks: 8
+  start_date: "2026-08-03"      # a Monday; dates are fictional

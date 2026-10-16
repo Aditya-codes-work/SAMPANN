@@ -1,0 +1,22 @@
+# Food classes the vision model outputs. Order = YOLO class index.
+emitted_classes:
+  - rice
+  - flatbread
+  - dal_legume
+  - sabzi
+  - curd
+  - other
+
+# Old Roboflow dataset (finallldataset v2) class -> new class. null means drop it.
+legacy_mapping:
+  chapati: flatbread
+  daal: dal_legume
+  dahi: curd
+  food-images: null
+  miscellaneous: other
+  rice: rice
+  sabzi: sabzi
+
+# Used as the scale reference if the model has it; never written out as food.
+# Not labelled yet.
+scale_reference_class: thali

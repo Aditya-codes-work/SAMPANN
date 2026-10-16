@@ -1,0 +1,11 @@
+plates_per_meal,density_used,area_share_wape,naive_equal_split_wape,repeats,is_synthetic
+5,1.0 (base model),0.426,0.274,10,True
+5,true (generator),0.392,0.274,10,True
+10,1.0 (base model),0.337,0.275,10,True
+10,true (generator),0.297,0.275,10,True
+25,1.0 (base model),0.243,0.274,10,True
+25,true (generator),0.181,0.274,10,True
+50,1.0 (base model),0.207,0.279,10,True
+50,true (generator),0.117,0.279,10,True
+100,1.0 (base model),0.184,0.273,10,True
+100,true (generator),0.079,0.273,10,True

@@ -1,0 +1,83 @@
+date,meal,record_type,items,kg,reading_note,source_page,is_synthetic
+2026-10-12,breakfast,plate_waste,,3.1,,"register photo 8 of 9 (upload order, 16 Oct)",False
+2026-10-12,breakfast,trim_waste,,2.8,,"register photo 8 of 9 (upload order, 16 Oct)",False
+2026-10-12,breakfast,food_sample,,1.2,,"register photo 8 of 9 (upload order, 16 Oct)",False
+2026-10-12,breakfast,kitchen_leftover,Paneer paratha; green chutney; curd; tea,1.4,one figure for the group,"register photo 8 of 9 (upload order, 16 Oct)",False
+2026-10-12,breakfast,kitchen_leftover,Hot milk; cold milk,0.0,Nil,"register photo 8 of 9 (upload order, 16 Oct)",False
+2026-10-12,breakfast,kitchen_leftover,Banana; boiled egg; omelette,0.8,one figure for the group,"register photo 8 of 9 (upload order, 16 Oct)",False
+2026-10-12,lunch,plate_waste,,5.3,,"register photo 8 of 9 (upload order, 16 Oct)",False
+2026-10-12,lunch,trim_waste,,2.5,,"register photo 8 of 9 (upload order, 16 Oct)",False
+2026-10-12,lunch,food_sample,,1.4,,"register photo 8 of 9 (upload order, 16 Oct)",False
+2026-10-12,lunch,kitchen_leftover,Pav; bhaji; plain rice,2.1,one figure for the group,"register photo 8 of 9 (upload order, 16 Oct)",False
+2026-10-12,lunch,kitchen_leftover,Green chutney; laccha onion,0.0,Nil,"register photo 8 of 9 (upload order, 16 Oct)",False
+2026-10-12,lunch,kitchen_leftover,Boondi raita; aam panna,0.0,Nil,"register photo 8 of 9 (upload order, 16 Oct)",False
+2026-10-12,dinner,plate_waste,,6.8,,"register photo 7 of 9 (upload order, 16 Oct)",False
+2026-10-12,dinner,trim_waste,,3.3,,"register photo 7 of 9 (upload order, 16 Oct)",False
+2026-10-12,dinner,food_sample,,1.2,,"register photo 7 of 9 (upload order, 16 Oct)",False
+2026-10-12,dinner,kitchen_leftover,Ghiya kofta,1.3,,"register photo 7 of 9 (upload order, 16 Oct)",False
+2026-10-12,dinner,kitchen_leftover,Dal punjabi; steam rice; fryums; chapati; jalebi,0.0,Nil each,"register photo 7 of 9 (upload order, 16 Oct)",False
+2026-10-13,breakfast,plate_waste,,3.3,,"register photo 6 of 9 (upload order, 16 Oct)",False
+2026-10-13,breakfast,trim_waste,,1.3,,"register photo 6 of 9 (upload order, 16 Oct)",False
+2026-10-13,breakfast,food_sample,,1.2,,"register photo 6 of 9 (upload order, 16 Oct)",False
+2026-10-13,breakfast,kitchen_leftover,Aloo paratha,1.3,,"register photo 6 of 9 (upload order, 16 Oct)",False
+2026-10-13,breakfast,kitchen_leftover,Peanut poha,1.2,,"register photo 6 of 9 (upload order, 16 Oct)",False
+2026-10-13,breakfast,kitchen_leftover,Tea; hot milk; cold milk; curd; cut fruit; boiled egg; egg bhurji,0.0,Nil,"register photo 6 of 9 (upload order, 16 Oct)",False
+2026-10-13,lunch,plate_waste,,7.6,,"register photo 6 of 9 (upload order, 16 Oct)",False
+2026-10-13,lunch,trim_waste,,3.2,,"register photo 6 of 9 (upload order, 16 Oct)",False
+2026-10-13,lunch,food_sample,,1.4,,"register photo 6 of 9 (upload order, 16 Oct)",False
+2026-10-13,lunch,kitchen_leftover,Mattar paneer; black masoor dal,2.6,one figure for the group,"register photo 6 of 9 (upload order, 16 Oct)",False
+2026-10-13,lunch,kitchen_leftover,Jeera rice; chapati; OTC raita; green salad; orange tang,0.0,Nil,"register photo 6 of 9 (upload order, 16 Oct)",False
+2026-10-13,dinner,plate_waste,,7.2,,"register photo 5 of 9 (upload order, 16 Oct)",False
+2026-10-13,dinner,trim_waste,,3.1,,"register photo 5 of 9 (upload order, 16 Oct)",False
+2026-10-13,dinner,food_sample,,1.0,,"register photo 5 of 9 (upload order, 16 Oct)",False
+2026-10-13,dinner,kitchen_leftover,Kadhai soya; dal bukhara; veg pulao; chapati; tossed salad; suji halwa,0.0,Nil each,"register photo 5 of 9 (upload order, 16 Oct)",False
+2026-10-14,breakfast,plate_waste,,2.8,,"register photo 4 of 9 (upload order, 16 Oct)",False
+2026-10-14,breakfast,trim_waste,,2.6,,"register photo 4 of 9 (upload order, 16 Oct)",False
+2026-10-14,breakfast,food_sample,,1.3,,"register photo 4 of 9 (upload order, 16 Oct)",False
+2026-10-14,breakfast,kitchen_leftover,Bombay sandwich; dal pyaz paratha,1.4,one figure for the group,"register photo 4 of 9 (upload order, 16 Oct)",False
+2026-10-14,breakfast,kitchen_leftover,Curd; tea; hot milk; cold milk; banana; boiled egg; omelette,0.0,Nil,"register photo 4 of 9 (upload order, 16 Oct)",False
+2026-10-14,lunch,plate_waste,,6.5,,"register photo 4 of 9 (upload order, 16 Oct)",False
+2026-10-14,lunch,trim_waste,,2.4,,"register photo 4 of 9 (upload order, 16 Oct)",False
+2026-10-14,lunch,food_sample,,1.4,,"register photo 4 of 9 (upload order, 16 Oct)",False
+2026-10-14,lunch,kitchen_leftover,Rajma; aloo mattar,2.1,one figure for the group,"register photo 4 of 9 (upload order, 16 Oct)",False
+2026-10-14,lunch,kitchen_leftover,Steam rice; green salad; cucumber raita; chapati; lemon water,0.0,Nil,"register photo 4 of 9 (upload order, 16 Oct)",False
+2026-10-14,dinner,plate_waste,,8.9,,"register photo 3 of 9 (upload order, 16 Oct)",False
+2026-10-14,dinner,trim_waste,,4.7,,"register photo 3 of 9 (upload order, 16 Oct)",False
+2026-10-14,dinner,food_sample,,2.5,reading uncertain,"register photo 3 of 9 (upload order, 16 Oct)",False
+2026-10-14,dinner,kitchen_leftover,Paneer (name unclear),0.0,Nil; dish name hard to read,"register photo 3 of 9 (upload order, 16 Oct)",False
+2026-10-14,dinner,kitchen_leftover,Tawa veg masala,1.0,,"register photo 3 of 9 (upload order, 16 Oct)",False
+2026-10-14,dinner,kitchen_leftover,Dal (name unclear),2.8,,"register photo 3 of 9 (upload order, 16 Oct)",False
+2026-10-14,dinner,kitchen_leftover,Nawabi pulao,0.0,Nil,"register photo 3 of 9 (upload order, 16 Oct)",False
+2026-10-14,dinner,kitchen_leftover,Tawa roti,0.8,,"register photo 3 of 9 (upload order, 16 Oct)",False
+2026-10-14,dinner,kitchen_leftover,Ice cream; jeera raita; green salad; cabbage salad; orange drink,0.0,Nil,"register photo 3 of 9 (upload order, 16 Oct)",False
+2026-10-14,dinner,kitchen_leftover,Tender corn soup,1.6,,"register photo 3 of 9 (upload order, 16 Oct)",False
+2026-10-15,breakfast,plate_waste,,3.1,,"register photo 2 of 9 (upload order, 16 Oct)",False
+2026-10-15,breakfast,trim_waste,,2.7,,"register photo 2 of 9 (upload order, 16 Oct)",False
+2026-10-15,breakfast,food_sample,,1.3,,"register photo 2 of 9 (upload order, 16 Oct)",False
+2026-10-15,breakfast,kitchen_leftover,Macaroni,1.2,,"register photo 2 of 9 (upload order, 16 Oct)",False
+2026-10-15,breakfast,kitchen_leftover,Boiled egg,1.3,reading uncertain (kg of egg is high),"register photo 2 of 9 (upload order, 16 Oct)",False
+2026-10-15,breakfast,kitchen_leftover,Mix veg paratha; tea; hot milk; cold milk; egg bhurji; curd; cut fruit,0.0,Nil,"register photo 2 of 9 (upload order, 16 Oct)",False
+2026-10-15,lunch,plate_waste,,5.6,,"register photo 2 of 9 (upload order, 16 Oct)",False
+2026-10-15,lunch,trim_waste,,3.4,,"register photo 2 of 9 (upload order, 16 Oct)",False
+2026-10-15,lunch,food_sample,,1.4,,"register photo 2 of 9 (upload order, 16 Oct)",False
+2026-10-15,lunch,kitchen_leftover,Kadhi pakoda; aloo beans,1.4,one figure for the group,"register photo 2 of 9 (upload order, 16 Oct)",False
+2026-10-15,lunch,kitchen_leftover,Plain rice; chapati,0.0,Nil,"register photo 2 of 9 (upload order, 16 Oct)",False
+2026-10-15,lunch,kitchen_leftover,Fryums; iced tea,1.9,one figure for the group,"register photo 2 of 9 (upload order, 16 Oct)",False
+2026-10-15,dinner,plate_waste,,6.9,,"register photo 1 of 9 (upload order, 16 Oct)",False
+2026-10-15,dinner,trim_waste,,2.3,reading uncertain,"register photo 1 of 9 (upload order, 16 Oct)",False
+2026-10-15,dinner,food_sample,,1.2,,"register photo 1 of 9 (upload order, 16 Oct)",False
+2026-10-15,dinner,kitchen_leftover,Plain rice; sirka onion; fruit custard; tandoori naan,0.0,Nil,"register photo 1 of 9 (upload order, 16 Oct)",False
+2026-10-15,dinner,kitchen_leftover,Mix dal,1.5,,"register photo 1 of 9 (upload order, 16 Oct)",False
+2026-10-15,dinner,kitchen_leftover,Kadhai paneer,1.1,,"register photo 1 of 9 (upload order, 16 Oct)",False
+2026-10-15,dinner,kitchen_leftover,Egg curry,1.2,,"register photo 1 of 9 (upload order, 16 Oct)",False
+2026-10-16,breakfast,plate_waste,,4.8,reading uncertain,"register photo 9 of 9 (upload order, 16 Oct)",False
+2026-10-16,breakfast,trim_waste,,2.1,,"register photo 9 of 9 (upload order, 16 Oct)",False
+2026-10-16,breakfast,food_sample,,1.2,,"register photo 9 of 9 (upload order, 16 Oct)",False
+2026-10-16,breakfast,kitchen_leftover,Vermicelli; aloo bhaji,1.0,one figure for the group,"register photo 9 of 9 (upload order, 16 Oct)",False
+2026-10-16,breakfast,kitchen_leftover,Ajwaini paratha; tea; hot milk; cold milk; banana,0.0,Nil,"register photo 9 of 9 (upload order, 16 Oct)",False
+2026-10-16,lunch,plate_waste,,4.8,,"register photo 9 of 9 (upload order, 16 Oct)",False
+2026-10-16,lunch,trim_waste,,3.1,,"register photo 9 of 9 (upload order, 16 Oct)",False
+2026-10-16,lunch,food_sample,,1.4,,"register photo 9 of 9 (upload order, 16 Oct)",False
+2026-10-16,lunch,kitchen_leftover,Veg soya keema; black chana,1.4,one figure for the group,"register photo 9 of 9 (upload order, 16 Oct)",False
+2026-10-16,lunch,kitchen_leftover,Mix veg raita; salad (name unclear),0.0,Nil,"register photo 9 of 9 (upload order, 16 Oct)",False
+2026-10-16,lunch,kitchen_leftover,Chapati; steamed rice,1.3,one figure for the group,"register photo 9 of 9 (upload order, 16 Oct)",False
