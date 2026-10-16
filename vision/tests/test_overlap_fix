@@ -1,0 +1,26 @@
+def measure_image(dets: list[Detection], food_classes: set[str], scale_class: str | None,
+                  shape: tuple[int, int]) -> ImageMeasure:
+    m = ImageMeasure(total_px=int(shape[0] * shape[1]))
+    thali = None
+
+    # if two food masks overlap, the pixel goes to the more confident one,
+    # so the same gravy can't be counted as both sabzi and dal
+    best_conf = np.zeros(shape[:2], dtype=float)
+    owner = np.full(shape[:2], -1, dtype=int)
+    food_dets = []
+    for d in dets:
+        if scale_class and d.cls == scale_class:
+            thali = d.mask if thali is None else (thali | d.mask)
+        elif d.cls in food_classes:
+            take = d.mask & (d.conf > best_conf)
+            best_conf[take] = d.conf
+            owner[take] = len(food_dets)
+            food_dets.append(d)
+            m.confs.setdefault(d.cls, []).append(float(d.conf))
+
+    for i, d in enumerate(food_dets):
+        px = int((owner == i).sum())
+        if px > 0:
+            m.food_px[d.cls] = m.food_px.get(d.cls, 0) + px
+    m.thali_px = int(thali.sum()) if thali is not None else 0
+    return m

@@ -1,0 +1,6 @@
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.24
+pyyaml>=6.0
+
+# for the "Measure a plate" tab also do: pip install -r vision/requirements.txt
