@@ -10,3 +10,6 @@ data/raw/
 /outputs/
 vision/data/
 vision/outputs/
+
+# trained brain models (rebuild with brain/retrain.py)
+*.pkl

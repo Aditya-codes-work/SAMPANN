@@ -1,0 +1,28 @@
+raw_name,day,meal,dish,menu_class,why
+bhaji,Monday,lunch,Pav bhaji,,register writes Monday lunch pav bhaji as Pav; bhaji
+bhaji,Friday,breakfast,Aloo bhaji,,same dish as Aloo bhaji
+mattar paneer,,,Mutter paneer,,spelling
+aloo mattar,,,Aloo mutter,,spelling
+black masoor dal,Tuesday,lunch,Black masoor ki dal,,menu spelling on Tuesday lunch
+kadhi pakoda,,,Punjabi kadhi pakoda,,menu spelling
+tandoori naan,,,Naan,,menu alternative to tandoori roti
+egg bhurji,,,Bhurji,,menu spelling
+cucumber raita,,,Mint and cucumber raita,,menu spelling
+rajma,Wednesday,lunch,Rajma raseela,,Wednesday lunch rajma
+jeera raita,,,Jeera raita,curd,not on printed menu (special meal)
+cabbage salad,,,Cabbage salad,salad,not on printed menu (special meal)
+tawa roti,,,Tawa roti,flatbread,not on printed menu (special meal)
+tawa veg masala,,,Tawa veg masala,sabzi,not on printed menu (special meal)
+nawabi pulao,,,Nawabi pulao,rice,not on printed menu (special meal)
+paneer (name unclear),,,Paneer (name unclear),sabzi,paneer dishes are sabzi in the class design
+dal (name unclear),,,Dal (name unclear),dal_legume,name hard to read in register
+salad (name unclear),,,Salad (name unclear),salad,name hard to read in register
+tender corn soup,,,Tender corn soup,drink,served in a bowl not on the thali
+tea,,,Tea,drink,glass/cup is separate from the thali
+hot milk,,,Hot milk,drink,glass/cup is separate from the thali
+cold milk,,,Cold milk,drink,glass/cup is separate from the thali
+aam panna,,,Aam panna,drink,glass is separate from the thali
+orange tang,,,Orange tang,drink,glass is separate from the thali
+lemon water,,,Lemon water,drink,glass is separate from the thali
+iced tea,,,Iced tea,drink,glass is separate from the thali
+orange drink,,,Orange drink,drink,glass is separate from the thali

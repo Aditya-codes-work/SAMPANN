@@ -1,0 +1,15 @@
+target,feature,mean_abs_effect_kg
+plate_waste_kg,last,18.77
+plate_waste_kg,special_day,6.48
+plate_waste_kg,meal,2.56
+plate_waste_kg,roll28,1.61
+plate_waste_kg,roll7,1.08
+plate_waste_kg,lag7,0.98
+plate_waste_kg,weekday,0.92
+leftover_kg,roll7,7.42
+leftover_kg,special_day,3.32
+leftover_kg,meal,2.4
+leftover_kg,last,1.97
+leftover_kg,roll28,1.23
+leftover_kg,lag7,0.94
+leftover_kg,weekday,0.52

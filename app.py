@@ -1,275 +1,469 @@
-# SAMPANN streamlit page
+# SAMPANN streamlit app
 # keep this file in the repo root (same level as vision/ and brain/)
-# run with: streamlit run app.py
+# run with: python -m streamlit run app.py
 #
-# the brain tabs just read the csv files that brain/demo.py already made,
-# so they work even without the model. the last tab needs a .pt file in vision/weights/
+# the brain tabs need brain/retrain.py and brain/insights.py to have run on the chosen data folder
+# (the "Retrain now" button in the sidebar does both). The photo tabs need a .pt file in vision/weights/
 
 import json
+import re
+import subprocess
 import sys
 import tempfile
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 import pandas as pd
 import streamlit as st
 
-from six_months_tab import show_six_months
-
 HERE = Path(__file__).resolve().parent
-OUT_DIR = HERE / "brain" / "outputs"
-REGISTER_FILE = HERE / "brain" / "data" / "real" / "register.csv"
-WEIGHTS_DIR = HERE / "vision" / "weights"
+BRAIN = HERE / "brain"
+VISION = HERE / "vision"
+WEIGHTS_DIR = VISION / "weights"
+sys.path.insert(0, str(BRAIN))
 
-SYNTH_MSG = "SYNTHETIC: the plate data behind this is generated, not real photos. Don't read these numbers as the real mess."
+import feedback  # noqa: E402
+import make_menu  # noqa: E402
+from clean_data import load_and_clean  # noqa: E402
+from utils import load_config, out_dir  # noqa: E402
+
+SYNTH_MSG = "SYNTHETIC: this data folder is generated, not the real mess. Don't read these numbers as results."
 
 st.set_page_config(page_title="SAMPANN", layout="wide")
 
 
+def data_folders():
+    found = []
+    for f in sorted(BRAIN.glob("data/**/meals.csv")):
+        if "v1_format" not in str(f):
+            found.append(str(f.parent.relative_to(BRAIN)))
+    return found
+
+
 @st.cache_data
-def load_csv(path):
-    return pd.read_csv(path)
+def load_data(folder, stamp):
+    # stamp changes when a csv in the folder changes, so the cache refreshes
+    return load_and_clean(folder)
 
 
-@st.cache_resource
-def load_model(path, conf):
-    import measure_pairs
-    return measure_pairs.YoloSegmenter(Path(path), conf=conf)
+def folder_stamp(folder):
+    return sum(p.stat().st_mtime for p in (BRAIN / folder).glob("*.csv"))
 
 
-def get_runs():
-    # a run = any folder inside brain/outputs that has dish_plate_waste.csv
-    runs = []
-    for f in OUT_DIR.glob("*/dish_plate_waste.csv"):
-        runs.append(f.parent.name)
-    return sorted(runs)
+def read_if(path):
+    return pd.read_csv(path) if path.exists() else None
 
 
-def check_synthetic(df, run_name):
-    if "SYNTHETIC" in run_name.upper():
-        return True
-    if "is_synthetic" not in df.columns:
-        return False
-    return df["is_synthetic"].astype(str).str.lower().isin(["true", "1"]).any()
-
-
-def show_register():
-    st.subheader("Waste register (real)")
-    st.caption("Copied by hand from the mess register photos, 12-16 Oct 2026. "
-               "These kg values are real, a few readings were hard to read.")
-
-    reg = load_csv(REGISTER_FILE)
-    reg["meal_name"] = reg["date"] + " " + reg["meal"]
-
-    # plate waste and trim waste side by side for each meal
-    sub = reg[reg["record_type"].isin(["plate_waste", "trim_waste"])]
-    table = sub.pivot_table(index="meal_name", columns="record_type", values="kg", aggfunc="sum")
-    st.bar_chart(table, x_label="meal", y_label="kg", stack=False)
-
-    plate = reg[reg["record_type"] == "plate_waste"]
-    col1, col2, col3 = st.columns(3)
-    col1.metric("Meals", len(plate))
-    col2.metric("Total plate waste (kg)", round(plate["kg"].sum(), 1))
-    col3.metric("Avg plate waste per meal (kg)", round(plate["kg"].mean(), 2))
-    st.caption("We don't have attendance yet, so can't get grams per person.")
-
-    with st.expander("See full register"):
-        st.dataframe(reg.drop(columns=["meal_name"]), hide_index=True)
-
-
-def show_dish_waste(run, synthetic):
-    st.subheader("Plate waste per dish")
-    if synthetic:
+def show_plan(folder, d, cfg):
+    st.subheader("Daily quantity plan")
+    if d["synthetic"]:
         st.error(SYNTH_MSG)
+    import plan_day
 
-    df = load_csv(OUT_DIR / run / "dish_plate_waste.csv")
-    df["meal_name"] = df["date"] + " " + df["meal"]
-    meal = st.selectbox("Meal", sorted(df["meal_name"].unique()))
-    df = df[df["meal_name"] == meal]
-    row = df.iloc[0]
-
-    col1, col2, col3 = st.columns(3)
-    col1.metric("Bin plate waste (kg)", round(df["est_plate_waste_kg"].sum(), 2))
-    col2.metric("Plates photographed", int(row["n_plates"]))
-    col3.metric("Special meal", "yes" if row["is_special"] else "no")
-    if row["low_sample"]:
-        st.warning("Not many plates photographed for this meal (below min_plates in config.yaml), so don't trust this split much.")
-
-    kg = df.set_index("dish")["est_plate_waste_kg"].sort_values(ascending=False)
-    st.bar_chart(kg, y_label="estimated kg", horizontal=True)
-    st.caption("Dishes with ';' between them are in the same vision class so we can't split them.")
-    st.dataframe(df[["dish", "visual_class", "est_plate_waste_kg", "share", "method", "scale_ref"]],
-                 hide_index=True)
-
-
-def show_trends(run, synthetic):
-    st.subheader("Trends and suggestions")
-    if synthetic:
-        st.error(SYNTH_MSG)
-
-    flags = load_csv(OUT_DIR / run / "dish_flags.csv")
-    counts = flags["trend"].value_counts()
-    cols = st.columns(len(counts))
-    i = 0
-    for trend, n in counts.items():
-        cols[i].metric(trend, int(n))
-        i += 1
-    st.caption("The thresholds in config.yaml are just first guesses for now, not tuned.")
-
-    options = list(counts.index)
-    default = ["persistent"] if "persistent" in options else options
-    picked = st.multiselect("Show", options, default=default)
-    flags = flags[flags["trend"].isin(picked)].sort_values("avg_waste_index", ascending=False)
-    st.dataframe(flags[["dish", "slot", "trend", "suggestion", "avg_waste_kg", "avg_waste_index",
-                        "class_median_index", "n_appearances", "visual_class"]], hide_index=True)
+    menu = d["menu"]
+    default = date.today() + timedelta(days=1)
+    if menu is not None and len(menu):
+        later = menu[menu["date"] > d["production"]["date"].max()]
+        if len(later):
+            default = pd.Timestamp(later["date"].min()).date()
+    c1, c2, c3 = st.columns(3)
+    day = c1.date_input("Date", default)
+    meal = c2.selectbox("Meal", cfg["meals"], index=1)
+    level = c3.selectbox("Cook at", cfg["quantiles"], index=cfg["quantiles"].index(cfg["plan"]["default_level"]),
+                         format_func=lambda q: f"P{int(q * 100)}")
+    own_head = st.checkbox("I know the headcount")
+    head = st.number_input("Headcount", min_value=1, value=400) if own_head else None
+    if not st.button("Make plan"):
+        return
+    try:
+        plan = plan_day.make_plan(folder, day.isoformat(), meal, head, level, d=d, cfg=cfg)
+    except SystemExit as e:
+        st.error(str(e))
+        return
+    st.session_state["plan"] = plan
 
 
-def show_split_check():
-    st.subheader("How good is the split? (SYNTHETIC)")
-    st.error("SYNTHETIC: this compares our split with the fake 'true' values from the generator. "
-             "It only tests the method.")
-
-    metrics_file = OUT_DIR / "SYNTHETIC_metrics.json"
-    if metrics_file.exists():
-        metrics = json.loads(metrics_file.read_text())
+def show_plan_table(folder, d):
+    plan = st.session_state.get("plan")
+    if plan is None:
+        return
+    st.metric("Headcount", int(plan["headcount"].iloc[0]), help=plan["headcount_source"].iloc[0])
+    table = plan[["dish", "served_p50_kg", "served_p80_kg", "served_p90_kg", "cook_kg",
+                  "expected_leftover_kg", "expected_bin_kg", "note"]].copy()
+    table["staff_kg"] = table["cook_kg"]
+    table["reason"] = ""
+    edited = st.data_editor(table, hide_index=True, disabled=list(table.columns[:-2]), key="plan_editor")
+    st.caption("P50 = half the time students take less than this. cook_kg is the line you picked. "
+               "Change staff_kg if you want to cook a different amount; it's saved as feedback.")
+    if st.button("Save my changes"):
         rows = []
-        for run in metrics:
-            for method in ["area_share", "naive_equal_split"]:
-                m = metrics[run][method]
-                rows.append([run, method, m["wape"], m["mae_kg"], m["rows"]])
-        st.dataframe(pd.DataFrame(rows, columns=["run", "method", "WAPE", "MAE kg", "rows"]),
-                     hide_index=True)
-        st.caption("WAPE = total abs error in kg / total true kg (lower is better). "
-                   "Right now with 5-25 plates per meal the equal split is actually better than the area split.")
+        for r, e in zip(plan.itertuples(), edited.itertuples()):
+            if abs(e.staff_kg - r.cook_kg) > 0.05:
+                rows.append({"date": r.date, "meal": r.meal, "dish": r.dish, "suggested_kg": r.cook_kg,
+                             "staff_kg": e.staff_kg, "reason": e.reason})
+        if rows:
+            feedback.add_overrides(folder, d["synthetic"], rows)
+            st.success(f"saved {len(rows)} changes")
+        else:
+            st.info("nothing changed")
 
-    size_file = OUT_DIR / "SYNTHETIC_sample_size.csv"
-    if size_file.exists():
-        size = load_csv(size_file)
-        st.write("**Split error vs number of plates per meal**")
-        lines = size.pivot_table(index="plates_per_meal", columns="density_used", values="area_share_wape")
-        lines["equal split"] = size.groupby("plates_per_meal")["naive_equal_split_wape"].mean()
-        st.line_chart(lines, x_label="plates per meal", y_label="WAPE")
+
+def show_menu(folder, d, cfg):
+    st.subheader("Next month's menu draft")
+    if d["synthetic"]:
+        st.error(SYNTH_MSG)
+    last = d["production"]["date"].max()
+    nxt = (pd.Timestamp(last).to_period("M") + 1).strftime("%Y-%m")
+    month = st.text_input("Month (YYYY-MM)", nxt)
+    if st.button("Make draft"):
+        with st.spinner("Picking dishes..."):
+            try:
+                draft, summary = make_menu.make_draft(folder, month, d=d, cfg=cfg)
+            except SystemExit as e:
+                st.error(str(e))
+                return
+        st.session_state["draft"] = (month, draft)
+    if "draft" not in st.session_state:
+        return
+    month, draft = st.session_state["draft"]
+    md = out_dir(BRAIN / folder, d["synthetic"]) / f"menu_draft_{month}.md"
+    if md.exists():
+        with st.expander("Draft notes and estimated waste", expanded=True):
+            st.markdown(md.read_text())
+    st.caption("Edit the dish names, add or delete rows, then approve. Staples are dishes served almost every day.")
+    edited = st.data_editor(draft[["date", "weekday", "meal", "category", "dish", "staple", "waste_per_head_g",
+                                   "served_per_head_g", "times_served_before"]],
+                            hide_index=True, num_rows="dynamic", key="menu_editor")
+    reason = st.text_input("Reason for the changes (optional)")
+    if st.button("Approve this menu"):
+        n = make_menu.approve(folder, month, draft, edited.dropna(subset=["dish"]), reason)
+        st.success(f"menu for {month} saved to menu.csv, {n} edits saved as feedback")
+        load_data.clear()
+
+
+def show_insights(folder, d):
+    st.subheader("Waste insights")
+    if d["synthetic"]:
+        st.error(SYNTH_MSG)
+    out = out_dir(BRAIN / folder, d["synthetic"])
+    flags = read_if(out / "dish_flags.csv")
+    if flags is None:
+        st.info("No insights yet. Press 'Retrain now' in the sidebar.")
+        return
+    counts = flags["flag"].value_counts()
+    cols = st.columns(max(len(counts), 1))
+    for i, (name, n) in enumerate(counts.items()):
+        cols[i].metric(name, int(n))
+    picked = st.multiselect("Show flags", list(counts.index), default=list(counts.index))
+    st.dataframe(flags[flags["flag"].isin(picked)][["dish", "meal", "flag", "detail", "first_alarm"]], hide_index=True)
+    why = read_if(out / "shap_flagged.csv")
+    if why is not None and len(why):
+        with st.expander("Why the model expected what it did (SHAP)"):
+            st.dataframe(why, hide_index=True)
+
+    st.write("**Bin waste per dish, register only**")
+    rates = read_if(out / "bin_rates.csv")
+    if rates is not None:
+        top = rates[~rates["low_data"]].head(15).set_index("dish")["bin_rate"]
+        st.bar_chart(top, horizontal=True, y_label="share of served kg in the bin")
+        st.caption("Dishes in an inseparable group are always served together, so the register can't split them.")
+
+    st.write("**Register only vs vision assisted (side by side)**")
+    agree = read_if(out / "bin_agreement.csv")
+    sbs = read_if(out / "bin_side_by_side.csv")
+    if sbs is None:
+        st.info("No plate_signal.csv in this data folder yet, so only the register-only split exists.")
+    else:
+        st.dataframe(agree, hide_index=True)
+        meals = sorted((sbs["date"] + " " + sbs["meal"]).unique())
+        pick = st.selectbox("Meal", meals, index=len(meals) - 1)
+        one = sbs[(sbs["date"] + " " + sbs["meal"]) == pick]
+        st.dataframe(one[["vision_class", "dishes", "bin_kg_register_only", "bin_kg_vision", "diff_kg",
+                          "mean_leftover_level", "plates_with_leftover", "n_plates"]], hide_index=True)
+        st.caption("There is no true answer per dish on real data, so this shows agreement, not accuracy.")
+
+    report = out / "retrain_report.md"
+    if report.exists():
+        with st.expander("Model backtests (retrain_report.md)"):
+            st.markdown(report.read_text())
+    shap = read_if(out / "shap_global.csv")
+    if shap is not None:
+        with st.expander("What moves the demand forecast (SHAP)"):
+            st.bar_chart(shap.set_index("feature")["mean_abs_effect_g_per_head"], horizontal=True)
+
+
+def show_after_photo(folder, d):
+    st.subheader("After photos -> plate signal")
+    script = VISION / "src" / "leftover_signal.py"
+    weights = sorted(WEIGHTS_DIR.glob("*.pt"))
+    if not script.exists():
+        st.info("vision/src/leftover_signal.py is missing.")
+        return
+    if not weights:
+        st.info("No trained model yet: copy the .pt from Colab into vision/weights/ and refresh.")
+        return
+    if d["synthetic"]:
+        st.warning("This is a SYNTHETIC data folder. Real photos are not added to it; pick data/real in the sidebar.")
+        return
+    w = st.selectbox("Weights", weights, format_func=lambda p: p.name)
+    c1, c2 = st.columns(2)
+    day = c1.date_input("Date", date.today(), key="photo_day")
+    meal = c2.selectbox("Meal", ["breakfast", "lunch", "dinner"], key="photo_meal")
+    files = st.file_uploader("After photos", type=["jpg", "jpeg", "png"], accept_multiple_files=True)
+    if not files or not st.button("Run vision"):
+        return
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        photos = tmp / "photos"
+        photos.mkdir()
+        for i, f in enumerate(files):
+            # name them like the camera rule so photo_id is unique: date_meal_id_after
+            stem = re.sub(r"[^A-Za-z0-9-]", "-", Path(f.name).stem) + f"-{i}"
+            (photos / f"{day.isoformat()}_{meal}_{stem}_after{Path(f.name).suffix.lower()}").write_bytes(f.getvalue())
+        cmd = [sys.executable, str(script), "--weights", str(w), "--photos", str(photos), "--out", str(tmp / "out"),
+               "--date", day.isoformat(), "--meal", meal]
+        with st.spinner("Running the model..."):
+            res = subprocess.run(cmd, capture_output=True, text=True, cwd=str(VISION))
+        if res.returncode != 0:
+            st.error("leftover_signal.py failed:\n" + res.stderr[-2000:])
+            return
+        if res.stderr:
+            st.caption(res.stderr[-1000:])
+        added = 0
+        for name in ["plate_signal.csv", "photo_status.csv"]:
+            new = pd.read_csv(tmp / "out" / name, dtype=str, keep_default_na=False)
+            path = BRAIN / folder / name
+            if path.exists():
+                old = pd.read_csv(path, dtype=str, keep_default_na=False)
+                old = old[~old["photo_id"].isin(new["photo_id"])]
+                new = pd.concat([old, new], ignore_index=True)
+            new.to_csv(path, index=False)
+            if name == "photo_status.csv":
+                added = len(files)
+        signal = pd.read_csv(tmp / "out" / "plate_signal.csv")
+    st.success(f"added {added} photos to {folder}/plate_signal.csv. Run 'Retrain now' to update the insights.")
+    st.dataframe(signal, hide_index=True)
+    if signal["leftover_level"].isna().all():
+        st.caption("leftover_level is blank until vision/src/make_reference.py has been run (see GUIDE.md).")
+    load_data.clear()
+
+
+def show_log(folder, d, cfg):
+    st.subheader("Log what was cooked and wasted")
+    if d["synthetic"]:
+        st.warning("This is a SYNTHETIC data folder. Pick data/real in the sidebar to log real meals.")
+        return
+    c1, c2 = st.columns(2)
+    day = c1.date_input("Date", date.today(), key="log_day").isoformat()
+    meal = c2.selectbox("Meal", cfg["meals"], key="log_meal")
+    c1, c2, c3 = st.columns(3)
+    head = c1.number_input("Headcount (plates)", min_value=0, value=0)
+    bin_kg = c2.number_input("Bin kg (plate scraps)", min_value=0.0, value=0.0, step=0.1)
+    special = c3.text_input("Special day (blank if normal)", "")
+    dishes = []
+    if d["menu"] is not None:
+        dishes = d["menu"][(d["menu"]["date"] == day) & (d["menu"]["meal"] == meal)]["dish"].tolist()
+    table = pd.DataFrame({"dish": dishes, "cooked_kg": [None] * len(dishes), "leftover_kg": [None] * len(dishes)})
+    st.caption("Dishes come from menu.csv for that day. Add rows for anything else that was served.")
+    rows = st.data_editor(table, hide_index=True, num_rows="dynamic", key="log_editor")
+    if not st.button("Save"):
+        return
+    rows = rows.dropna(subset=["dish"])
+    if head <= 0 or rows.empty:
+        st.error("Enter the headcount and at least one dish.")
+        return
+    data = BRAIN / folder
+    meals = pd.read_csv(data / "meals.csv", dtype=str, keep_default_na=False)
+    prod = pd.read_csv(data / "production.csv", dtype=str, keep_default_na=False)
+    meals = meals[~((meals["date"] == day) & (meals["meal"] == meal))]
+    prod = prod[~((prod["date"] == day) & (prod["meal"] == meal))]
+    new_meal = pd.DataFrame([{"date": day, "meal": meal, "headcount": head, "bin_kg": bin_kg, "special_day": special}])
+    new_prod = rows.assign(date=day, meal=meal)[["date", "meal", "dish", "cooked_kg", "leftover_kg"]]
+    pd.concat([meals, new_meal], ignore_index=True).to_csv(data / "meals.csv", index=False)
+    pd.concat([prod, new_prod], ignore_index=True).to_csv(data / "production.csv", index=False)
+    st.success(f"saved {day} {meal} ({len(new_prod)} dishes). If it was already there, it was replaced.")
+    load_data.clear()
 
 
 def show_plate():
+    # same as the baseline app: one before/after pair, areas only
     st.subheader("Measure a plate (before / after)")
-
     weights = sorted(WEIGHTS_DIR.glob("*.pt"))
     if len(weights) == 0:
-        st.info("Model not trained yet, there's no .pt file in vision/weights/. "
-                "Once Colab finishes, copy sampann_seg_v1.pt into vision/weights/ and refresh.")
+        st.info("Model not trained yet, there's no .pt file in vision/weights/.")
         return
-
-    # measure_pairs.py is in vision/src so add that to the path
-    sys.path.insert(0, str(HERE / "vision" / "src"))
+    sys.path.insert(0, str(VISION / "src"))
     try:
         import measure_pairs
-        from common import load_classes
     except ImportError as e:
-        st.error(f"Couldn't import the vision code: {e}. Try: pip install -r vision/requirements.txt")
+        st.error(f"Couldn't import the vision code: {e}. Try: python -m pip install -r vision/requirements.txt")
         return
-
-    st.warning("UNVERIFIED: the baseline was trained mostly on web photos of full plates, "
-               "and we haven't checked its leftover numbers against the scale yet.")
-
-    weight_file = st.selectbox("Weights", weights, format_func=lambda p: p.name)
-    conf = st.slider("Min confidence", 0.05, 0.9, 0.25, 0.05,
-                     help="same as --conf in measure_pairs.py")
+    import yaml
+    weight_file = st.selectbox("Weights", weights, format_func=lambda p: p.name, key="pair_w")
+    conf = st.slider("Min confidence", 0.05, 0.9, 0.25, 0.05)
     col1, col2 = st.columns(2)
-    meal = col1.selectbox("Meal", ["breakfast", "lunch", "dinner"])
-    day = col2.date_input("Date", date.today())
+    meal = col1.selectbox("Meal", ["breakfast", "lunch", "dinner"], key="pair_meal")
+    day = col2.date_input("Date", date.today(), key="pair_day")
     before_file = col1.file_uploader("Before photo", type=["jpg", "jpeg", "png"])
     after_file = col2.file_uploader("After photo", type=["jpg", "jpeg", "png"])
     if before_file is None or after_file is None:
         return
-
-    try:
-        model = load_model(str(weight_file), conf)
-    except Exception as e:
-        st.error(f"Couldn't load the model: {e}")
-        return
-
-    classes = load_classes(HERE / "classes.yaml")
-    model_classes = set(model.names.values())
-    food = model_classes & set(classes["emitted_classes"])
+    model = measure_pairs.YoloSegmenter(Path(weight_file), conf=conf)
+    classes = yaml.safe_load(open(HERE / "classes.yaml"))
+    names = set(model.names.values())
+    food = names & set(classes["emitted_classes"])
     thali = classes.get("scale_reference_class")
-    if thali not in model_classes:
-        thali = None
-    if not food:
-        st.error("This model doesn't have any of our classes from classes.yaml, wrong weights file?")
-        return
-
-    with st.spinner("Running model..."):
-        with tempfile.TemporaryDirectory() as tmp:
-            tmp = Path(tmp)
-            measures = []
-            for name, f in [("before", before_file), ("after", after_file)]:
-                img_path = tmp / (name + Path(f.name).suffix.lower())
-                img_path.write_bytes(f.getvalue())
-                dets, shape = model(str(img_path), tmp / "overlays")
-                measures.append(measure_pairs.measure_image(dets, food, thali, shape))
-
-            pair = measure_pairs.Pair("upload", day.isoformat(), meal, "before", "after")
-            status, rows = measure_pairs.rows_for_pair(pair, measures[0], measures[1], weight_file.name)
-
-            # read the overlay images before the temp folder gets deleted
-            overlays = {}
-            for p in (tmp / "overlays").glob("*"):
-                overlays[p.stem] = p.read_bytes()
-
-    col1, col2 = st.columns(2)
+    thali = thali if thali in names else None
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        measures = []
+        for name, f in [("before", before_file), ("after", after_file)]:
+            p = tmp / (name + Path(f.name).suffix.lower())
+            p.write_bytes(f.getvalue())
+            dets, shape = model(str(p), tmp / "overlays")
+            measures.append(measure_pairs.measure_image(dets, food, thali, shape))
+        pair = measure_pairs.Pair("upload", day.isoformat(), meal, "before", "after")
+        status, rows = measure_pairs.rows_for_pair(pair, measures[0], measures[1], weight_file.name)
+        overlays = {p.stem: p.read_bytes() for p in (tmp / "overlays").glob("*")}
     if "before" in overlays:
         col1.image(overlays["before"], caption="Before (with masks)")
     if "after" in overlays:
         col2.image(overlays["after"], caption="After (with masks)")
-
     if status["status"] != "ok":
-        st.error("No food found in the before photo, can't measure this pair.")
+        st.error("No food found in the before photo.")
         return
+    st.dataframe(pd.DataFrame(rows)[["visual_class", "area_before", "area_after", "leftover_fraction",
+                                     "confidence", "qc_flag"]], hide_index=True)
 
-    result = pd.DataFrame(rows)
-    st.dataframe(result[["visual_class", "area_before", "area_after", "leftover_fraction",
-                         "confidence", "qc_flag"]], hide_index=True)
-    if status["scale_ref"] == "thali":
-        st.caption("Areas are a fraction of the thali.")
-    else:
-        st.caption("Areas are a fraction of the whole photo (no thali found).")
-    st.caption("leftover_fraction = area after / area before. No grams yet, that needs the scale calibration.")
+
+def show_campus():
+    # campus waste mode: the mess export, no headcount and no cooked kg (see brain/waste_model.py)
+    st.subheader("Campus waste (mess export)")
+    campus = BRAIN / "data" / "campus"
+    raw = BRAIN / "data" / "mess_raw"
+    out = out_dir(campus, False)
+    st.caption("REAL data, whole campus. All kg are totals for all halls, not per head. There is no "
+               "cooking plan here because the export has no cooked kg.")
+    if st.button("Convert and retrain campus models"):
+        import convert_mess
+        import waste_model
+        with st.spinner("Converting the xlsx files and backtesting (under a minute)..."):
+            try:
+                convert_mess.convert(raw, campus)
+                waste_model.run(campus)
+                st.success("done")
+            except SystemExit as e:
+                st.error(str(e))
+    meals_file = campus / "waste_meals.csv"
+    champ_file = out_dir(campus, False, "models") / "waste_champion.json"
+    if not meals_file.exists() or not champ_file.exists():
+        st.info(f"Put the monthly xlsx files in {raw} and press the button above.")
+        return
+    meals = pd.read_csv(meals_file)
+    champ = json.loads(champ_file.read_text())
+    c1, c2, c3 = st.columns(3)
+    c1.metric("Meals", len(meals), help=f"{meals['date'].min()} to {meals['date'].max()}")
+    c2.metric("Plate waste model", champ["plate_waste_kg"]["model"], f"WAPE {champ['plate_waste_kg']['wape']}",
+              delta_color="off")
+    c3.metric("Leftover model", champ["leftover_kg"]["model"], f"WAPE {champ['leftover_kg']['wape']}",
+              delta_color="off")
+
+    st.write("**Next 7 days (campus kg)**")
+    fc = read_if(out / "waste_forecast_next7.csv")
+    if fc is not None:
+        pick = st.radio("Show", ["plate_waste_kg", "leftover_kg"], horizontal=True,
+                        format_func=lambda t: "Plate waste (bin)" if t == "plate_waste_kg" else "Cooked leftover (pots)")
+        st.dataframe(fc[fc["target"] == pick].drop(columns="target"), hide_index=True)
+        st.caption("p50 = middle guess. p80 / p90 = actual was below this line 80% / 90% of the time in the backtests.")
+
+    st.write("**Per day, all meals**")
+    daily = meals.groupby("date")[["plate_waste_kg", "leftover_kg"]].sum()
+    daily.index = pd.to_datetime(daily.index)
+    st.line_chart(daily, y_label="kg per day")
+    terms = meals.groupby("term")["plate_waste_kg"].agg(["count", "mean"]).round(1)
+    st.caption("Parts of the year come from data/campus/calendar.csv: " +
+               ", ".join(f"{t} {int(r['count'])} meals, {r['mean']} kg per meal" for t, r in terms.iterrows()))
+
+    cats = read_if(out / "leftover_categories.csv")
+    if cats is not None:
+        st.write("**Cooked leftover by category (term days)**")
+        st.bar_chart(cats.head(12).set_index("item")["total_kg"], horizontal=True, y_label="kg")
+    halls = read_if(out / "halls.csv")
+    if halls is not None and len(halls):
+        st.write("**Halls, leftover kg per meal (from late August)**")
+        st.dataframe(halls, hide_index=True)
+    fl = read_if(out / "leftover_flags.csv")
+    if fl is not None and len(fl):
+        st.write("**Leftover flags**")
+        st.dataframe(fl[["item", "meal", "flag", "detail"]], hide_index=True)
+    report = out / "waste_report.md"
+    if report.exists():
+        with st.expander("Full report with backtests (waste_report.md)"):
+            st.markdown(report.read_text())
+    issues = read_if(campus / "issues.csv")
+    if issues is not None and len(issues):
+        with st.expander(f"Conversion issues ({len(issues)})"):
+            st.dataframe(issues, hide_index=True)
 
 
 # main page
 st.title("SAMPANN - mess food waste")
-
-runs = get_runs()
-run = None
-synthetic = False
+cfg = load_config()
+folders = data_folders()
 with st.sidebar:
-    st.header("Brain run")
-    if len(runs) == 0:
-        st.warning("No runs found in brain/outputs. Run python demo.py inside brain/ first.")
+    st.header("Data")
+    if not folders:
+        st.error("No data folder with meals.csv found under brain/data/.")
+        st.stop()
+    folder = st.selectbox("Data folder", folders)
+    if st.session_state.get("folder") != folder:
+        # a plan or draft from another folder must not show up here
+        st.session_state.pop("plan", None)
+        st.session_state.pop("draft", None)
+        st.session_state["folder"] = folder
+    try:
+        d = load_data(folder, folder_stamp(folder))
+    except Exception as e:
+        st.error(f"Couldn't load {folder}: {e}")
+        st.stop()
+    if d["synthetic"]:
+        st.error("SYNTHETIC data")
+    st.write(f"{d['meals']['date'].min()} to {d['meals']['date'].max()}, {len(d['meals'])} meals")
+    issues = d["issues"]
+    if len(issues):
+        with st.expander(f"Data issues ({len(issues)})"):
+            st.dataframe(issues, hide_index=True)
+    champ = out_dir(BRAIN / folder, d["synthetic"], "models") / "champion.json"
+    if champ.exists():
+        c = json.loads(champ.read_text())
+        st.caption(f"Models {c['version']}: headcount {c['headcount']['model']}, demand {c['demand']['model']}")
     else:
-        run = st.selectbox("Outputs folder", runs)
-        synthetic = check_synthetic(load_csv(OUT_DIR / run / "dish_plate_waste.csv"), run)
-        if synthetic:
-            st.error("SYNTHETIC run")
-        report = OUT_DIR / run / "run_report.md"
-        if report.exists():
-            with st.expander("run_report.md"):
-                st.markdown(report.read_text())
+        st.warning("No trained models for this folder yet.")
+    if st.button("Retrain now"):
+        import insights
+        import retrain
+        with st.spinner("Backtesting and training (a minute or two)..."):
+            try:
+                retrain.retrain(folder)
+                insights.run(folder)
+                st.success("done")
+            except SystemExit as e:
+                st.error(str(e))
 
-tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs(["Waste register", "Per-dish waste", "Trends", "Split check",
-                                              "Measure a plate", "Six months"])
-with tab1:
-    show_register()
-with tab2:
-    if run:
-        show_dish_waste(run, synthetic)
-with tab3:
-    if run:
-        show_trends(run, synthetic)
-with tab4:
-    show_split_check()
-with tab5:
+tabs = st.tabs(["Campus waste", "Daily plan", "Menu draft", "Waste insights", "After photos", "Log actuals",
+                "Measure a plate"])
+with tabs[0]:
+    show_campus()
+with tabs[1]:
+    show_plan(folder, d, cfg)
+    show_plan_table(folder, d)
+with tabs[2]:
+    show_menu(folder, d, cfg)
+with tabs[3]:
+    show_insights(folder, d)
+with tabs[4]:
+    show_after_photo(folder, d)
+with tabs[5]:
+    show_log(folder, d, cfg)
+with tabs[6]:
     show_plate()
-with tab6:
-    show_six_months()

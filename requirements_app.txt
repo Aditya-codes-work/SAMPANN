@@ -1,0 +1,3 @@
+# the app plus the brain. For the photo tabs also install vision/requirements.txt
+-r brain/requirements.txt
+streamlit>=1.40

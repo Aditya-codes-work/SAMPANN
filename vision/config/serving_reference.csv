@@ -1,0 +1,13 @@
+cls,scale_ref,normal_area,n_plates,source
+rice,thali,,0,not measured yet - run make_reference.py
+flatbread,thali,,0,not measured yet - run make_reference.py
+dal_legume,thali,,0,not measured yet - run make_reference.py
+sabzi,thali,,0,not measured yet - run make_reference.py
+curd,thali,,0,not measured yet - run make_reference.py
+other,thali,,0,not measured yet - run make_reference.py
+rice,image,,0,not measured yet - run make_reference.py
+flatbread,image,,0,not measured yet - run make_reference.py
+dal_legume,image,,0,not measured yet - run make_reference.py
+sabzi,image,,0,not measured yet - run make_reference.py
+curd,image,,0,not measured yet - run make_reference.py
+other,image,,0,not measured yet - run make_reference.py

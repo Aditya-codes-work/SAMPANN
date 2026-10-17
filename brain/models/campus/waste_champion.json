@@ -1,0 +1,15 @@
+{
+  "plate_waste_kg": {
+    "model": "xgboost",
+    "wape": 0.1197,
+    "best_baseline": "baseline_mean"
+  },
+  "leftover_kg": {
+    "model": "baseline_mean",
+    "wape": 0.2306,
+    "best_baseline": "baseline_mean"
+  },
+  "version": "20261018_0410",
+  "trained_to": "2026-09-30",
+  "synthetic": false
+}

@@ -1,33 +1,37 @@
 # SAMPANN
 
-Food waste tracking for our hostel mess. We photograph thalis before and after a meal and
-a segmentation model measures how much of each food is left. The mess already weighs the
-plate waste bin every meal, so we use the leftover areas to split that weight across the
-dishes that were served, then look for dishes that keep getting wasted.
+Food waste planning for our hostel mess. Two loops:
+- daily: for tomorrow's fixed menu and expected headcount, how many kg of each dish to cook
+- monthly: a draft of next month's menu with fewer high-waste dishes, which the mess staff edit
+
+The brain learns from the mess registers (cooked kg and pot leftovers per dish, plates counted
+and bin kg per meal). Vision reads after-plate photos and says which food is left on plates,
+which splits the bin kg across dishes.
 
 ```
-classes.yaml   food classes used by both parts
-vision/        segmentation model + before/after plate measurement
-brain/         per-dish waste from the mess register, trends, menu suggestions
-legacy/        older detection code
+GUIDE.md            step-by-step guide for everything (start here)
+app.py              streamlit app: daily plan, menu draft, waste insights, photos, logging
+classes.yaml        food classes used by vision and brain
+brain/              forecasts, quantity plan, bin split, flags, menu generator
+vision/             segmentation model, labelling tools, after-photo leftover signal
+templates/          empty CSVs with the right columns for the mess data
+requirements_app.txt
 ```
 
-`vision` writes `pairs_processed.csv` and `plate_measurements.csv`; `brain` reads them.
-That is the only link between the two.
+## Setup (short version, details in GUIDE.md)
+
+```
+python -m venv .venv
+.venv\Scripts\activate                       # Mac/Linux: source .venv/bin/activate
+python -m pip install -r requirements_app.txt
+python -m pip install -r vision/requirements.txt   # only for the photo parts
+cd brain && python -m pytest tests && cd ..
+cd vision && python -m pytest tests && cd ..
+python -m streamlit run app.py
+```
 
 ## Status
 
-Both parts run and have tests. The segmentation model hasn't been trained on Colab yet and
-no real before/after pairs have been measured, so every result in the repo so far is
-**synthetic** (anything synthetic has SYNTHETIC in its file name or an `is_synthetic` column).
-
-## Setup
-
-Each part has its own venv and requirements. See `vision/README.md` and `brain/README.md`.
-
-```bash
-cd vision
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-python -m pytest tests
-```
+Code BUILT with tests (brain 24, vision 62). Every number so far comes from SYNTHETIC data or
+toy images; anything synthetic has SYNTHETIC in its name. Real results need the six months of
+registers (brain) and labelled mess photos (vision).

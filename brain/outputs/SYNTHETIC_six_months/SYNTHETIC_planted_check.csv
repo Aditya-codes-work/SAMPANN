@@ -1,0 +1,5 @@
+dish,planted,rank_by_bin_rate,flags,is_synthetic
+Dal bukhara,high bin rate,2,high_bin_rate,True
+Ghiya kofta,high bin rate,3,demand_down; high_bin_rate,True
+Kadhai soya,demand drop in last month,10,demand_down; leftover_up,True
+Macaroni,high bin rate,1,demand_up; high_bin_rate,True

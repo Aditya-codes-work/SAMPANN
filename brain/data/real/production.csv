@@ -1,0 +1,107 @@
+date,meal,dish,cooked_kg,leftover_kg,leftover_group,note
+2026-10-12,breakfast,Paneer paratha,,1.4,g1,one figure for the group
+2026-10-12,breakfast,green chutney,,1.4,g1,one figure for the group
+2026-10-12,breakfast,curd,,1.4,g1,one figure for the group
+2026-10-12,breakfast,tea,,1.4,g1,one figure for the group
+2026-10-12,breakfast,Hot milk,,0.0,,Nil
+2026-10-12,breakfast,cold milk,,0.0,,Nil
+2026-10-12,breakfast,Banana,,0.8,g2,one figure for the group
+2026-10-12,breakfast,boiled egg,,0.8,g2,one figure for the group
+2026-10-12,breakfast,omelette,,0.8,g2,one figure for the group
+2026-10-12,lunch,Pav,,2.1,g1,one figure for the group
+2026-10-12,lunch,bhaji,,2.1,g1,one figure for the group
+2026-10-12,lunch,plain rice,,2.1,g1,one figure for the group
+2026-10-12,lunch,Green chutney,,0.0,,Nil
+2026-10-12,lunch,laccha onion,,0.0,,Nil
+2026-10-12,lunch,Boondi raita,,0.0,,Nil
+2026-10-12,lunch,aam panna,,0.0,,Nil
+2026-10-12,dinner,Ghiya kofta,,1.3,,
+2026-10-12,dinner,Dal punjabi,,0.0,,Nil each
+2026-10-12,dinner,steam rice,,0.0,,Nil each
+2026-10-12,dinner,fryums,,0.0,,Nil each
+2026-10-12,dinner,chapati,,0.0,,Nil each
+2026-10-12,dinner,jalebi,,0.0,,Nil each
+2026-10-13,breakfast,Aloo paratha,,1.3,,
+2026-10-13,breakfast,Peanut poha,,1.2,,
+2026-10-13,breakfast,Tea,,0.0,,Nil
+2026-10-13,breakfast,hot milk,,0.0,,Nil
+2026-10-13,breakfast,cold milk,,0.0,,Nil
+2026-10-13,breakfast,curd,,0.0,,Nil
+2026-10-13,breakfast,cut fruit,,0.0,,Nil
+2026-10-13,breakfast,boiled egg,,0.0,,Nil
+2026-10-13,breakfast,egg bhurji,,0.0,,Nil
+2026-10-13,lunch,Mattar paneer,,2.6,g1,one figure for the group
+2026-10-13,lunch,black masoor dal,,2.6,g1,one figure for the group
+2026-10-13,lunch,Jeera rice,,0.0,,Nil
+2026-10-13,lunch,chapati,,0.0,,Nil
+2026-10-13,lunch,OTC raita,,0.0,,Nil
+2026-10-13,lunch,green salad,,0.0,,Nil
+2026-10-13,lunch,orange tang,,0.0,,Nil
+2026-10-13,dinner,Kadhai soya,,0.0,,Nil each
+2026-10-13,dinner,dal bukhara,,0.0,,Nil each
+2026-10-13,dinner,veg pulao,,0.0,,Nil each
+2026-10-13,dinner,chapati,,0.0,,Nil each
+2026-10-13,dinner,tossed salad,,0.0,,Nil each
+2026-10-13,dinner,suji halwa,,0.0,,Nil each
+2026-10-14,breakfast,Bombay sandwich,,1.4,g1,one figure for the group
+2026-10-14,breakfast,dal pyaz paratha,,1.4,g1,one figure for the group
+2026-10-14,breakfast,Curd,,0.0,,Nil
+2026-10-14,breakfast,tea,,0.0,,Nil
+2026-10-14,breakfast,hot milk,,0.0,,Nil
+2026-10-14,breakfast,cold milk,,0.0,,Nil
+2026-10-14,breakfast,banana,,0.0,,Nil
+2026-10-14,breakfast,boiled egg,,0.0,,Nil
+2026-10-14,breakfast,omelette,,0.0,,Nil
+2026-10-14,lunch,Rajma,,2.1,g1,one figure for the group
+2026-10-14,lunch,aloo mattar,,2.1,g1,one figure for the group
+2026-10-14,lunch,Steam rice,,0.0,,Nil
+2026-10-14,lunch,green salad,,0.0,,Nil
+2026-10-14,lunch,cucumber raita,,0.0,,Nil
+2026-10-14,lunch,chapati,,0.0,,Nil
+2026-10-14,lunch,lemon water,,0.0,,Nil
+2026-10-14,dinner,Paneer (name unclear),,0.0,,Nil; dish name hard to read
+2026-10-14,dinner,Tawa veg masala,,1.0,,
+2026-10-14,dinner,Dal (name unclear),,2.8,,
+2026-10-14,dinner,Nawabi pulao,,0.0,,Nil
+2026-10-14,dinner,Tawa roti,,0.8,,
+2026-10-14,dinner,Ice cream,,0.0,,Nil
+2026-10-14,dinner,jeera raita,,0.0,,Nil
+2026-10-14,dinner,green salad,,0.0,,Nil
+2026-10-14,dinner,cabbage salad,,0.0,,Nil
+2026-10-14,dinner,orange drink,,0.0,,Nil
+2026-10-14,dinner,Tender corn soup,,1.6,,
+2026-10-15,breakfast,Macaroni,,1.2,,
+2026-10-15,breakfast,Boiled egg,,1.3,,reading uncertain (kg of egg is high)
+2026-10-15,breakfast,Mix veg paratha,,0.0,,Nil
+2026-10-15,breakfast,tea,,0.0,,Nil
+2026-10-15,breakfast,hot milk,,0.0,,Nil
+2026-10-15,breakfast,cold milk,,0.0,,Nil
+2026-10-15,breakfast,egg bhurji,,0.0,,Nil
+2026-10-15,breakfast,curd,,0.0,,Nil
+2026-10-15,breakfast,cut fruit,,0.0,,Nil
+2026-10-15,lunch,Kadhi pakoda,,1.4,g1,one figure for the group
+2026-10-15,lunch,aloo beans,,1.4,g1,one figure for the group
+2026-10-15,lunch,Plain rice,,0.0,,Nil
+2026-10-15,lunch,chapati,,0.0,,Nil
+2026-10-15,lunch,Fryums,,1.9,g2,one figure for the group
+2026-10-15,lunch,iced tea,,1.9,g2,one figure for the group
+2026-10-15,dinner,Plain rice,,0.0,,Nil
+2026-10-15,dinner,sirka onion,,0.0,,Nil
+2026-10-15,dinner,fruit custard,,0.0,,Nil
+2026-10-15,dinner,tandoori naan,,0.0,,Nil
+2026-10-15,dinner,Mix dal,,1.5,,
+2026-10-15,dinner,Kadhai paneer,,1.1,,
+2026-10-15,dinner,Egg curry,,1.2,,
+2026-10-16,breakfast,Vermicelli,,1.0,g1,one figure for the group
+2026-10-16,breakfast,aloo bhaji,,1.0,g1,one figure for the group
+2026-10-16,breakfast,Ajwaini paratha,,0.0,,Nil
+2026-10-16,breakfast,tea,,0.0,,Nil
+2026-10-16,breakfast,hot milk,,0.0,,Nil
+2026-10-16,breakfast,cold milk,,0.0,,Nil
+2026-10-16,breakfast,banana,,0.0,,Nil
+2026-10-16,lunch,Veg soya keema,,1.4,g1,one figure for the group
+2026-10-16,lunch,black chana,,1.4,g1,one figure for the group
+2026-10-16,lunch,Mix veg raita,,0.0,,Nil
+2026-10-16,lunch,salad (name unclear),,0.0,,Nil
+2026-10-16,lunch,Chapati,,1.3,g2,one figure for the group
+2026-10-16,lunch,steamed rice,,1.3,g2,one figure for the group

@@ -1,0 +1,3802 @@
+date,meal,dish,is_synthetic
+2026-04-01,breakfast,Bombay sandwich,True
+2026-04-01,breakfast,Dal pyaz paratha,True
+2026-04-01,breakfast,Bread,True
+2026-04-01,breakfast,Plain curd,True
+2026-04-01,breakfast,Boiled egg,True
+2026-04-01,breakfast,Bhurji,True
+2026-04-01,breakfast,Whole fruit,True
+2026-04-01,breakfast,Tea,True
+2026-04-01,breakfast,Hot milk,True
+2026-04-01,lunch,Punjabi kadhi pakoda,True
+2026-04-01,lunch,Aloo mutter,True
+2026-04-01,lunch,Plain rice,True
+2026-04-01,lunch,Chapati,True
+2026-04-01,lunch,Laccha onion,True
+2026-04-01,lunch,Mint and cucumber raita,True
+2026-04-01,dinner,Veg kohlapuri,True
+2026-04-01,dinner,Black masoor dal,True
+2026-04-01,dinner,Steam rice,True
+2026-04-01,dinner,Chapati,True
+2026-04-01,dinner,Green salad,True
+2026-04-01,dinner,Fruit custard,True
+2026-04-02,breakfast,Macaroni,True
+2026-04-02,breakfast,Mix veg paratha,True
+2026-04-02,breakfast,Bread,True
+2026-04-02,breakfast,Curd,True
+2026-04-02,breakfast,Boiled egg,True
+2026-04-02,breakfast,Omelette,True
+2026-04-02,breakfast,Cut fruit,True
+2026-04-02,breakfast,Tea,True
+2026-04-02,breakfast,Hot milk,True
+2026-04-02,lunch,Aloo beans,True
+2026-04-02,lunch,Punjabi kadhi pakoda,True
+2026-04-02,lunch,Plain rice,True
+2026-04-02,lunch,Chapati,True
+2026-04-02,lunch,Fryums,True
+2026-04-02,dinner,Kadhai paneer,True
+2026-04-02,dinner,Mix dal,True
+2026-04-02,dinner,Veg pulao,True
+2026-04-02,dinner,Tandoori roti,True
+2026-04-02,dinner,Sirka onion,True
+2026-04-02,dinner,Egg curry,True
+2026-04-02,dinner,Fruit custard,True
+2026-04-03,breakfast,Vermicelli,True
+2026-04-03,breakfast,Aloo bhaji,True
+2026-04-03,breakfast,Ajwaini paratha,True
+2026-04-03,breakfast,Bread,True
+2026-04-03,breakfast,Boiled egg,True
+2026-04-03,breakfast,Bhurji,True
+2026-04-03,breakfast,Banana,True
+2026-04-03,breakfast,Tea,True
+2026-04-03,breakfast,Hot milk,True
+2026-04-03,lunch,Veg soya keema,True
+2026-04-03,lunch,Black chana,True
+2026-04-03,lunch,Mix veg raita,True
+2026-04-03,lunch,Laccha onion,True
+2026-04-03,lunch,Chapati,True
+2026-04-03,lunch,Veg biryani,True
+2026-04-03,dinner,Malai kofta,True
+2026-04-03,dinner,Black masoor dal,True
+2026-04-03,dinner,Jeera rice,True
+2026-04-03,dinner,Chapati,True
+2026-04-03,dinner,Sprout salad,True
+2026-04-03,dinner,Fruit custard,True
+2026-04-04,breakfast,Bread pakoda,True
+2026-04-04,breakfast,Aloo pyaz paratha,True
+2026-04-04,breakfast,Bread,True
+2026-04-04,breakfast,Plain curd,True
+2026-04-04,breakfast,Boiled egg,True
+2026-04-04,breakfast,Omelette,True
+2026-04-04,breakfast,Tea,True
+2026-04-04,breakfast,Hot milk,True
+2026-04-04,lunch,Rajma masala,True
+2026-04-04,lunch,Aloo beans,True
+2026-04-04,lunch,Plain rice,True
+2026-04-04,lunch,Chapati,True
+2026-04-04,lunch,Green salad,True
+2026-04-04,lunch,Mint and cucumber raita,True
+2026-04-04,dinner,Kadhai paneer,True
+2026-04-04,dinner,Dal panchratan mix,True
+2026-04-04,dinner,Steam rice,True
+2026-04-04,dinner,Chapati,True
+2026-04-04,dinner,Three bean salad,True
+2026-04-04,dinner,Rice kheer,True
+2026-04-05,breakfast,Cornflakes,True
+2026-04-05,breakfast,Sambhar,True
+2026-04-05,breakfast,Uttapam,True
+2026-04-05,breakfast,Bread,True
+2026-04-05,breakfast,Boiled egg,True
+2026-04-05,breakfast,Bhurji,True
+2026-04-05,breakfast,Tea,True
+2026-04-05,breakfast,Hot milk,True
+2026-04-05,lunch,Bhature,True
+2026-04-05,lunch,Rajma raseela,True
+2026-04-05,lunch,Veg biryani,True
+2026-04-05,lunch,Laccha onion,True
+2026-04-05,dinner,White sauce pasta,True
+2026-04-05,dinner,Dal makhani,True
+2026-04-05,dinner,Jeera rice,True
+2026-04-05,dinner,Chapati,True
+2026-04-05,dinner,Green salad,True
+2026-04-05,dinner,Jalebi,True
+2026-04-06,breakfast,Cornflakes,True
+2026-04-06,breakfast,Paneer paratha,True
+2026-04-06,breakfast,Bread,True
+2026-04-06,breakfast,Boiled egg,True
+2026-04-06,breakfast,Bhurji,True
+2026-04-06,breakfast,Banana,True
+2026-04-06,breakfast,Tea,True
+2026-04-06,breakfast,Hot milk,True
+2026-04-06,lunch,Pav bhaji,True
+2026-04-06,lunch,Pav,True
+2026-04-06,lunch,Veg biryani,True
+2026-04-06,lunch,Laccha onion,True
+2026-04-06,dinner,Ghiya kofta,True
+2026-04-06,dinner,Dal punjabi,True
+2026-04-06,dinner,Steam rice,True
+2026-04-06,dinner,Fryums,True
+2026-04-06,dinner,Chapati,True
+2026-04-06,dinner,Jalebi,True
+2026-04-07,breakfast,Veg upma,True
+2026-04-07,breakfast,Aloo paratha,True
+2026-04-07,breakfast,Atta bread,True
+2026-04-07,breakfast,Curd,True
+2026-04-07,breakfast,Boiled egg,True
+2026-04-07,breakfast,Omelette,True
+2026-04-07,breakfast,Cut fruit,True
+2026-04-07,breakfast,Tea,True
+2026-04-07,breakfast,Hot milk,True
+2026-04-07,lunch,Mutter paneer,True
+2026-04-07,lunch,Black masoor ki dal,True
+2026-04-07,lunch,Jeera rice,True
+2026-04-07,lunch,Chapati,True
+2026-04-07,lunch,OTC raita,True
+2026-04-07,lunch,Green salad,True
+2026-04-07,dinner,Kadhai soya,True
+2026-04-07,dinner,Dal bukhara,True
+2026-04-07,dinner,Masala pulao,True
+2026-04-07,dinner,Chapati,True
+2026-04-07,dinner,Tossed salad,True
+2026-04-07,dinner,Suji halwa,True
+2026-04-08,breakfast,Bombay sandwich,True
+2026-04-08,breakfast,Dal pyaz paratha,True
+2026-04-08,breakfast,Bread,True
+2026-04-08,breakfast,Plain curd,True
+2026-04-08,breakfast,Boiled egg,True
+2026-04-08,breakfast,Bhurji,True
+2026-04-08,breakfast,Whole fruit,True
+2026-04-08,breakfast,Tea,True
+2026-04-08,breakfast,Hot milk,True
+2026-04-08,lunch,Punjabi kadhi pakoda,True
+2026-04-08,lunch,Aloo mutter,True
+2026-04-08,lunch,Plain rice,True
+2026-04-08,lunch,Chapati,True
+2026-04-08,lunch,Laccha onion,True
+2026-04-08,lunch,Mint and cucumber raita,True
+2026-04-08,dinner,Veg kohlapuri,True
+2026-04-08,dinner,Black masoor dal,True
+2026-04-08,dinner,Steam rice,True
+2026-04-08,dinner,Chapati,True
+2026-04-08,dinner,Green salad,True
+2026-04-08,dinner,Fruit custard,True
+2026-04-09,breakfast,Macaroni,True
+2026-04-09,breakfast,Mix veg paratha,True
+2026-04-09,breakfast,Bread,True
+2026-04-09,breakfast,Curd,True
+2026-04-09,breakfast,Boiled egg,True
+2026-04-09,breakfast,Omelette,True
+2026-04-09,breakfast,Cut fruit,True
+2026-04-09,breakfast,Tea,True
+2026-04-09,breakfast,Hot milk,True
+2026-04-09,lunch,Aloo beans,True
+2026-04-09,lunch,Punjabi kadhi pakoda,True
+2026-04-09,lunch,Plain rice,True
+2026-04-09,lunch,Chapati,True
+2026-04-09,lunch,Fryums,True
+2026-04-09,dinner,Kadhai paneer,True
+2026-04-09,dinner,Mix dal,True
+2026-04-09,dinner,Veg pulao,True
+2026-04-09,dinner,Tandoori roti,True
+2026-04-09,dinner,Sirka onion,True
+2026-04-09,dinner,Egg curry,True
+2026-04-09,dinner,Fruit custard,True
+2026-04-10,breakfast,Vermicelli,True
+2026-04-10,breakfast,Aloo bhaji,True
+2026-04-10,breakfast,Ajwaini paratha,True
+2026-04-10,breakfast,Bread,True
+2026-04-10,breakfast,Boiled egg,True
+2026-04-10,breakfast,Bhurji,True
+2026-04-10,breakfast,Banana,True
+2026-04-10,breakfast,Tea,True
+2026-04-10,breakfast,Hot milk,True
+2026-04-10,lunch,Veg soya keema,True
+2026-04-10,lunch,Black chana,True
+2026-04-10,lunch,Mix veg raita,True
+2026-04-10,lunch,Laccha onion,True
+2026-04-10,lunch,Chapati,True
+2026-04-10,lunch,Veg biryani,True
+2026-04-10,dinner,Malai kofta,True
+2026-04-10,dinner,Black masoor dal,True
+2026-04-10,dinner,Jeera rice,True
+2026-04-10,dinner,Chapati,True
+2026-04-10,dinner,Sprout salad,True
+2026-04-10,dinner,Fruit custard,True
+2026-04-11,breakfast,Bread pakoda,True
+2026-04-11,breakfast,Aloo pyaz paratha,True
+2026-04-11,breakfast,Bread,True
+2026-04-11,breakfast,Plain curd,True
+2026-04-11,breakfast,Boiled egg,True
+2026-04-11,breakfast,Omelette,True
+2026-04-11,breakfast,Tea,True
+2026-04-11,breakfast,Hot milk,True
+2026-04-11,lunch,Rajma masala,True
+2026-04-11,lunch,Aloo beans,True
+2026-04-11,lunch,Plain rice,True
+2026-04-11,lunch,Chapati,True
+2026-04-11,lunch,Green salad,True
+2026-04-11,lunch,Mint and cucumber raita,True
+2026-04-11,dinner,Kadhai paneer,True
+2026-04-11,dinner,Dal panchratan mix,True
+2026-04-11,dinner,Steam rice,True
+2026-04-11,dinner,Chapati,True
+2026-04-11,dinner,Three bean salad,True
+2026-04-11,dinner,Rice kheer,True
+2026-04-12,breakfast,Cornflakes,True
+2026-04-12,breakfast,Sambhar,True
+2026-04-12,breakfast,Uttapam,True
+2026-04-12,breakfast,Bread,True
+2026-04-12,breakfast,Boiled egg,True
+2026-04-12,breakfast,Bhurji,True
+2026-04-12,breakfast,Tea,True
+2026-04-12,breakfast,Hot milk,True
+2026-04-12,lunch,Bhature,True
+2026-04-12,lunch,Rajma raseela,True
+2026-04-12,lunch,Veg biryani,True
+2026-04-12,lunch,Laccha onion,True
+2026-04-12,dinner,White sauce pasta,True
+2026-04-12,dinner,Dal makhani,True
+2026-04-12,dinner,Jeera rice,True
+2026-04-12,dinner,Chapati,True
+2026-04-12,dinner,Green salad,True
+2026-04-12,dinner,Jalebi,True
+2026-04-13,breakfast,Cornflakes,True
+2026-04-13,breakfast,Paneer paratha,True
+2026-04-13,breakfast,Bread,True
+2026-04-13,breakfast,Boiled egg,True
+2026-04-13,breakfast,Bhurji,True
+2026-04-13,breakfast,Banana,True
+2026-04-13,breakfast,Tea,True
+2026-04-13,breakfast,Hot milk,True
+2026-04-13,lunch,Pav bhaji,True
+2026-04-13,lunch,Pav,True
+2026-04-13,lunch,Veg biryani,True
+2026-04-13,lunch,Laccha onion,True
+2026-04-13,dinner,Ghiya kofta,True
+2026-04-13,dinner,Dal punjabi,True
+2026-04-13,dinner,Steam rice,True
+2026-04-13,dinner,Fryums,True
+2026-04-13,dinner,Chapati,True
+2026-04-13,dinner,Jalebi,True
+2026-04-14,breakfast,Veg upma,True
+2026-04-14,breakfast,Aloo paratha,True
+2026-04-14,breakfast,Atta bread,True
+2026-04-14,breakfast,Curd,True
+2026-04-14,breakfast,Boiled egg,True
+2026-04-14,breakfast,Omelette,True
+2026-04-14,breakfast,Cut fruit,True
+2026-04-14,breakfast,Tea,True
+2026-04-14,breakfast,Hot milk,True
+2026-04-14,lunch,Mutter paneer,True
+2026-04-14,lunch,Black masoor ki dal,True
+2026-04-14,lunch,Jeera rice,True
+2026-04-14,lunch,Chapati,True
+2026-04-14,lunch,OTC raita,True
+2026-04-14,lunch,Green salad,True
+2026-04-14,dinner,Kadhai soya,True
+2026-04-14,dinner,Dal bukhara,True
+2026-04-14,dinner,Masala pulao,True
+2026-04-14,dinner,Chapati,True
+2026-04-14,dinner,Tossed salad,True
+2026-04-14,dinner,Suji halwa,True
+2026-04-15,breakfast,Bombay sandwich,True
+2026-04-15,breakfast,Dal pyaz paratha,True
+2026-04-15,breakfast,Bread,True
+2026-04-15,breakfast,Plain curd,True
+2026-04-15,breakfast,Boiled egg,True
+2026-04-15,breakfast,Bhurji,True
+2026-04-15,breakfast,Whole fruit,True
+2026-04-15,breakfast,Tea,True
+2026-04-15,breakfast,Hot milk,True
+2026-04-15,lunch,Punjabi kadhi pakoda,True
+2026-04-15,lunch,Aloo mutter,True
+2026-04-15,lunch,Plain rice,True
+2026-04-15,lunch,Chapati,True
+2026-04-15,lunch,Laccha onion,True
+2026-04-15,lunch,Mint and cucumber raita,True
+2026-04-15,dinner,Veg kohlapuri,True
+2026-04-15,dinner,Black masoor dal,True
+2026-04-15,dinner,Steam rice,True
+2026-04-15,dinner,Chapati,True
+2026-04-15,dinner,Green salad,True
+2026-04-15,dinner,Fruit custard,True
+2026-04-16,breakfast,Macaroni,True
+2026-04-16,breakfast,Mix veg paratha,True
+2026-04-16,breakfast,Bread,True
+2026-04-16,breakfast,Curd,True
+2026-04-16,breakfast,Boiled egg,True
+2026-04-16,breakfast,Omelette,True
+2026-04-16,breakfast,Cut fruit,True
+2026-04-16,breakfast,Tea,True
+2026-04-16,breakfast,Hot milk,True
+2026-04-16,lunch,Aloo beans,True
+2026-04-16,lunch,Punjabi kadhi pakoda,True
+2026-04-16,lunch,Plain rice,True
+2026-04-16,lunch,Chapati,True
+2026-04-16,lunch,Fryums,True
+2026-04-16,dinner,Kadhai paneer,True
+2026-04-16,dinner,Mix dal,True
+2026-04-16,dinner,Veg pulao,True
+2026-04-16,dinner,Tandoori roti,True
+2026-04-16,dinner,Sirka onion,True
+2026-04-16,dinner,Egg curry,True
+2026-04-16,dinner,Fruit custard,True
+2026-04-17,breakfast,Vermicelli,True
+2026-04-17,breakfast,Aloo bhaji,True
+2026-04-17,breakfast,Ajwaini paratha,True
+2026-04-17,breakfast,Bread,True
+2026-04-17,breakfast,Boiled egg,True
+2026-04-17,breakfast,Bhurji,True
+2026-04-17,breakfast,Banana,True
+2026-04-17,breakfast,Tea,True
+2026-04-17,breakfast,Hot milk,True
+2026-04-17,lunch,Veg soya keema,True
+2026-04-17,lunch,Black chana,True
+2026-04-17,lunch,Mix veg raita,True
+2026-04-17,lunch,Laccha onion,True
+2026-04-17,lunch,Chapati,True
+2026-04-17,lunch,Veg biryani,True
+2026-04-17,dinner,Malai kofta,True
+2026-04-17,dinner,Black masoor dal,True
+2026-04-17,dinner,Jeera rice,True
+2026-04-17,dinner,Chapati,True
+2026-04-17,dinner,Sprout salad,True
+2026-04-17,dinner,Fruit custard,True
+2026-04-18,breakfast,Bread pakoda,True
+2026-04-18,breakfast,Aloo pyaz paratha,True
+2026-04-18,breakfast,Bread,True
+2026-04-18,breakfast,Plain curd,True
+2026-04-18,breakfast,Boiled egg,True
+2026-04-18,breakfast,Omelette,True
+2026-04-18,breakfast,Tea,True
+2026-04-18,breakfast,Hot milk,True
+2026-04-18,lunch,Rajma masala,True
+2026-04-18,lunch,Aloo beans,True
+2026-04-18,lunch,Plain rice,True
+2026-04-18,lunch,Chapati,True
+2026-04-18,lunch,Green salad,True
+2026-04-18,lunch,Mint and cucumber raita,True
+2026-04-18,dinner,Kadhai paneer,True
+2026-04-18,dinner,Dal panchratan mix,True
+2026-04-18,dinner,Steam rice,True
+2026-04-18,dinner,Chapati,True
+2026-04-18,dinner,Three bean salad,True
+2026-04-18,dinner,Rice kheer,True
+2026-04-19,breakfast,Cornflakes,True
+2026-04-19,breakfast,Sambhar,True
+2026-04-19,breakfast,Uttapam,True
+2026-04-19,breakfast,Bread,True
+2026-04-19,breakfast,Boiled egg,True
+2026-04-19,breakfast,Bhurji,True
+2026-04-19,breakfast,Tea,True
+2026-04-19,breakfast,Hot milk,True
+2026-04-19,lunch,Bhature,True
+2026-04-19,lunch,Rajma raseela,True
+2026-04-19,lunch,Veg biryani,True
+2026-04-19,lunch,Laccha onion,True
+2026-04-19,dinner,White sauce pasta,True
+2026-04-19,dinner,Dal makhani,True
+2026-04-19,dinner,Jeera rice,True
+2026-04-19,dinner,Chapati,True
+2026-04-19,dinner,Green salad,True
+2026-04-19,dinner,Jalebi,True
+2026-04-20,breakfast,Cornflakes,True
+2026-04-20,breakfast,Paneer paratha,True
+2026-04-20,breakfast,Bread,True
+2026-04-20,breakfast,Boiled egg,True
+2026-04-20,breakfast,Bhurji,True
+2026-04-20,breakfast,Banana,True
+2026-04-20,breakfast,Tea,True
+2026-04-20,breakfast,Hot milk,True
+2026-04-20,lunch,Pav bhaji,True
+2026-04-20,lunch,Pav,True
+2026-04-20,lunch,Veg biryani,True
+2026-04-20,lunch,Laccha onion,True
+2026-04-20,dinner,Ghiya kofta,True
+2026-04-20,dinner,Dal punjabi,True
+2026-04-20,dinner,Steam rice,True
+2026-04-20,dinner,Fryums,True
+2026-04-20,dinner,Chapati,True
+2026-04-20,dinner,Jalebi,True
+2026-04-21,breakfast,Veg upma,True
+2026-04-21,breakfast,Aloo paratha,True
+2026-04-21,breakfast,Atta bread,True
+2026-04-21,breakfast,Curd,True
+2026-04-21,breakfast,Boiled egg,True
+2026-04-21,breakfast,Omelette,True
+2026-04-21,breakfast,Cut fruit,True
+2026-04-21,breakfast,Tea,True
+2026-04-21,breakfast,Hot milk,True
+2026-04-21,lunch,Mutter paneer,True
+2026-04-21,lunch,Black masoor ki dal,True
+2026-04-21,lunch,Jeera rice,True
+2026-04-21,lunch,Chapati,True
+2026-04-21,lunch,OTC raita,True
+2026-04-21,lunch,Green salad,True
+2026-04-21,dinner,Kadhai soya,True
+2026-04-21,dinner,Dal bukhara,True
+2026-04-21,dinner,Masala pulao,True
+2026-04-21,dinner,Chapati,True
+2026-04-21,dinner,Tossed salad,True
+2026-04-21,dinner,Suji halwa,True
+2026-04-22,breakfast,Bombay sandwich,True
+2026-04-22,breakfast,Dal pyaz paratha,True
+2026-04-22,breakfast,Bread,True
+2026-04-22,breakfast,Plain curd,True
+2026-04-22,breakfast,Boiled egg,True
+2026-04-22,breakfast,Bhurji,True
+2026-04-22,breakfast,Whole fruit,True
+2026-04-22,breakfast,Tea,True
+2026-04-22,breakfast,Hot milk,True
+2026-04-22,lunch,Punjabi kadhi pakoda,True
+2026-04-22,lunch,Aloo mutter,True
+2026-04-22,lunch,Plain rice,True
+2026-04-22,lunch,Chapati,True
+2026-04-22,lunch,Laccha onion,True
+2026-04-22,lunch,Mint and cucumber raita,True
+2026-04-22,dinner,Veg kohlapuri,True
+2026-04-22,dinner,Black masoor dal,True
+2026-04-22,dinner,Steam rice,True
+2026-04-22,dinner,Chapati,True
+2026-04-22,dinner,Green salad,True
+2026-04-22,dinner,Fruit custard,True
+2026-04-23,breakfast,Macaroni,True
+2026-04-23,breakfast,Mix veg paratha,True
+2026-04-23,breakfast,Bread,True
+2026-04-23,breakfast,Curd,True
+2026-04-23,breakfast,Boiled egg,True
+2026-04-23,breakfast,Omelette,True
+2026-04-23,breakfast,Cut fruit,True
+2026-04-23,breakfast,Tea,True
+2026-04-23,breakfast,Hot milk,True
+2026-04-23,lunch,Aloo beans,True
+2026-04-23,lunch,Punjabi kadhi pakoda,True
+2026-04-23,lunch,Plain rice,True
+2026-04-23,lunch,Chapati,True
+2026-04-23,lunch,Fryums,True
+2026-04-23,dinner,Kadhai paneer,True
+2026-04-23,dinner,Mix dal,True
+2026-04-23,dinner,Veg pulao,True
+2026-04-23,dinner,Tandoori roti,True
+2026-04-23,dinner,Sirka onion,True
+2026-04-23,dinner,Egg curry,True
+2026-04-23,dinner,Fruit custard,True
+2026-04-24,breakfast,Vermicelli,True
+2026-04-24,breakfast,Aloo bhaji,True
+2026-04-24,breakfast,Ajwaini paratha,True
+2026-04-24,breakfast,Bread,True
+2026-04-24,breakfast,Boiled egg,True
+2026-04-24,breakfast,Bhurji,True
+2026-04-24,breakfast,Banana,True
+2026-04-24,breakfast,Tea,True
+2026-04-24,breakfast,Hot milk,True
+2026-04-24,lunch,Veg soya keema,True
+2026-04-24,lunch,Black chana,True
+2026-04-24,lunch,Mix veg raita,True
+2026-04-24,lunch,Laccha onion,True
+2026-04-24,lunch,Chapati,True
+2026-04-24,lunch,Veg biryani,True
+2026-04-24,dinner,Malai kofta,True
+2026-04-24,dinner,Black masoor dal,True
+2026-04-24,dinner,Jeera rice,True
+2026-04-24,dinner,Chapati,True
+2026-04-24,dinner,Sprout salad,True
+2026-04-24,dinner,Fruit custard,True
+2026-04-25,breakfast,Bread pakoda,True
+2026-04-25,breakfast,Aloo pyaz paratha,True
+2026-04-25,breakfast,Bread,True
+2026-04-25,breakfast,Plain curd,True
+2026-04-25,breakfast,Boiled egg,True
+2026-04-25,breakfast,Omelette,True
+2026-04-25,breakfast,Tea,True
+2026-04-25,breakfast,Hot milk,True
+2026-04-25,lunch,Rajma masala,True
+2026-04-25,lunch,Aloo beans,True
+2026-04-25,lunch,Plain rice,True
+2026-04-25,lunch,Chapati,True
+2026-04-25,lunch,Green salad,True
+2026-04-25,lunch,Mint and cucumber raita,True
+2026-04-25,dinner,Kadhai paneer,True
+2026-04-25,dinner,Dal panchratan mix,True
+2026-04-25,dinner,Steam rice,True
+2026-04-25,dinner,Chapati,True
+2026-04-25,dinner,Three bean salad,True
+2026-04-25,dinner,Rice kheer,True
+2026-04-26,breakfast,Cornflakes,True
+2026-04-26,breakfast,Sambhar,True
+2026-04-26,breakfast,Uttapam,True
+2026-04-26,breakfast,Bread,True
+2026-04-26,breakfast,Boiled egg,True
+2026-04-26,breakfast,Bhurji,True
+2026-04-26,breakfast,Tea,True
+2026-04-26,breakfast,Hot milk,True
+2026-04-26,lunch,Bhature,True
+2026-04-26,lunch,Rajma raseela,True
+2026-04-26,lunch,Veg biryani,True
+2026-04-26,lunch,Laccha onion,True
+2026-04-26,dinner,White sauce pasta,True
+2026-04-26,dinner,Dal makhani,True
+2026-04-26,dinner,Jeera rice,True
+2026-04-26,dinner,Chapati,True
+2026-04-26,dinner,Green salad,True
+2026-04-26,dinner,Jalebi,True
+2026-04-27,breakfast,Cornflakes,True
+2026-04-27,breakfast,Paneer paratha,True
+2026-04-27,breakfast,Bread,True
+2026-04-27,breakfast,Boiled egg,True
+2026-04-27,breakfast,Bhurji,True
+2026-04-27,breakfast,Banana,True
+2026-04-27,breakfast,Tea,True
+2026-04-27,breakfast,Hot milk,True
+2026-04-27,lunch,Pav bhaji,True
+2026-04-27,lunch,Pav,True
+2026-04-27,lunch,Veg biryani,True
+2026-04-27,lunch,Laccha onion,True
+2026-04-27,dinner,Ghiya kofta,True
+2026-04-27,dinner,Dal punjabi,True
+2026-04-27,dinner,Steam rice,True
+2026-04-27,dinner,Fryums,True
+2026-04-27,dinner,Chapati,True
+2026-04-27,dinner,Jalebi,True
+2026-04-28,breakfast,Veg upma,True
+2026-04-28,breakfast,Aloo paratha,True
+2026-04-28,breakfast,Atta bread,True
+2026-04-28,breakfast,Curd,True
+2026-04-28,breakfast,Boiled egg,True
+2026-04-28,breakfast,Omelette,True
+2026-04-28,breakfast,Cut fruit,True
+2026-04-28,breakfast,Tea,True
+2026-04-28,breakfast,Hot milk,True
+2026-04-28,lunch,Mutter paneer,True
+2026-04-28,lunch,Black masoor ki dal,True
+2026-04-28,lunch,Jeera rice,True
+2026-04-28,lunch,Chapati,True
+2026-04-28,lunch,OTC raita,True
+2026-04-28,lunch,Green salad,True
+2026-04-28,dinner,Kadhai soya,True
+2026-04-28,dinner,Dal bukhara,True
+2026-04-28,dinner,Masala pulao,True
+2026-04-28,dinner,Chapati,True
+2026-04-28,dinner,Tossed salad,True
+2026-04-28,dinner,Suji halwa,True
+2026-04-29,breakfast,Bombay sandwich,True
+2026-04-29,breakfast,Dal pyaz paratha,True
+2026-04-29,breakfast,Bread,True
+2026-04-29,breakfast,Plain curd,True
+2026-04-29,breakfast,Boiled egg,True
+2026-04-29,breakfast,Bhurji,True
+2026-04-29,breakfast,Whole fruit,True
+2026-04-29,breakfast,Tea,True
+2026-04-29,breakfast,Hot milk,True
+2026-04-29,lunch,Punjabi kadhi pakoda,True
+2026-04-29,lunch,Aloo mutter,True
+2026-04-29,lunch,Plain rice,True
+2026-04-29,lunch,Chapati,True
+2026-04-29,lunch,Laccha onion,True
+2026-04-29,lunch,Mint and cucumber raita,True
+2026-04-29,dinner,Veg kohlapuri,True
+2026-04-29,dinner,Black masoor dal,True
+2026-04-29,dinner,Steam rice,True
+2026-04-29,dinner,Chapati,True
+2026-04-29,dinner,Green salad,True
+2026-04-29,dinner,Fruit custard,True
+2026-04-30,breakfast,Macaroni,True
+2026-04-30,breakfast,Mix veg paratha,True
+2026-04-30,breakfast,Bread,True
+2026-04-30,breakfast,Curd,True
+2026-04-30,breakfast,Boiled egg,True
+2026-04-30,breakfast,Omelette,True
+2026-04-30,breakfast,Cut fruit,True
+2026-04-30,breakfast,Tea,True
+2026-04-30,breakfast,Hot milk,True
+2026-04-30,lunch,Aloo beans,True
+2026-04-30,lunch,Punjabi kadhi pakoda,True
+2026-04-30,lunch,Plain rice,True
+2026-04-30,lunch,Chapati,True
+2026-04-30,lunch,Fryums,True
+2026-04-30,dinner,Kadhai paneer,True
+2026-04-30,dinner,Mix dal,True
+2026-04-30,dinner,Veg pulao,True
+2026-04-30,dinner,Tandoori roti,True
+2026-04-30,dinner,Sirka onion,True
+2026-04-30,dinner,Egg curry,True
+2026-04-30,dinner,Fruit custard,True
+2026-05-01,breakfast,Vermicelli,True
+2026-05-01,breakfast,Aloo bhaji,True
+2026-05-01,breakfast,Ajwaini paratha,True
+2026-05-01,breakfast,Bread,True
+2026-05-01,breakfast,Boiled egg,True
+2026-05-01,breakfast,Bhurji,True
+2026-05-01,breakfast,Banana,True
+2026-05-01,breakfast,Tea,True
+2026-05-01,breakfast,Hot milk,True
+2026-05-01,lunch,Aloo beans,True
+2026-05-01,lunch,Black chana,True
+2026-05-01,lunch,Mix veg raita,True
+2026-05-01,lunch,Green salad,True
+2026-05-01,lunch,Chapati,True
+2026-05-01,lunch,Steamed rice,True
+2026-05-01,dinner,Malai kofta,True
+2026-05-01,dinner,Black masoor dal,True
+2026-05-01,dinner,Steam rice,True
+2026-05-01,dinner,Chapati,True
+2026-05-01,dinner,Sprout salad,True
+2026-05-01,dinner,Ice cream,True
+2026-05-02,breakfast,Bread pakoda,True
+2026-05-02,breakfast,Aloo pyaz paratha,True
+2026-05-02,breakfast,Bread,True
+2026-05-02,breakfast,Plain curd,True
+2026-05-02,breakfast,Boiled egg,True
+2026-05-02,breakfast,Omelette,True
+2026-05-02,breakfast,Tea,True
+2026-05-02,breakfast,Hot milk,True
+2026-05-02,lunch,Rajma masala,True
+2026-05-02,lunch,Aloo beans,True
+2026-05-02,lunch,Jeera rice,True
+2026-05-02,lunch,Chapati,True
+2026-05-02,lunch,Green salad,True
+2026-05-02,lunch,OTC raita,True
+2026-05-02,dinner,Mix veg handi,True
+2026-05-02,dinner,Mix dal,True
+2026-05-02,dinner,Jeera rice,True
+2026-05-02,dinner,Chapati,True
+2026-05-02,dinner,Three bean salad,True
+2026-05-02,dinner,Rice kheer,True
+2026-05-03,breakfast,Veg upma,True
+2026-05-03,breakfast,Sambhar,True
+2026-05-03,breakfast,Uttapam,True
+2026-05-03,breakfast,Bread,True
+2026-05-03,breakfast,Boiled egg,True
+2026-05-03,breakfast,Bhurji,True
+2026-05-03,breakfast,Tea,True
+2026-05-03,breakfast,Hot milk,True
+2026-05-03,lunch,Bhature,True
+2026-05-03,lunch,Rajma raseela,True
+2026-05-03,lunch,Steamed rice,True
+2026-05-03,lunch,Laccha onion,True
+2026-05-03,dinner,White sauce pasta,True
+2026-05-03,dinner,Dal makhani,True
+2026-05-03,dinner,Veg fried rice,True
+2026-05-03,dinner,Chapati,True
+2026-05-03,dinner,Green salad,True
+2026-05-03,dinner,Ice cream,True
+2026-05-04,breakfast,Cornflakes,True
+2026-05-04,breakfast,Paneer paratha,True
+2026-05-04,breakfast,Bread,True
+2026-05-04,breakfast,Boiled egg,True
+2026-05-04,breakfast,Bhurji,True
+2026-05-04,breakfast,Banana,True
+2026-05-04,breakfast,Tea,True
+2026-05-04,breakfast,Hot milk,True
+2026-05-04,lunch,Pav bhaji,True
+2026-05-04,lunch,Pav,True
+2026-05-04,lunch,Jeera rice,True
+2026-05-04,lunch,Laccha onion,True
+2026-05-04,dinner,Ghiya kofta,True
+2026-05-04,dinner,Dal panchratan mix,True
+2026-05-04,dinner,Steam rice,True
+2026-05-04,dinner,Fryums,True
+2026-05-04,dinner,Chapati,True
+2026-05-04,dinner,Jalebi,True
+2026-05-05,breakfast,Macaroni,True
+2026-05-05,breakfast,Aloo paratha,True
+2026-05-05,breakfast,Atta bread,True
+2026-05-05,breakfast,Curd,True
+2026-05-05,breakfast,Boiled egg,True
+2026-05-05,breakfast,Omelette,True
+2026-05-05,breakfast,Cut fruit,True
+2026-05-05,breakfast,Tea,True
+2026-05-05,breakfast,Hot milk,True
+2026-05-05,lunch,Mutter paneer,True
+2026-05-05,lunch,Black masoor ki dal,True
+2026-05-05,lunch,Jeera rice,True
+2026-05-05,lunch,Chapati,True
+2026-05-05,lunch,OTC raita,True
+2026-05-05,lunch,Green salad,True
+2026-05-05,dinner,Kadhai soya,True
+2026-05-05,dinner,Dal bukhara,True
+2026-05-05,dinner,Veg pulao,True
+2026-05-05,dinner,Chapati,True
+2026-05-05,dinner,Tossed salad,True
+2026-05-05,dinner,Besan barfi,True
+2026-05-06,breakfast,Bombay sandwich,True
+2026-05-06,breakfast,Dal pyaz paratha,True
+2026-05-06,breakfast,Bread,True
+2026-05-06,breakfast,Curd,True
+2026-05-06,breakfast,Boiled egg,True
+2026-05-06,breakfast,Bhurji,True
+2026-05-06,breakfast,Whole fruit,True
+2026-05-06,breakfast,Tea,True
+2026-05-06,breakfast,Hot milk,True
+2026-05-06,lunch,Rajma raseela,True
+2026-05-06,lunch,Mutter paneer,True
+2026-05-06,lunch,Plain rice,True
+2026-05-06,lunch,Chapati,True
+2026-05-06,lunch,Green salad,True
+2026-05-06,lunch,Mint and cucumber raita,True
+2026-05-06,dinner,Veg kohlapuri,True
+2026-05-06,dinner,Chana dal,True
+2026-05-06,dinner,Masala pulao,True
+2026-05-06,dinner,Chapati,True
+2026-05-06,dinner,Green salad,True
+2026-05-06,dinner,Besan barfi,True
+2026-05-07,breakfast,Macaroni,True
+2026-05-07,breakfast,Mix veg paratha,True
+2026-05-07,breakfast,Bread,True
+2026-05-07,breakfast,Plain curd,True
+2026-05-07,breakfast,Boiled egg,True
+2026-05-07,breakfast,Omelette,True
+2026-05-07,breakfast,Cut fruit,True
+2026-05-07,breakfast,Tea,True
+2026-05-07,breakfast,Hot milk,True
+2026-05-07,lunch,Aloo beans,True
+2026-05-07,lunch,Rajma masala,True
+2026-05-07,lunch,Veg biryani,True
+2026-05-07,lunch,Chapati,True
+2026-05-07,lunch,Fryums,True
+2026-05-07,dinner,Kadhai paneer,True
+2026-05-07,dinner,Mix dal,True
+2026-05-07,dinner,Veg pulao,True
+2026-05-07,dinner,Tandoori roti,True
+2026-05-07,dinner,Sirka onion,True
+2026-05-07,dinner,Egg curry,True
+2026-05-07,dinner,Fruit custard,True
+2026-05-08,breakfast,Vermicelli,True
+2026-05-08,breakfast,Aloo bhaji,True
+2026-05-08,breakfast,Ajwaini paratha,True
+2026-05-08,breakfast,Bread,True
+2026-05-08,breakfast,Boiled egg,True
+2026-05-08,breakfast,Bhurji,True
+2026-05-08,breakfast,Banana,True
+2026-05-08,breakfast,Tea,True
+2026-05-08,breakfast,Hot milk,True
+2026-05-08,lunch,Aloo beans,True
+2026-05-08,lunch,Black chana,True
+2026-05-08,lunch,Mix veg raita,True
+2026-05-08,lunch,Green salad,True
+2026-05-08,lunch,Chapati,True
+2026-05-08,lunch,Steamed rice,True
+2026-05-08,dinner,Malai kofta,True
+2026-05-08,dinner,Black masoor dal,True
+2026-05-08,dinner,Steam rice,True
+2026-05-08,dinner,Chapati,True
+2026-05-08,dinner,Sprout salad,True
+2026-05-08,dinner,Ice cream,True
+2026-05-09,breakfast,Bread pakoda,True
+2026-05-09,breakfast,Aloo pyaz paratha,True
+2026-05-09,breakfast,Bread,True
+2026-05-09,breakfast,Plain curd,True
+2026-05-09,breakfast,Boiled egg,True
+2026-05-09,breakfast,Omelette,True
+2026-05-09,breakfast,Tea,True
+2026-05-09,breakfast,Hot milk,True
+2026-05-09,lunch,Rajma masala,True
+2026-05-09,lunch,Aloo beans,True
+2026-05-09,lunch,Jeera rice,True
+2026-05-09,lunch,Chapati,True
+2026-05-09,lunch,Green salad,True
+2026-05-09,lunch,OTC raita,True
+2026-05-09,dinner,Mix veg handi,True
+2026-05-09,dinner,Mix dal,True
+2026-05-09,dinner,Jeera rice,True
+2026-05-09,dinner,Chapati,True
+2026-05-09,dinner,Three bean salad,True
+2026-05-09,dinner,Rice kheer,True
+2026-05-10,breakfast,Veg upma,True
+2026-05-10,breakfast,Sambhar,True
+2026-05-10,breakfast,Uttapam,True
+2026-05-10,breakfast,Bread,True
+2026-05-10,breakfast,Boiled egg,True
+2026-05-10,breakfast,Bhurji,True
+2026-05-10,breakfast,Tea,True
+2026-05-10,breakfast,Hot milk,True
+2026-05-10,lunch,Bhature,True
+2026-05-10,lunch,Rajma raseela,True
+2026-05-10,lunch,Steamed rice,True
+2026-05-10,lunch,Laccha onion,True
+2026-05-10,dinner,White sauce pasta,True
+2026-05-10,dinner,Dal makhani,True
+2026-05-10,dinner,Veg fried rice,True
+2026-05-10,dinner,Chapati,True
+2026-05-10,dinner,Green salad,True
+2026-05-10,dinner,Ice cream,True
+2026-05-11,breakfast,Cornflakes,True
+2026-05-11,breakfast,Paneer paratha,True
+2026-05-11,breakfast,Bread,True
+2026-05-11,breakfast,Boiled egg,True
+2026-05-11,breakfast,Bhurji,True
+2026-05-11,breakfast,Banana,True
+2026-05-11,breakfast,Tea,True
+2026-05-11,breakfast,Hot milk,True
+2026-05-11,lunch,Pav bhaji,True
+2026-05-11,lunch,Pav,True
+2026-05-11,lunch,Jeera rice,True
+2026-05-11,lunch,Laccha onion,True
+2026-05-11,dinner,Ghiya kofta,True
+2026-05-11,dinner,Dal panchratan mix,True
+2026-05-11,dinner,Steam rice,True
+2026-05-11,dinner,Fryums,True
+2026-05-11,dinner,Chapati,True
+2026-05-11,dinner,Jalebi,True
+2026-05-12,breakfast,Macaroni,True
+2026-05-12,breakfast,Aloo paratha,True
+2026-05-12,breakfast,Atta bread,True
+2026-05-12,breakfast,Curd,True
+2026-05-12,breakfast,Boiled egg,True
+2026-05-12,breakfast,Omelette,True
+2026-05-12,breakfast,Cut fruit,True
+2026-05-12,breakfast,Tea,True
+2026-05-12,breakfast,Hot milk,True
+2026-05-12,lunch,Mutter paneer,True
+2026-05-12,lunch,Black masoor ki dal,True
+2026-05-12,lunch,Jeera rice,True
+2026-05-12,lunch,Chapati,True
+2026-05-12,lunch,OTC raita,True
+2026-05-12,lunch,Green salad,True
+2026-05-12,dinner,Kadhai soya,True
+2026-05-12,dinner,Dal bukhara,True
+2026-05-12,dinner,Veg pulao,True
+2026-05-12,dinner,Chapati,True
+2026-05-12,dinner,Tossed salad,True
+2026-05-12,dinner,Besan barfi,True
+2026-05-13,breakfast,Bombay sandwich,True
+2026-05-13,breakfast,Dal pyaz paratha,True
+2026-05-13,breakfast,Bread,True
+2026-05-13,breakfast,Curd,True
+2026-05-13,breakfast,Boiled egg,True
+2026-05-13,breakfast,Bhurji,True
+2026-05-13,breakfast,Whole fruit,True
+2026-05-13,breakfast,Tea,True
+2026-05-13,breakfast,Hot milk,True
+2026-05-13,lunch,Rajma raseela,True
+2026-05-13,lunch,Mutter paneer,True
+2026-05-13,lunch,Plain rice,True
+2026-05-13,lunch,Chapati,True
+2026-05-13,lunch,Green salad,True
+2026-05-13,lunch,Mint and cucumber raita,True
+2026-05-13,dinner,Veg kohlapuri,True
+2026-05-13,dinner,Chana dal,True
+2026-05-13,dinner,Masala pulao,True
+2026-05-13,dinner,Chapati,True
+2026-05-13,dinner,Green salad,True
+2026-05-13,dinner,Besan barfi,True
+2026-05-14,breakfast,Macaroni,True
+2026-05-14,breakfast,Mix veg paratha,True
+2026-05-14,breakfast,Bread,True
+2026-05-14,breakfast,Plain curd,True
+2026-05-14,breakfast,Boiled egg,True
+2026-05-14,breakfast,Omelette,True
+2026-05-14,breakfast,Cut fruit,True
+2026-05-14,breakfast,Tea,True
+2026-05-14,breakfast,Hot milk,True
+2026-05-14,lunch,Aloo beans,True
+2026-05-14,lunch,Rajma masala,True
+2026-05-14,lunch,Veg biryani,True
+2026-05-14,lunch,Chapati,True
+2026-05-14,lunch,Fryums,True
+2026-05-14,dinner,Kadhai paneer,True
+2026-05-14,dinner,Mix dal,True
+2026-05-14,dinner,Veg pulao,True
+2026-05-14,dinner,Tandoori roti,True
+2026-05-14,dinner,Sirka onion,True
+2026-05-14,dinner,Egg curry,True
+2026-05-14,dinner,Fruit custard,True
+2026-05-15,breakfast,Vermicelli,True
+2026-05-15,breakfast,Aloo bhaji,True
+2026-05-15,breakfast,Ajwaini paratha,True
+2026-05-15,breakfast,Bread,True
+2026-05-15,breakfast,Boiled egg,True
+2026-05-15,breakfast,Bhurji,True
+2026-05-15,breakfast,Banana,True
+2026-05-15,breakfast,Tea,True
+2026-05-15,breakfast,Hot milk,True
+2026-05-15,lunch,Aloo beans,True
+2026-05-15,lunch,Black chana,True
+2026-05-15,lunch,Mix veg raita,True
+2026-05-15,lunch,Green salad,True
+2026-05-15,lunch,Chapati,True
+2026-05-15,lunch,Steamed rice,True
+2026-05-15,dinner,Malai kofta,True
+2026-05-15,dinner,Black masoor dal,True
+2026-05-15,dinner,Steam rice,True
+2026-05-15,dinner,Chapati,True
+2026-05-15,dinner,Sprout salad,True
+2026-05-15,dinner,Ice cream,True
+2026-05-16,breakfast,Bread pakoda,True
+2026-05-16,breakfast,Aloo pyaz paratha,True
+2026-05-16,breakfast,Bread,True
+2026-05-16,breakfast,Plain curd,True
+2026-05-16,breakfast,Boiled egg,True
+2026-05-16,breakfast,Omelette,True
+2026-05-16,breakfast,Tea,True
+2026-05-16,breakfast,Hot milk,True
+2026-05-16,lunch,Rajma masala,True
+2026-05-16,lunch,Aloo beans,True
+2026-05-16,lunch,Jeera rice,True
+2026-05-16,lunch,Chapati,True
+2026-05-16,lunch,Green salad,True
+2026-05-16,lunch,OTC raita,True
+2026-05-16,dinner,Mix veg handi,True
+2026-05-16,dinner,Mix dal,True
+2026-05-16,dinner,Jeera rice,True
+2026-05-16,dinner,Chapati,True
+2026-05-16,dinner,Three bean salad,True
+2026-05-16,dinner,Rice kheer,True
+2026-05-17,breakfast,Veg upma,True
+2026-05-17,breakfast,Sambhar,True
+2026-05-17,breakfast,Uttapam,True
+2026-05-17,breakfast,Bread,True
+2026-05-17,breakfast,Boiled egg,True
+2026-05-17,breakfast,Bhurji,True
+2026-05-17,breakfast,Tea,True
+2026-05-17,breakfast,Hot milk,True
+2026-05-17,lunch,Bhature,True
+2026-05-17,lunch,Rajma raseela,True
+2026-05-17,lunch,Steamed rice,True
+2026-05-17,lunch,Laccha onion,True
+2026-05-17,dinner,White sauce pasta,True
+2026-05-17,dinner,Dal makhani,True
+2026-05-17,dinner,Veg fried rice,True
+2026-05-17,dinner,Chapati,True
+2026-05-17,dinner,Green salad,True
+2026-05-17,dinner,Ice cream,True
+2026-05-18,breakfast,Cornflakes,True
+2026-05-18,breakfast,Paneer paratha,True
+2026-05-18,breakfast,Bread,True
+2026-05-18,breakfast,Boiled egg,True
+2026-05-18,breakfast,Bhurji,True
+2026-05-18,breakfast,Banana,True
+2026-05-18,breakfast,Tea,True
+2026-05-18,breakfast,Hot milk,True
+2026-05-18,lunch,Pav bhaji,True
+2026-05-18,lunch,Pav,True
+2026-05-18,lunch,Jeera rice,True
+2026-05-18,lunch,Laccha onion,True
+2026-05-18,dinner,Ghiya kofta,True
+2026-05-18,dinner,Dal panchratan mix,True
+2026-05-18,dinner,Steam rice,True
+2026-05-18,dinner,Fryums,True
+2026-05-18,dinner,Chapati,True
+2026-05-18,dinner,Jalebi,True
+2026-05-19,breakfast,Macaroni,True
+2026-05-19,breakfast,Aloo paratha,True
+2026-05-19,breakfast,Atta bread,True
+2026-05-19,breakfast,Curd,True
+2026-05-19,breakfast,Boiled egg,True
+2026-05-19,breakfast,Omelette,True
+2026-05-19,breakfast,Cut fruit,True
+2026-05-19,breakfast,Tea,True
+2026-05-19,breakfast,Hot milk,True
+2026-05-19,lunch,Mutter paneer,True
+2026-05-19,lunch,Black masoor ki dal,True
+2026-05-19,lunch,Jeera rice,True
+2026-05-19,lunch,Chapati,True
+2026-05-19,lunch,OTC raita,True
+2026-05-19,lunch,Green salad,True
+2026-05-19,dinner,Kadhai soya,True
+2026-05-19,dinner,Dal bukhara,True
+2026-05-19,dinner,Veg pulao,True
+2026-05-19,dinner,Chapati,True
+2026-05-19,dinner,Tossed salad,True
+2026-05-19,dinner,Besan barfi,True
+2026-05-20,breakfast,Bombay sandwich,True
+2026-05-20,breakfast,Dal pyaz paratha,True
+2026-05-20,breakfast,Bread,True
+2026-05-20,breakfast,Curd,True
+2026-05-20,breakfast,Boiled egg,True
+2026-05-20,breakfast,Bhurji,True
+2026-05-20,breakfast,Whole fruit,True
+2026-05-20,breakfast,Tea,True
+2026-05-20,breakfast,Hot milk,True
+2026-05-20,lunch,Rajma raseela,True
+2026-05-20,lunch,Mutter paneer,True
+2026-05-20,lunch,Plain rice,True
+2026-05-20,lunch,Chapati,True
+2026-05-20,lunch,Green salad,True
+2026-05-20,lunch,Mint and cucumber raita,True
+2026-05-20,dinner,Veg kohlapuri,True
+2026-05-20,dinner,Chana dal,True
+2026-05-20,dinner,Masala pulao,True
+2026-05-20,dinner,Chapati,True
+2026-05-20,dinner,Green salad,True
+2026-05-20,dinner,Besan barfi,True
+2026-05-21,breakfast,Macaroni,True
+2026-05-21,breakfast,Mix veg paratha,True
+2026-05-21,breakfast,Bread,True
+2026-05-21,breakfast,Plain curd,True
+2026-05-21,breakfast,Boiled egg,True
+2026-05-21,breakfast,Omelette,True
+2026-05-21,breakfast,Cut fruit,True
+2026-05-21,breakfast,Tea,True
+2026-05-21,breakfast,Hot milk,True
+2026-05-21,lunch,Aloo beans,True
+2026-05-21,lunch,Rajma masala,True
+2026-05-21,lunch,Veg biryani,True
+2026-05-21,lunch,Chapati,True
+2026-05-21,lunch,Fryums,True
+2026-05-21,dinner,Kadhai paneer,True
+2026-05-21,dinner,Mix dal,True
+2026-05-21,dinner,Veg pulao,True
+2026-05-21,dinner,Tandoori roti,True
+2026-05-21,dinner,Sirka onion,True
+2026-05-21,dinner,Egg curry,True
+2026-05-21,dinner,Fruit custard,True
+2026-05-22,breakfast,Vermicelli,True
+2026-05-22,breakfast,Aloo bhaji,True
+2026-05-22,breakfast,Ajwaini paratha,True
+2026-05-22,breakfast,Bread,True
+2026-05-22,breakfast,Boiled egg,True
+2026-05-22,breakfast,Bhurji,True
+2026-05-22,breakfast,Banana,True
+2026-05-22,breakfast,Tea,True
+2026-05-22,breakfast,Hot milk,True
+2026-05-22,lunch,Aloo beans,True
+2026-05-22,lunch,Black chana,True
+2026-05-22,lunch,Mix veg raita,True
+2026-05-22,lunch,Green salad,True
+2026-05-22,lunch,Chapati,True
+2026-05-22,lunch,Steamed rice,True
+2026-05-22,dinner,Malai kofta,True
+2026-05-22,dinner,Black masoor dal,True
+2026-05-22,dinner,Steam rice,True
+2026-05-22,dinner,Chapati,True
+2026-05-22,dinner,Sprout salad,True
+2026-05-22,dinner,Ice cream,True
+2026-05-23,breakfast,Bread pakoda,True
+2026-05-23,breakfast,Aloo pyaz paratha,True
+2026-05-23,breakfast,Bread,True
+2026-05-23,breakfast,Plain curd,True
+2026-05-23,breakfast,Boiled egg,True
+2026-05-23,breakfast,Omelette,True
+2026-05-23,breakfast,Tea,True
+2026-05-23,breakfast,Hot milk,True
+2026-05-23,lunch,Rajma masala,True
+2026-05-23,lunch,Aloo beans,True
+2026-05-23,lunch,Jeera rice,True
+2026-05-23,lunch,Chapati,True
+2026-05-23,lunch,Green salad,True
+2026-05-23,lunch,OTC raita,True
+2026-05-23,dinner,Mix veg handi,True
+2026-05-23,dinner,Mix dal,True
+2026-05-23,dinner,Jeera rice,True
+2026-05-23,dinner,Chapati,True
+2026-05-23,dinner,Three bean salad,True
+2026-05-23,dinner,Rice kheer,True
+2026-05-24,breakfast,Veg upma,True
+2026-05-24,breakfast,Sambhar,True
+2026-05-24,breakfast,Uttapam,True
+2026-05-24,breakfast,Bread,True
+2026-05-24,breakfast,Boiled egg,True
+2026-05-24,breakfast,Bhurji,True
+2026-05-24,breakfast,Tea,True
+2026-05-24,breakfast,Hot milk,True
+2026-05-24,lunch,Bhature,True
+2026-05-24,lunch,Rajma raseela,True
+2026-05-24,lunch,Steamed rice,True
+2026-05-24,lunch,Laccha onion,True
+2026-05-24,dinner,White sauce pasta,True
+2026-05-24,dinner,Dal makhani,True
+2026-05-24,dinner,Veg fried rice,True
+2026-05-24,dinner,Chapati,True
+2026-05-24,dinner,Green salad,True
+2026-05-24,dinner,Ice cream,True
+2026-05-25,breakfast,Cornflakes,True
+2026-05-25,breakfast,Paneer paratha,True
+2026-05-25,breakfast,Bread,True
+2026-05-25,breakfast,Boiled egg,True
+2026-05-25,breakfast,Bhurji,True
+2026-05-25,breakfast,Banana,True
+2026-05-25,breakfast,Tea,True
+2026-05-25,breakfast,Hot milk,True
+2026-05-25,lunch,Pav bhaji,True
+2026-05-25,lunch,Pav,True
+2026-05-25,lunch,Jeera rice,True
+2026-05-25,lunch,Laccha onion,True
+2026-05-25,dinner,Ghiya kofta,True
+2026-05-25,dinner,Dal panchratan mix,True
+2026-05-25,dinner,Steam rice,True
+2026-05-25,dinner,Fryums,True
+2026-05-25,dinner,Chapati,True
+2026-05-25,dinner,Jalebi,True
+2026-05-26,breakfast,Macaroni,True
+2026-05-26,breakfast,Aloo paratha,True
+2026-05-26,breakfast,Atta bread,True
+2026-05-26,breakfast,Curd,True
+2026-05-26,breakfast,Boiled egg,True
+2026-05-26,breakfast,Omelette,True
+2026-05-26,breakfast,Cut fruit,True
+2026-05-26,breakfast,Tea,True
+2026-05-26,breakfast,Hot milk,True
+2026-05-26,lunch,Mutter paneer,True
+2026-05-26,lunch,Black masoor ki dal,True
+2026-05-26,lunch,Jeera rice,True
+2026-05-26,lunch,Chapati,True
+2026-05-26,lunch,OTC raita,True
+2026-05-26,lunch,Green salad,True
+2026-05-26,dinner,Kadhai soya,True
+2026-05-26,dinner,Dal bukhara,True
+2026-05-26,dinner,Veg pulao,True
+2026-05-26,dinner,Chapati,True
+2026-05-26,dinner,Tossed salad,True
+2026-05-26,dinner,Besan barfi,True
+2026-05-27,breakfast,Bombay sandwich,True
+2026-05-27,breakfast,Dal pyaz paratha,True
+2026-05-27,breakfast,Bread,True
+2026-05-27,breakfast,Curd,True
+2026-05-27,breakfast,Boiled egg,True
+2026-05-27,breakfast,Bhurji,True
+2026-05-27,breakfast,Whole fruit,True
+2026-05-27,breakfast,Tea,True
+2026-05-27,breakfast,Hot milk,True
+2026-05-27,lunch,Rajma raseela,True
+2026-05-27,lunch,Mutter paneer,True
+2026-05-27,lunch,Plain rice,True
+2026-05-27,lunch,Chapati,True
+2026-05-27,lunch,Green salad,True
+2026-05-27,lunch,Mint and cucumber raita,True
+2026-05-27,dinner,Veg kohlapuri,True
+2026-05-27,dinner,Chana dal,True
+2026-05-27,dinner,Masala pulao,True
+2026-05-27,dinner,Chapati,True
+2026-05-27,dinner,Green salad,True
+2026-05-27,dinner,Besan barfi,True
+2026-05-28,breakfast,Macaroni,True
+2026-05-28,breakfast,Mix veg paratha,True
+2026-05-28,breakfast,Bread,True
+2026-05-28,breakfast,Plain curd,True
+2026-05-28,breakfast,Boiled egg,True
+2026-05-28,breakfast,Omelette,True
+2026-05-28,breakfast,Cut fruit,True
+2026-05-28,breakfast,Tea,True
+2026-05-28,breakfast,Hot milk,True
+2026-05-28,lunch,Aloo beans,True
+2026-05-28,lunch,Rajma masala,True
+2026-05-28,lunch,Veg biryani,True
+2026-05-28,lunch,Chapati,True
+2026-05-28,lunch,Fryums,True
+2026-05-28,dinner,Kadhai paneer,True
+2026-05-28,dinner,Mix dal,True
+2026-05-28,dinner,Veg pulao,True
+2026-05-28,dinner,Tandoori roti,True
+2026-05-28,dinner,Sirka onion,True
+2026-05-28,dinner,Egg curry,True
+2026-05-28,dinner,Fruit custard,True
+2026-05-29,breakfast,Vermicelli,True
+2026-05-29,breakfast,Aloo bhaji,True
+2026-05-29,breakfast,Ajwaini paratha,True
+2026-05-29,breakfast,Bread,True
+2026-05-29,breakfast,Boiled egg,True
+2026-05-29,breakfast,Bhurji,True
+2026-05-29,breakfast,Banana,True
+2026-05-29,breakfast,Tea,True
+2026-05-29,breakfast,Hot milk,True
+2026-05-29,lunch,Aloo beans,True
+2026-05-29,lunch,Black chana,True
+2026-05-29,lunch,Mix veg raita,True
+2026-05-29,lunch,Green salad,True
+2026-05-29,lunch,Chapati,True
+2026-05-29,lunch,Steamed rice,True
+2026-05-29,dinner,Malai kofta,True
+2026-05-29,dinner,Black masoor dal,True
+2026-05-29,dinner,Steam rice,True
+2026-05-29,dinner,Chapati,True
+2026-05-29,dinner,Sprout salad,True
+2026-05-29,dinner,Ice cream,True
+2026-05-30,breakfast,Bread pakoda,True
+2026-05-30,breakfast,Aloo pyaz paratha,True
+2026-05-30,breakfast,Bread,True
+2026-05-30,breakfast,Plain curd,True
+2026-05-30,breakfast,Boiled egg,True
+2026-05-30,breakfast,Omelette,True
+2026-05-30,breakfast,Tea,True
+2026-05-30,breakfast,Hot milk,True
+2026-05-30,lunch,Rajma masala,True
+2026-05-30,lunch,Aloo beans,True
+2026-05-30,lunch,Jeera rice,True
+2026-05-30,lunch,Chapati,True
+2026-05-30,lunch,Green salad,True
+2026-05-30,lunch,OTC raita,True
+2026-05-30,dinner,Mix veg handi,True
+2026-05-30,dinner,Mix dal,True
+2026-05-30,dinner,Jeera rice,True
+2026-05-30,dinner,Chapati,True
+2026-05-30,dinner,Three bean salad,True
+2026-05-30,dinner,Rice kheer,True
+2026-05-31,breakfast,Veg upma,True
+2026-05-31,breakfast,Sambhar,True
+2026-05-31,breakfast,Uttapam,True
+2026-05-31,breakfast,Bread,True
+2026-05-31,breakfast,Boiled egg,True
+2026-05-31,breakfast,Bhurji,True
+2026-05-31,breakfast,Tea,True
+2026-05-31,breakfast,Hot milk,True
+2026-05-31,lunch,Bhature,True
+2026-05-31,lunch,Rajma raseela,True
+2026-05-31,lunch,Steamed rice,True
+2026-05-31,lunch,Laccha onion,True
+2026-05-31,dinner,White sauce pasta,True
+2026-05-31,dinner,Dal makhani,True
+2026-05-31,dinner,Veg fried rice,True
+2026-05-31,dinner,Chapati,True
+2026-05-31,dinner,Green salad,True
+2026-05-31,dinner,Ice cream,True
+2026-06-01,breakfast,Veg upma,True
+2026-06-01,breakfast,Paneer paratha,True
+2026-06-01,breakfast,Bread,True
+2026-06-01,breakfast,Boiled egg,True
+2026-06-01,breakfast,Bhurji,True
+2026-06-01,breakfast,Banana,True
+2026-06-01,breakfast,Tea,True
+2026-06-01,breakfast,Hot milk,True
+2026-06-01,lunch,Mutter paneer,True
+2026-06-01,lunch,Pav,True
+2026-06-01,lunch,Veg biryani,True
+2026-06-01,lunch,Laccha onion,True
+2026-06-01,dinner,Ghiya kofta,True
+2026-06-01,dinner,Dal punjabi,True
+2026-06-01,dinner,Steam rice,True
+2026-06-01,dinner,Fryums,True
+2026-06-01,dinner,Chapati,True
+2026-06-01,dinner,Jalebi,True
+2026-06-02,breakfast,Peanut poha,True
+2026-06-02,breakfast,Aloo paratha,True
+2026-06-02,breakfast,Atta bread,True
+2026-06-02,breakfast,Curd,True
+2026-06-02,breakfast,Boiled egg,True
+2026-06-02,breakfast,Omelette,True
+2026-06-02,breakfast,Cut fruit,True
+2026-06-02,breakfast,Tea,True
+2026-06-02,breakfast,Hot milk,True
+2026-06-02,lunch,Pav bhaji,True
+2026-06-02,lunch,Chole,True
+2026-06-02,lunch,Plain rice,True
+2026-06-02,lunch,Chapati,True
+2026-06-02,lunch,OTC raita,True
+2026-06-02,lunch,Laccha onion,True
+2026-06-02,dinner,Kadhai soya,True
+2026-06-02,dinner,Dal bukhara,True
+2026-06-02,dinner,Veg pulao,True
+2026-06-02,dinner,Chapati,True
+2026-06-02,dinner,Tossed salad,True
+2026-06-02,dinner,Suji halwa,True
+2026-06-03,breakfast,Bombay sandwich,True
+2026-06-03,breakfast,Dal pyaz paratha,True
+2026-06-03,breakfast,Bread,True
+2026-06-03,breakfast,Curd,True
+2026-06-03,breakfast,Boiled egg,True
+2026-06-03,breakfast,Bhurji,True
+2026-06-03,breakfast,Whole fruit,True
+2026-06-03,breakfast,Tea,True
+2026-06-03,breakfast,Hot milk,True
+2026-06-03,lunch,Rajma raseela,True
+2026-06-03,lunch,Aloo mutter,True
+2026-06-03,lunch,Steamed rice,True
+2026-06-03,lunch,Chapati,True
+2026-06-03,lunch,Green salad,True
+2026-06-03,lunch,Mint and cucumber raita,True
+2026-06-03,dinner,Veg kohlapuri,True
+2026-06-03,dinner,Dal panchratan mix,True
+2026-06-03,dinner,Masala pulao,True
+2026-06-03,dinner,Chapati,True
+2026-06-03,dinner,Green salad,True
+2026-06-03,dinner,Jalebi,True
+2026-06-04,breakfast,Macaroni,True
+2026-06-04,breakfast,Mix veg paratha,True
+2026-06-04,breakfast,Bread,True
+2026-06-04,breakfast,Curd,True
+2026-06-04,breakfast,Boiled egg,True
+2026-06-04,breakfast,Omelette,True
+2026-06-04,breakfast,Cut fruit,True
+2026-06-04,breakfast,Tea,True
+2026-06-04,breakfast,Hot milk,True
+2026-06-04,lunch,Aloo beans,True
+2026-06-04,lunch,Punjabi kadhi pakoda,True
+2026-06-04,lunch,Veg biryani,True
+2026-06-04,lunch,Chapati,True
+2026-06-04,lunch,Fryums,True
+2026-06-04,dinner,Ghiya kofta,True
+2026-06-04,dinner,Dal panchratan mix,True
+2026-06-04,dinner,Mint and onion pulao,True
+2026-06-04,dinner,Tandoori roti,True
+2026-06-04,dinner,Sirka onion,True
+2026-06-04,dinner,Egg curry,True
+2026-06-04,dinner,Fruit custard,True
+2026-06-05,breakfast,Veg upma,True
+2026-06-05,breakfast,Aloo bhaji,True
+2026-06-05,breakfast,Ajwaini paratha,True
+2026-06-05,breakfast,Bread,True
+2026-06-05,breakfast,Boiled egg,True
+2026-06-05,breakfast,Bhurji,True
+2026-06-05,breakfast,Banana,True
+2026-06-05,breakfast,Tea,True
+2026-06-05,breakfast,Hot milk,True
+2026-06-05,lunch,Veg soya keema,True
+2026-06-05,lunch,Black masoor ki dal,True
+2026-06-05,lunch,Mint and cucumber raita,True
+2026-06-05,lunch,Green salad,True
+2026-06-05,lunch,Chapati,True
+2026-06-05,lunch,Steamed rice,True
+2026-06-05,dinner,Malai kofta,True
+2026-06-05,dinner,Black masoor dal,True
+2026-06-05,dinner,Mint and onion pulao,True
+2026-06-05,dinner,Chapati,True
+2026-06-05,dinner,Sprout salad,True
+2026-06-05,dinner,Rice kheer,True
+2026-06-06,breakfast,Bread pakoda,True
+2026-06-06,breakfast,Aloo pyaz paratha,True
+2026-06-06,breakfast,Bread,True
+2026-06-06,breakfast,Curd,True
+2026-06-06,breakfast,Boiled egg,True
+2026-06-06,breakfast,Omelette,True
+2026-06-06,breakfast,Tea,True
+2026-06-06,breakfast,Hot milk,True
+2026-06-06,lunch,Rajma masala,True
+2026-06-06,lunch,Aloo mutter,True
+2026-06-06,lunch,Plain rice,True
+2026-06-06,lunch,Chapati,True
+2026-06-06,lunch,Green salad,True
+2026-06-06,lunch,OTC raita,True
+2026-06-06,dinner,Mix veg handi,True
+2026-06-06,dinner,Dal punjabi,True
+2026-06-06,dinner,Jeera rice,True
+2026-06-06,dinner,Chapati,True
+2026-06-06,dinner,Three bean salad,True
+2026-06-06,dinner,Rice kheer,True
+2026-06-07,breakfast,Veg upma,True
+2026-06-07,breakfast,Sambhar,True
+2026-06-07,breakfast,Uttapam,True
+2026-06-07,breakfast,Bread,True
+2026-06-07,breakfast,Boiled egg,True
+2026-06-07,breakfast,Bhurji,True
+2026-06-07,breakfast,Tea,True
+2026-06-07,breakfast,Hot milk,True
+2026-06-07,lunch,Bhature,True
+2026-06-07,lunch,Black masoor ki dal,True
+2026-06-07,lunch,Steamed rice,True
+2026-06-07,lunch,Green salad,True
+2026-06-07,dinner,White sauce pasta,True
+2026-06-07,dinner,Dal makhani,True
+2026-06-07,dinner,Jeera rice,True
+2026-06-07,dinner,Chapati,True
+2026-06-07,dinner,Sirka onion,True
+2026-06-07,dinner,Rice kheer,True
+2026-06-08,breakfast,Veg upma,True
+2026-06-08,breakfast,Paneer paratha,True
+2026-06-08,breakfast,Bread,True
+2026-06-08,breakfast,Boiled egg,True
+2026-06-08,breakfast,Bhurji,True
+2026-06-08,breakfast,Banana,True
+2026-06-08,breakfast,Tea,True
+2026-06-08,breakfast,Hot milk,True
+2026-06-08,lunch,Mutter paneer,True
+2026-06-08,lunch,Pav,True
+2026-06-08,lunch,Veg biryani,True
+2026-06-08,lunch,Laccha onion,True
+2026-06-08,dinner,Ghiya kofta,True
+2026-06-08,dinner,Dal punjabi,True
+2026-06-08,dinner,Steam rice,True
+2026-06-08,dinner,Fryums,True
+2026-06-08,dinner,Chapati,True
+2026-06-08,dinner,Jalebi,True
+2026-06-09,breakfast,Peanut poha,True
+2026-06-09,breakfast,Aloo paratha,True
+2026-06-09,breakfast,Atta bread,True
+2026-06-09,breakfast,Curd,True
+2026-06-09,breakfast,Boiled egg,True
+2026-06-09,breakfast,Omelette,True
+2026-06-09,breakfast,Cut fruit,True
+2026-06-09,breakfast,Tea,True
+2026-06-09,breakfast,Hot milk,True
+2026-06-09,lunch,Pav bhaji,True
+2026-06-09,lunch,Chole,True
+2026-06-09,lunch,Plain rice,True
+2026-06-09,lunch,Chapati,True
+2026-06-09,lunch,OTC raita,True
+2026-06-09,lunch,Laccha onion,True
+2026-06-09,dinner,Kadhai soya,True
+2026-06-09,dinner,Dal bukhara,True
+2026-06-09,dinner,Veg pulao,True
+2026-06-09,dinner,Chapati,True
+2026-06-09,dinner,Tossed salad,True
+2026-06-09,dinner,Suji halwa,True
+2026-06-10,breakfast,Bombay sandwich,True
+2026-06-10,breakfast,Dal pyaz paratha,True
+2026-06-10,breakfast,Bread,True
+2026-06-10,breakfast,Curd,True
+2026-06-10,breakfast,Boiled egg,True
+2026-06-10,breakfast,Bhurji,True
+2026-06-10,breakfast,Whole fruit,True
+2026-06-10,breakfast,Tea,True
+2026-06-10,breakfast,Hot milk,True
+2026-06-10,lunch,Rajma raseela,True
+2026-06-10,lunch,Aloo mutter,True
+2026-06-10,lunch,Steamed rice,True
+2026-06-10,lunch,Chapati,True
+2026-06-10,lunch,Green salad,True
+2026-06-10,lunch,Mint and cucumber raita,True
+2026-06-10,dinner,Veg kohlapuri,True
+2026-06-10,dinner,Dal panchratan mix,True
+2026-06-10,dinner,Masala pulao,True
+2026-06-10,dinner,Chapati,True
+2026-06-10,dinner,Green salad,True
+2026-06-10,dinner,Jalebi,True
+2026-06-11,breakfast,Macaroni,True
+2026-06-11,breakfast,Mix veg paratha,True
+2026-06-11,breakfast,Bread,True
+2026-06-11,breakfast,Curd,True
+2026-06-11,breakfast,Boiled egg,True
+2026-06-11,breakfast,Omelette,True
+2026-06-11,breakfast,Cut fruit,True
+2026-06-11,breakfast,Tea,True
+2026-06-11,breakfast,Hot milk,True
+2026-06-11,lunch,Aloo beans,True
+2026-06-11,lunch,Punjabi kadhi pakoda,True
+2026-06-11,lunch,Veg biryani,True
+2026-06-11,lunch,Chapati,True
+2026-06-11,lunch,Fryums,True
+2026-06-11,dinner,Ghiya kofta,True
+2026-06-11,dinner,Dal panchratan mix,True
+2026-06-11,dinner,Mint and onion pulao,True
+2026-06-11,dinner,Tandoori roti,True
+2026-06-11,dinner,Sirka onion,True
+2026-06-11,dinner,Egg curry,True
+2026-06-11,dinner,Fruit custard,True
+2026-06-12,breakfast,Veg upma,True
+2026-06-12,breakfast,Aloo bhaji,True
+2026-06-12,breakfast,Ajwaini paratha,True
+2026-06-12,breakfast,Bread,True
+2026-06-12,breakfast,Boiled egg,True
+2026-06-12,breakfast,Bhurji,True
+2026-06-12,breakfast,Banana,True
+2026-06-12,breakfast,Tea,True
+2026-06-12,breakfast,Hot milk,True
+2026-06-12,lunch,Veg soya keema,True
+2026-06-12,lunch,Black masoor ki dal,True
+2026-06-12,lunch,Mint and cucumber raita,True
+2026-06-12,lunch,Green salad,True
+2026-06-12,lunch,Chapati,True
+2026-06-12,lunch,Steamed rice,True
+2026-06-12,dinner,Malai kofta,True
+2026-06-12,dinner,Black masoor dal,True
+2026-06-12,dinner,Mint and onion pulao,True
+2026-06-12,dinner,Chapati,True
+2026-06-12,dinner,Sprout salad,True
+2026-06-12,dinner,Rice kheer,True
+2026-06-13,breakfast,Bread pakoda,True
+2026-06-13,breakfast,Aloo pyaz paratha,True
+2026-06-13,breakfast,Bread,True
+2026-06-13,breakfast,Curd,True
+2026-06-13,breakfast,Boiled egg,True
+2026-06-13,breakfast,Omelette,True
+2026-06-13,breakfast,Tea,True
+2026-06-13,breakfast,Hot milk,True
+2026-06-13,lunch,Rajma masala,True
+2026-06-13,lunch,Aloo mutter,True
+2026-06-13,lunch,Plain rice,True
+2026-06-13,lunch,Chapati,True
+2026-06-13,lunch,Green salad,True
+2026-06-13,lunch,OTC raita,True
+2026-06-13,dinner,Mix veg handi,True
+2026-06-13,dinner,Dal punjabi,True
+2026-06-13,dinner,Jeera rice,True
+2026-06-13,dinner,Chapati,True
+2026-06-13,dinner,Three bean salad,True
+2026-06-13,dinner,Rice kheer,True
+2026-06-14,breakfast,Veg upma,True
+2026-06-14,breakfast,Sambhar,True
+2026-06-14,breakfast,Uttapam,True
+2026-06-14,breakfast,Bread,True
+2026-06-14,breakfast,Boiled egg,True
+2026-06-14,breakfast,Bhurji,True
+2026-06-14,breakfast,Tea,True
+2026-06-14,breakfast,Hot milk,True
+2026-06-14,lunch,Bhature,True
+2026-06-14,lunch,Black masoor ki dal,True
+2026-06-14,lunch,Steamed rice,True
+2026-06-14,lunch,Green salad,True
+2026-06-14,dinner,White sauce pasta,True
+2026-06-14,dinner,Dal makhani,True
+2026-06-14,dinner,Jeera rice,True
+2026-06-14,dinner,Chapati,True
+2026-06-14,dinner,Sirka onion,True
+2026-06-14,dinner,Rice kheer,True
+2026-06-15,breakfast,Veg upma,True
+2026-06-15,breakfast,Paneer paratha,True
+2026-06-15,breakfast,Bread,True
+2026-06-15,breakfast,Boiled egg,True
+2026-06-15,breakfast,Bhurji,True
+2026-06-15,breakfast,Banana,True
+2026-06-15,breakfast,Tea,True
+2026-06-15,breakfast,Hot milk,True
+2026-06-15,lunch,Mutter paneer,True
+2026-06-15,lunch,Pav,True
+2026-06-15,lunch,Veg biryani,True
+2026-06-15,lunch,Laccha onion,True
+2026-06-15,dinner,Ghiya kofta,True
+2026-06-15,dinner,Dal punjabi,True
+2026-06-15,dinner,Steam rice,True
+2026-06-15,dinner,Fryums,True
+2026-06-15,dinner,Chapati,True
+2026-06-15,dinner,Jalebi,True
+2026-06-16,breakfast,Peanut poha,True
+2026-06-16,breakfast,Aloo paratha,True
+2026-06-16,breakfast,Atta bread,True
+2026-06-16,breakfast,Curd,True
+2026-06-16,breakfast,Boiled egg,True
+2026-06-16,breakfast,Omelette,True
+2026-06-16,breakfast,Cut fruit,True
+2026-06-16,breakfast,Tea,True
+2026-06-16,breakfast,Hot milk,True
+2026-06-16,lunch,Pav bhaji,True
+2026-06-16,lunch,Chole,True
+2026-06-16,lunch,Plain rice,True
+2026-06-16,lunch,Chapati,True
+2026-06-16,lunch,OTC raita,True
+2026-06-16,lunch,Laccha onion,True
+2026-06-16,dinner,Kadhai soya,True
+2026-06-16,dinner,Dal bukhara,True
+2026-06-16,dinner,Veg pulao,True
+2026-06-16,dinner,Chapati,True
+2026-06-16,dinner,Tossed salad,True
+2026-06-16,dinner,Suji halwa,True
+2026-06-17,breakfast,Bombay sandwich,True
+2026-06-17,breakfast,Dal pyaz paratha,True
+2026-06-17,breakfast,Bread,True
+2026-06-17,breakfast,Curd,True
+2026-06-17,breakfast,Boiled egg,True
+2026-06-17,breakfast,Bhurji,True
+2026-06-17,breakfast,Whole fruit,True
+2026-06-17,breakfast,Tea,True
+2026-06-17,breakfast,Hot milk,True
+2026-06-17,lunch,Rajma raseela,True
+2026-06-17,lunch,Aloo mutter,True
+2026-06-17,lunch,Steamed rice,True
+2026-06-17,lunch,Chapati,True
+2026-06-17,lunch,Green salad,True
+2026-06-17,lunch,Mint and cucumber raita,True
+2026-06-17,dinner,Veg kohlapuri,True
+2026-06-17,dinner,Dal panchratan mix,True
+2026-06-17,dinner,Masala pulao,True
+2026-06-17,dinner,Chapati,True
+2026-06-17,dinner,Green salad,True
+2026-06-17,dinner,Jalebi,True
+2026-06-18,breakfast,Macaroni,True
+2026-06-18,breakfast,Mix veg paratha,True
+2026-06-18,breakfast,Bread,True
+2026-06-18,breakfast,Curd,True
+2026-06-18,breakfast,Boiled egg,True
+2026-06-18,breakfast,Omelette,True
+2026-06-18,breakfast,Cut fruit,True
+2026-06-18,breakfast,Tea,True
+2026-06-18,breakfast,Hot milk,True
+2026-06-18,lunch,Aloo beans,True
+2026-06-18,lunch,Punjabi kadhi pakoda,True
+2026-06-18,lunch,Veg biryani,True
+2026-06-18,lunch,Chapati,True
+2026-06-18,lunch,Fryums,True
+2026-06-18,dinner,Ghiya kofta,True
+2026-06-18,dinner,Dal panchratan mix,True
+2026-06-18,dinner,Mint and onion pulao,True
+2026-06-18,dinner,Tandoori roti,True
+2026-06-18,dinner,Sirka onion,True
+2026-06-18,dinner,Egg curry,True
+2026-06-18,dinner,Fruit custard,True
+2026-06-19,breakfast,Veg upma,True
+2026-06-19,breakfast,Aloo bhaji,True
+2026-06-19,breakfast,Ajwaini paratha,True
+2026-06-19,breakfast,Bread,True
+2026-06-19,breakfast,Boiled egg,True
+2026-06-19,breakfast,Bhurji,True
+2026-06-19,breakfast,Banana,True
+2026-06-19,breakfast,Tea,True
+2026-06-19,breakfast,Hot milk,True
+2026-06-19,lunch,Veg soya keema,True
+2026-06-19,lunch,Black masoor ki dal,True
+2026-06-19,lunch,Mint and cucumber raita,True
+2026-06-19,lunch,Green salad,True
+2026-06-19,lunch,Chapati,True
+2026-06-19,lunch,Steamed rice,True
+2026-06-19,dinner,Malai kofta,True
+2026-06-19,dinner,Black masoor dal,True
+2026-06-19,dinner,Mint and onion pulao,True
+2026-06-19,dinner,Chapati,True
+2026-06-19,dinner,Sprout salad,True
+2026-06-19,dinner,Rice kheer,True
+2026-06-20,breakfast,Bread pakoda,True
+2026-06-20,breakfast,Aloo pyaz paratha,True
+2026-06-20,breakfast,Bread,True
+2026-06-20,breakfast,Curd,True
+2026-06-20,breakfast,Boiled egg,True
+2026-06-20,breakfast,Omelette,True
+2026-06-20,breakfast,Tea,True
+2026-06-20,breakfast,Hot milk,True
+2026-06-20,lunch,Rajma masala,True
+2026-06-20,lunch,Aloo mutter,True
+2026-06-20,lunch,Plain rice,True
+2026-06-20,lunch,Chapati,True
+2026-06-20,lunch,Green salad,True
+2026-06-20,lunch,OTC raita,True
+2026-06-20,dinner,Mix veg handi,True
+2026-06-20,dinner,Dal punjabi,True
+2026-06-20,dinner,Jeera rice,True
+2026-06-20,dinner,Chapati,True
+2026-06-20,dinner,Three bean salad,True
+2026-06-20,dinner,Rice kheer,True
+2026-06-21,breakfast,Veg upma,True
+2026-06-21,breakfast,Sambhar,True
+2026-06-21,breakfast,Uttapam,True
+2026-06-21,breakfast,Bread,True
+2026-06-21,breakfast,Boiled egg,True
+2026-06-21,breakfast,Bhurji,True
+2026-06-21,breakfast,Tea,True
+2026-06-21,breakfast,Hot milk,True
+2026-06-21,lunch,Bhature,True
+2026-06-21,lunch,Black masoor ki dal,True
+2026-06-21,lunch,Steamed rice,True
+2026-06-21,lunch,Green salad,True
+2026-06-21,dinner,White sauce pasta,True
+2026-06-21,dinner,Dal makhani,True
+2026-06-21,dinner,Jeera rice,True
+2026-06-21,dinner,Chapati,True
+2026-06-21,dinner,Sirka onion,True
+2026-06-21,dinner,Rice kheer,True
+2026-06-22,breakfast,Veg upma,True
+2026-06-22,breakfast,Paneer paratha,True
+2026-06-22,breakfast,Bread,True
+2026-06-22,breakfast,Boiled egg,True
+2026-06-22,breakfast,Bhurji,True
+2026-06-22,breakfast,Banana,True
+2026-06-22,breakfast,Tea,True
+2026-06-22,breakfast,Hot milk,True
+2026-06-22,lunch,Mutter paneer,True
+2026-06-22,lunch,Pav,True
+2026-06-22,lunch,Veg biryani,True
+2026-06-22,lunch,Laccha onion,True
+2026-06-22,dinner,Ghiya kofta,True
+2026-06-22,dinner,Dal punjabi,True
+2026-06-22,dinner,Steam rice,True
+2026-06-22,dinner,Fryums,True
+2026-06-22,dinner,Chapati,True
+2026-06-22,dinner,Jalebi,True
+2026-06-23,breakfast,Peanut poha,True
+2026-06-23,breakfast,Aloo paratha,True
+2026-06-23,breakfast,Atta bread,True
+2026-06-23,breakfast,Curd,True
+2026-06-23,breakfast,Boiled egg,True
+2026-06-23,breakfast,Omelette,True
+2026-06-23,breakfast,Cut fruit,True
+2026-06-23,breakfast,Tea,True
+2026-06-23,breakfast,Hot milk,True
+2026-06-23,lunch,Pav bhaji,True
+2026-06-23,lunch,Chole,True
+2026-06-23,lunch,Plain rice,True
+2026-06-23,lunch,Chapati,True
+2026-06-23,lunch,OTC raita,True
+2026-06-23,lunch,Laccha onion,True
+2026-06-23,dinner,Kadhai soya,True
+2026-06-23,dinner,Dal bukhara,True
+2026-06-23,dinner,Veg pulao,True
+2026-06-23,dinner,Chapati,True
+2026-06-23,dinner,Tossed salad,True
+2026-06-23,dinner,Suji halwa,True
+2026-06-24,breakfast,Bombay sandwich,True
+2026-06-24,breakfast,Dal pyaz paratha,True
+2026-06-24,breakfast,Bread,True
+2026-06-24,breakfast,Curd,True
+2026-06-24,breakfast,Boiled egg,True
+2026-06-24,breakfast,Bhurji,True
+2026-06-24,breakfast,Whole fruit,True
+2026-06-24,breakfast,Tea,True
+2026-06-24,breakfast,Hot milk,True
+2026-06-24,lunch,Rajma raseela,True
+2026-06-24,lunch,Aloo mutter,True
+2026-06-24,lunch,Steamed rice,True
+2026-06-24,lunch,Chapati,True
+2026-06-24,lunch,Green salad,True
+2026-06-24,lunch,Mint and cucumber raita,True
+2026-06-24,dinner,Veg kohlapuri,True
+2026-06-24,dinner,Dal panchratan mix,True
+2026-06-24,dinner,Masala pulao,True
+2026-06-24,dinner,Chapati,True
+2026-06-24,dinner,Green salad,True
+2026-06-24,dinner,Jalebi,True
+2026-06-25,breakfast,Macaroni,True
+2026-06-25,breakfast,Mix veg paratha,True
+2026-06-25,breakfast,Bread,True
+2026-06-25,breakfast,Curd,True
+2026-06-25,breakfast,Boiled egg,True
+2026-06-25,breakfast,Omelette,True
+2026-06-25,breakfast,Cut fruit,True
+2026-06-25,breakfast,Tea,True
+2026-06-25,breakfast,Hot milk,True
+2026-06-25,lunch,Aloo beans,True
+2026-06-25,lunch,Punjabi kadhi pakoda,True
+2026-06-25,lunch,Veg biryani,True
+2026-06-25,lunch,Chapati,True
+2026-06-25,lunch,Fryums,True
+2026-06-25,dinner,Ghiya kofta,True
+2026-06-25,dinner,Dal panchratan mix,True
+2026-06-25,dinner,Mint and onion pulao,True
+2026-06-25,dinner,Tandoori roti,True
+2026-06-25,dinner,Sirka onion,True
+2026-06-25,dinner,Egg curry,True
+2026-06-25,dinner,Fruit custard,True
+2026-06-26,breakfast,Veg upma,True
+2026-06-26,breakfast,Aloo bhaji,True
+2026-06-26,breakfast,Ajwaini paratha,True
+2026-06-26,breakfast,Bread,True
+2026-06-26,breakfast,Boiled egg,True
+2026-06-26,breakfast,Bhurji,True
+2026-06-26,breakfast,Banana,True
+2026-06-26,breakfast,Tea,True
+2026-06-26,breakfast,Hot milk,True
+2026-06-26,lunch,Veg soya keema,True
+2026-06-26,lunch,Black masoor ki dal,True
+2026-06-26,lunch,Mint and cucumber raita,True
+2026-06-26,lunch,Green salad,True
+2026-06-26,lunch,Chapati,True
+2026-06-26,lunch,Steamed rice,True
+2026-06-26,dinner,Malai kofta,True
+2026-06-26,dinner,Black masoor dal,True
+2026-06-26,dinner,Mint and onion pulao,True
+2026-06-26,dinner,Chapati,True
+2026-06-26,dinner,Sprout salad,True
+2026-06-26,dinner,Rice kheer,True
+2026-06-27,breakfast,Bread pakoda,True
+2026-06-27,breakfast,Aloo pyaz paratha,True
+2026-06-27,breakfast,Bread,True
+2026-06-27,breakfast,Curd,True
+2026-06-27,breakfast,Boiled egg,True
+2026-06-27,breakfast,Omelette,True
+2026-06-27,breakfast,Tea,True
+2026-06-27,breakfast,Hot milk,True
+2026-06-27,lunch,Rajma masala,True
+2026-06-27,lunch,Aloo mutter,True
+2026-06-27,lunch,Plain rice,True
+2026-06-27,lunch,Chapati,True
+2026-06-27,lunch,Green salad,True
+2026-06-27,lunch,OTC raita,True
+2026-06-27,dinner,Mix veg handi,True
+2026-06-27,dinner,Dal punjabi,True
+2026-06-27,dinner,Jeera rice,True
+2026-06-27,dinner,Chapati,True
+2026-06-27,dinner,Three bean salad,True
+2026-06-27,dinner,Rice kheer,True
+2026-06-28,breakfast,Veg upma,True
+2026-06-28,breakfast,Sambhar,True
+2026-06-28,breakfast,Uttapam,True
+2026-06-28,breakfast,Bread,True
+2026-06-28,breakfast,Boiled egg,True
+2026-06-28,breakfast,Bhurji,True
+2026-06-28,breakfast,Tea,True
+2026-06-28,breakfast,Hot milk,True
+2026-06-28,lunch,Bhature,True
+2026-06-28,lunch,Black masoor ki dal,True
+2026-06-28,lunch,Steamed rice,True
+2026-06-28,lunch,Green salad,True
+2026-06-28,dinner,White sauce pasta,True
+2026-06-28,dinner,Dal makhani,True
+2026-06-28,dinner,Jeera rice,True
+2026-06-28,dinner,Chapati,True
+2026-06-28,dinner,Sirka onion,True
+2026-06-28,dinner,Rice kheer,True
+2026-06-29,breakfast,Veg upma,True
+2026-06-29,breakfast,Paneer paratha,True
+2026-06-29,breakfast,Bread,True
+2026-06-29,breakfast,Boiled egg,True
+2026-06-29,breakfast,Bhurji,True
+2026-06-29,breakfast,Banana,True
+2026-06-29,breakfast,Tea,True
+2026-06-29,breakfast,Hot milk,True
+2026-06-29,lunch,Mutter paneer,True
+2026-06-29,lunch,Pav,True
+2026-06-29,lunch,Veg biryani,True
+2026-06-29,lunch,Laccha onion,True
+2026-06-29,dinner,Ghiya kofta,True
+2026-06-29,dinner,Dal punjabi,True
+2026-06-29,dinner,Steam rice,True
+2026-06-29,dinner,Fryums,True
+2026-06-29,dinner,Chapati,True
+2026-06-29,dinner,Jalebi,True
+2026-06-30,breakfast,Peanut poha,True
+2026-06-30,breakfast,Aloo paratha,True
+2026-06-30,breakfast,Atta bread,True
+2026-06-30,breakfast,Curd,True
+2026-06-30,breakfast,Boiled egg,True
+2026-06-30,breakfast,Omelette,True
+2026-06-30,breakfast,Cut fruit,True
+2026-06-30,breakfast,Tea,True
+2026-06-30,breakfast,Hot milk,True
+2026-06-30,lunch,Pav bhaji,True
+2026-06-30,lunch,Chole,True
+2026-06-30,lunch,Plain rice,True
+2026-06-30,lunch,Chapati,True
+2026-06-30,lunch,OTC raita,True
+2026-06-30,lunch,Laccha onion,True
+2026-06-30,dinner,Kadhai soya,True
+2026-06-30,dinner,Dal bukhara,True
+2026-06-30,dinner,Veg pulao,True
+2026-06-30,dinner,Chapati,True
+2026-06-30,dinner,Tossed salad,True
+2026-06-30,dinner,Suji halwa,True
+2026-07-01,breakfast,Bombay sandwich,True
+2026-07-01,breakfast,Dal pyaz paratha,True
+2026-07-01,breakfast,Bread,True
+2026-07-01,breakfast,Curd,True
+2026-07-01,breakfast,Boiled egg,True
+2026-07-01,breakfast,Bhurji,True
+2026-07-01,breakfast,Whole fruit,True
+2026-07-01,breakfast,Tea,True
+2026-07-01,breakfast,Hot milk,True
+2026-07-01,lunch,Punjabi kadhi pakoda,True
+2026-07-01,lunch,Aloo mutter,True
+2026-07-01,lunch,Plain rice,True
+2026-07-01,lunch,Chapati,True
+2026-07-01,lunch,Green salad,True
+2026-07-01,lunch,Mint and cucumber raita,True
+2026-07-01,dinner,Veg kohlapuri,True
+2026-07-01,dinner,Chana dal,True
+2026-07-01,dinner,Masala pulao,True
+2026-07-01,dinner,Chapati,True
+2026-07-01,dinner,Green salad,True
+2026-07-01,dinner,Besan barfi,True
+2026-07-02,breakfast,Macaroni,True
+2026-07-02,breakfast,Mix veg paratha,True
+2026-07-02,breakfast,Bread,True
+2026-07-02,breakfast,Curd,True
+2026-07-02,breakfast,Boiled egg,True
+2026-07-02,breakfast,Omelette,True
+2026-07-02,breakfast,Cut fruit,True
+2026-07-02,breakfast,Tea,True
+2026-07-02,breakfast,Hot milk,True
+2026-07-02,lunch,Aloo beans,True
+2026-07-02,lunch,Punjabi kadhi pakoda,True
+2026-07-02,lunch,Veg biryani,True
+2026-07-02,lunch,Chapati,True
+2026-07-02,lunch,Fryums,True
+2026-07-02,dinner,Kadhai paneer,True
+2026-07-02,dinner,Mix dal,True
+2026-07-02,dinner,Veg fried rice,True
+2026-07-02,dinner,Tandoori roti,True
+2026-07-02,dinner,Sirka onion,True
+2026-07-02,dinner,Egg curry,True
+2026-07-02,dinner,Fruit custard,True
+2026-07-03,breakfast,Vermicelli,True
+2026-07-03,breakfast,Aloo bhaji,True
+2026-07-03,breakfast,Ajwaini paratha,True
+2026-07-03,breakfast,Bread,True
+2026-07-03,breakfast,Boiled egg,True
+2026-07-03,breakfast,Bhurji,True
+2026-07-03,breakfast,Banana,True
+2026-07-03,breakfast,Tea,True
+2026-07-03,breakfast,Hot milk,True
+2026-07-03,lunch,Aloo mutter,True
+2026-07-03,lunch,Rajma masala,True
+2026-07-03,lunch,Mix veg raita,True
+2026-07-03,lunch,Green salad,True
+2026-07-03,lunch,Chapati,True
+2026-07-03,lunch,Steamed rice,True
+2026-07-03,dinner,Malai kofta,True
+2026-07-03,dinner,Chana dal,True
+2026-07-03,dinner,Mint and onion pulao,True
+2026-07-03,dinner,Chapati,True
+2026-07-03,dinner,Sprout salad,True
+2026-07-03,dinner,Rice kheer,True
+2026-07-04,breakfast,Bread pakoda,True
+2026-07-04,breakfast,Aloo pyaz paratha,True
+2026-07-04,breakfast,Bread,True
+2026-07-04,breakfast,Curd,True
+2026-07-04,breakfast,Boiled egg,True
+2026-07-04,breakfast,Omelette,True
+2026-07-04,breakfast,Tea,True
+2026-07-04,breakfast,Hot milk,True
+2026-07-04,lunch,Rajma masala,True
+2026-07-04,lunch,Aloo beans,True
+2026-07-04,lunch,Jeera rice,True
+2026-07-04,lunch,Chapati,True
+2026-07-04,lunch,Green salad,True
+2026-07-04,lunch,Mint and cucumber raita,True
+2026-07-04,dinner,Mix veg handi,True
+2026-07-04,dinner,Dal makhani,True
+2026-07-04,dinner,Mint and onion pulao,True
+2026-07-04,dinner,Chapati,True
+2026-07-04,dinner,Three bean salad,True
+2026-07-04,dinner,Fruit custard,True
+2026-07-05,breakfast,Vermicelli,True
+2026-07-05,breakfast,Sambhar,True
+2026-07-05,breakfast,Uttapam,True
+2026-07-05,breakfast,Bread,True
+2026-07-05,breakfast,Boiled egg,True
+2026-07-05,breakfast,Bhurji,True
+2026-07-05,breakfast,Tea,True
+2026-07-05,breakfast,Hot milk,True
+2026-07-05,lunch,Bhature,True
+2026-07-05,lunch,Chole,True
+2026-07-05,lunch,Jeera rice,True
+2026-07-05,lunch,Laccha onion,True
+2026-07-05,dinner,White sauce pasta,True
+2026-07-05,dinner,Black masoor dal,True
+2026-07-05,dinner,Veg fried rice,True
+2026-07-05,dinner,Chapati,True
+2026-07-05,dinner,Tossed salad,True
+2026-07-05,dinner,Gulab jamun,True
+2026-07-06,breakfast,Vermicelli,True
+2026-07-06,breakfast,Paneer paratha,True
+2026-07-06,breakfast,Bread,True
+2026-07-06,breakfast,Boiled egg,True
+2026-07-06,breakfast,Bhurji,True
+2026-07-06,breakfast,Banana,True
+2026-07-06,breakfast,Tea,True
+2026-07-06,breakfast,Hot milk,True
+2026-07-06,lunch,Aloo beans,True
+2026-07-06,lunch,Pav,True
+2026-07-06,lunch,Veg biryani,True
+2026-07-06,lunch,Laccha onion,True
+2026-07-06,dinner,Ghiya kofta,True
+2026-07-06,dinner,Dal punjabi,True
+2026-07-06,dinner,Mint and onion pulao,True
+2026-07-06,dinner,Fryums,True
+2026-07-06,dinner,Chapati,True
+2026-07-06,dinner,Jalebi,True
+2026-07-07,breakfast,Peanut poha,True
+2026-07-07,breakfast,Aloo paratha,True
+2026-07-07,breakfast,Atta bread,True
+2026-07-07,breakfast,Plain curd,True
+2026-07-07,breakfast,Boiled egg,True
+2026-07-07,breakfast,Omelette,True
+2026-07-07,breakfast,Cut fruit,True
+2026-07-07,breakfast,Tea,True
+2026-07-07,breakfast,Hot milk,True
+2026-07-07,lunch,Mutter paneer,True
+2026-07-07,lunch,Chole,True
+2026-07-07,lunch,Plain rice,True
+2026-07-07,lunch,Chapati,True
+2026-07-07,lunch,OTC raita,True
+2026-07-07,lunch,Green salad,True
+2026-07-07,dinner,Kadhai soya,True
+2026-07-07,dinner,Dal bukhara,True
+2026-07-07,dinner,Masala pulao,True
+2026-07-07,dinner,Chapati,True
+2026-07-07,dinner,Tossed salad,True
+2026-07-07,dinner,Suji halwa,True
+2026-07-08,breakfast,Bombay sandwich,True
+2026-07-08,breakfast,Dal pyaz paratha,True
+2026-07-08,breakfast,Bread,True
+2026-07-08,breakfast,Curd,True
+2026-07-08,breakfast,Boiled egg,True
+2026-07-08,breakfast,Bhurji,True
+2026-07-08,breakfast,Whole fruit,True
+2026-07-08,breakfast,Tea,True
+2026-07-08,breakfast,Hot milk,True
+2026-07-08,lunch,Punjabi kadhi pakoda,True
+2026-07-08,lunch,Aloo mutter,True
+2026-07-08,lunch,Plain rice,True
+2026-07-08,lunch,Chapati,True
+2026-07-08,lunch,Green salad,True
+2026-07-08,lunch,Mint and cucumber raita,True
+2026-07-08,dinner,Veg kohlapuri,True
+2026-07-08,dinner,Chana dal,True
+2026-07-08,dinner,Masala pulao,True
+2026-07-08,dinner,Chapati,True
+2026-07-08,dinner,Green salad,True
+2026-07-08,dinner,Besan barfi,True
+2026-07-09,breakfast,Macaroni,True
+2026-07-09,breakfast,Mix veg paratha,True
+2026-07-09,breakfast,Bread,True
+2026-07-09,breakfast,Curd,True
+2026-07-09,breakfast,Boiled egg,True
+2026-07-09,breakfast,Omelette,True
+2026-07-09,breakfast,Cut fruit,True
+2026-07-09,breakfast,Tea,True
+2026-07-09,breakfast,Hot milk,True
+2026-07-09,lunch,Aloo beans,True
+2026-07-09,lunch,Punjabi kadhi pakoda,True
+2026-07-09,lunch,Veg biryani,True
+2026-07-09,lunch,Chapati,True
+2026-07-09,lunch,Fryums,True
+2026-07-09,dinner,Kadhai paneer,True
+2026-07-09,dinner,Mix dal,True
+2026-07-09,dinner,Veg fried rice,True
+2026-07-09,dinner,Tandoori roti,True
+2026-07-09,dinner,Sirka onion,True
+2026-07-09,dinner,Egg curry,True
+2026-07-09,dinner,Fruit custard,True
+2026-07-10,breakfast,Vermicelli,True
+2026-07-10,breakfast,Aloo bhaji,True
+2026-07-10,breakfast,Ajwaini paratha,True
+2026-07-10,breakfast,Bread,True
+2026-07-10,breakfast,Boiled egg,True
+2026-07-10,breakfast,Bhurji,True
+2026-07-10,breakfast,Banana,True
+2026-07-10,breakfast,Tea,True
+2026-07-10,breakfast,Hot milk,True
+2026-07-10,lunch,Aloo mutter,True
+2026-07-10,lunch,Rajma masala,True
+2026-07-10,lunch,Mix veg raita,True
+2026-07-10,lunch,Green salad,True
+2026-07-10,lunch,Chapati,True
+2026-07-10,lunch,Steamed rice,True
+2026-07-10,dinner,Malai kofta,True
+2026-07-10,dinner,Chana dal,True
+2026-07-10,dinner,Mint and onion pulao,True
+2026-07-10,dinner,Chapati,True
+2026-07-10,dinner,Sprout salad,True
+2026-07-10,dinner,Rice kheer,True
+2026-07-11,breakfast,Bread pakoda,True
+2026-07-11,breakfast,Aloo pyaz paratha,True
+2026-07-11,breakfast,Bread,True
+2026-07-11,breakfast,Curd,True
+2026-07-11,breakfast,Boiled egg,True
+2026-07-11,breakfast,Omelette,True
+2026-07-11,breakfast,Tea,True
+2026-07-11,breakfast,Hot milk,True
+2026-07-11,lunch,Rajma masala,True
+2026-07-11,lunch,Aloo beans,True
+2026-07-11,lunch,Jeera rice,True
+2026-07-11,lunch,Chapati,True
+2026-07-11,lunch,Green salad,True
+2026-07-11,lunch,Mint and cucumber raita,True
+2026-07-11,dinner,Mix veg handi,True
+2026-07-11,dinner,Dal makhani,True
+2026-07-11,dinner,Mint and onion pulao,True
+2026-07-11,dinner,Chapati,True
+2026-07-11,dinner,Three bean salad,True
+2026-07-11,dinner,Fruit custard,True
+2026-07-12,breakfast,Vermicelli,True
+2026-07-12,breakfast,Sambhar,True
+2026-07-12,breakfast,Uttapam,True
+2026-07-12,breakfast,Bread,True
+2026-07-12,breakfast,Boiled egg,True
+2026-07-12,breakfast,Bhurji,True
+2026-07-12,breakfast,Tea,True
+2026-07-12,breakfast,Hot milk,True
+2026-07-12,lunch,Bhature,True
+2026-07-12,lunch,Chole,True
+2026-07-12,lunch,Jeera rice,True
+2026-07-12,lunch,Laccha onion,True
+2026-07-12,dinner,White sauce pasta,True
+2026-07-12,dinner,Black masoor dal,True
+2026-07-12,dinner,Veg fried rice,True
+2026-07-12,dinner,Chapati,True
+2026-07-12,dinner,Tossed salad,True
+2026-07-12,dinner,Gulab jamun,True
+2026-07-13,breakfast,Vermicelli,True
+2026-07-13,breakfast,Paneer paratha,True
+2026-07-13,breakfast,Bread,True
+2026-07-13,breakfast,Boiled egg,True
+2026-07-13,breakfast,Bhurji,True
+2026-07-13,breakfast,Banana,True
+2026-07-13,breakfast,Tea,True
+2026-07-13,breakfast,Hot milk,True
+2026-07-13,lunch,Aloo beans,True
+2026-07-13,lunch,Pav,True
+2026-07-13,lunch,Veg biryani,True
+2026-07-13,lunch,Laccha onion,True
+2026-07-13,dinner,Ghiya kofta,True
+2026-07-13,dinner,Dal punjabi,True
+2026-07-13,dinner,Mint and onion pulao,True
+2026-07-13,dinner,Fryums,True
+2026-07-13,dinner,Chapati,True
+2026-07-13,dinner,Jalebi,True
+2026-07-14,breakfast,Peanut poha,True
+2026-07-14,breakfast,Aloo paratha,True
+2026-07-14,breakfast,Atta bread,True
+2026-07-14,breakfast,Plain curd,True
+2026-07-14,breakfast,Boiled egg,True
+2026-07-14,breakfast,Omelette,True
+2026-07-14,breakfast,Cut fruit,True
+2026-07-14,breakfast,Tea,True
+2026-07-14,breakfast,Hot milk,True
+2026-07-14,lunch,Mutter paneer,True
+2026-07-14,lunch,Chole,True
+2026-07-14,lunch,Plain rice,True
+2026-07-14,lunch,Chapati,True
+2026-07-14,lunch,OTC raita,True
+2026-07-14,lunch,Green salad,True
+2026-07-14,dinner,Kadhai soya,True
+2026-07-14,dinner,Dal bukhara,True
+2026-07-14,dinner,Masala pulao,True
+2026-07-14,dinner,Chapati,True
+2026-07-14,dinner,Tossed salad,True
+2026-07-14,dinner,Suji halwa,True
+2026-07-15,breakfast,Bombay sandwich,True
+2026-07-15,breakfast,Dal pyaz paratha,True
+2026-07-15,breakfast,Bread,True
+2026-07-15,breakfast,Curd,True
+2026-07-15,breakfast,Boiled egg,True
+2026-07-15,breakfast,Bhurji,True
+2026-07-15,breakfast,Whole fruit,True
+2026-07-15,breakfast,Tea,True
+2026-07-15,breakfast,Hot milk,True
+2026-07-15,lunch,Punjabi kadhi pakoda,True
+2026-07-15,lunch,Aloo mutter,True
+2026-07-15,lunch,Plain rice,True
+2026-07-15,lunch,Chapati,True
+2026-07-15,lunch,Green salad,True
+2026-07-15,lunch,Mint and cucumber raita,True
+2026-07-15,dinner,Veg kohlapuri,True
+2026-07-15,dinner,Chana dal,True
+2026-07-15,dinner,Masala pulao,True
+2026-07-15,dinner,Chapati,True
+2026-07-15,dinner,Green salad,True
+2026-07-15,dinner,Besan barfi,True
+2026-07-16,breakfast,Macaroni,True
+2026-07-16,breakfast,Mix veg paratha,True
+2026-07-16,breakfast,Bread,True
+2026-07-16,breakfast,Curd,True
+2026-07-16,breakfast,Boiled egg,True
+2026-07-16,breakfast,Omelette,True
+2026-07-16,breakfast,Cut fruit,True
+2026-07-16,breakfast,Tea,True
+2026-07-16,breakfast,Hot milk,True
+2026-07-16,lunch,Aloo beans,True
+2026-07-16,lunch,Punjabi kadhi pakoda,True
+2026-07-16,lunch,Veg biryani,True
+2026-07-16,lunch,Chapati,True
+2026-07-16,lunch,Fryums,True
+2026-07-16,dinner,Kadhai paneer,True
+2026-07-16,dinner,Mix dal,True
+2026-07-16,dinner,Veg fried rice,True
+2026-07-16,dinner,Tandoori roti,True
+2026-07-16,dinner,Sirka onion,True
+2026-07-16,dinner,Egg curry,True
+2026-07-16,dinner,Fruit custard,True
+2026-07-17,breakfast,Vermicelli,True
+2026-07-17,breakfast,Aloo bhaji,True
+2026-07-17,breakfast,Ajwaini paratha,True
+2026-07-17,breakfast,Bread,True
+2026-07-17,breakfast,Boiled egg,True
+2026-07-17,breakfast,Bhurji,True
+2026-07-17,breakfast,Banana,True
+2026-07-17,breakfast,Tea,True
+2026-07-17,breakfast,Hot milk,True
+2026-07-17,lunch,Aloo mutter,True
+2026-07-17,lunch,Rajma masala,True
+2026-07-17,lunch,Mix veg raita,True
+2026-07-17,lunch,Green salad,True
+2026-07-17,lunch,Chapati,True
+2026-07-17,lunch,Steamed rice,True
+2026-07-17,dinner,Malai kofta,True
+2026-07-17,dinner,Chana dal,True
+2026-07-17,dinner,Mint and onion pulao,True
+2026-07-17,dinner,Chapati,True
+2026-07-17,dinner,Sprout salad,True
+2026-07-17,dinner,Rice kheer,True
+2026-07-18,breakfast,Bread pakoda,True
+2026-07-18,breakfast,Aloo pyaz paratha,True
+2026-07-18,breakfast,Bread,True
+2026-07-18,breakfast,Curd,True
+2026-07-18,breakfast,Boiled egg,True
+2026-07-18,breakfast,Omelette,True
+2026-07-18,breakfast,Tea,True
+2026-07-18,breakfast,Hot milk,True
+2026-07-18,lunch,Rajma masala,True
+2026-07-18,lunch,Aloo beans,True
+2026-07-18,lunch,Jeera rice,True
+2026-07-18,lunch,Chapati,True
+2026-07-18,lunch,Green salad,True
+2026-07-18,lunch,Mint and cucumber raita,True
+2026-07-18,dinner,Mix veg handi,True
+2026-07-18,dinner,Dal makhani,True
+2026-07-18,dinner,Mint and onion pulao,True
+2026-07-18,dinner,Chapati,True
+2026-07-18,dinner,Three bean salad,True
+2026-07-18,dinner,Fruit custard,True
+2026-07-19,breakfast,Vermicelli,True
+2026-07-19,breakfast,Sambhar,True
+2026-07-19,breakfast,Uttapam,True
+2026-07-19,breakfast,Bread,True
+2026-07-19,breakfast,Boiled egg,True
+2026-07-19,breakfast,Bhurji,True
+2026-07-19,breakfast,Tea,True
+2026-07-19,breakfast,Hot milk,True
+2026-07-19,lunch,Bhature,True
+2026-07-19,lunch,Chole,True
+2026-07-19,lunch,Jeera rice,True
+2026-07-19,lunch,Laccha onion,True
+2026-07-19,dinner,White sauce pasta,True
+2026-07-19,dinner,Black masoor dal,True
+2026-07-19,dinner,Veg fried rice,True
+2026-07-19,dinner,Chapati,True
+2026-07-19,dinner,Tossed salad,True
+2026-07-19,dinner,Gulab jamun,True
+2026-07-20,breakfast,Vermicelli,True
+2026-07-20,breakfast,Paneer paratha,True
+2026-07-20,breakfast,Bread,True
+2026-07-20,breakfast,Boiled egg,True
+2026-07-20,breakfast,Bhurji,True
+2026-07-20,breakfast,Banana,True
+2026-07-20,breakfast,Tea,True
+2026-07-20,breakfast,Hot milk,True
+2026-07-20,lunch,Aloo beans,True
+2026-07-20,lunch,Pav,True
+2026-07-20,lunch,Veg biryani,True
+2026-07-20,lunch,Laccha onion,True
+2026-07-20,dinner,Ghiya kofta,True
+2026-07-20,dinner,Dal punjabi,True
+2026-07-20,dinner,Mint and onion pulao,True
+2026-07-20,dinner,Fryums,True
+2026-07-20,dinner,Chapati,True
+2026-07-20,dinner,Jalebi,True
+2026-07-21,breakfast,Peanut poha,True
+2026-07-21,breakfast,Aloo paratha,True
+2026-07-21,breakfast,Atta bread,True
+2026-07-21,breakfast,Plain curd,True
+2026-07-21,breakfast,Boiled egg,True
+2026-07-21,breakfast,Omelette,True
+2026-07-21,breakfast,Cut fruit,True
+2026-07-21,breakfast,Tea,True
+2026-07-21,breakfast,Hot milk,True
+2026-07-21,lunch,Mutter paneer,True
+2026-07-21,lunch,Chole,True
+2026-07-21,lunch,Plain rice,True
+2026-07-21,lunch,Chapati,True
+2026-07-21,lunch,OTC raita,True
+2026-07-21,lunch,Green salad,True
+2026-07-21,dinner,Kadhai soya,True
+2026-07-21,dinner,Dal bukhara,True
+2026-07-21,dinner,Masala pulao,True
+2026-07-21,dinner,Chapati,True
+2026-07-21,dinner,Tossed salad,True
+2026-07-21,dinner,Suji halwa,True
+2026-07-22,breakfast,Bombay sandwich,True
+2026-07-22,breakfast,Dal pyaz paratha,True
+2026-07-22,breakfast,Bread,True
+2026-07-22,breakfast,Curd,True
+2026-07-22,breakfast,Boiled egg,True
+2026-07-22,breakfast,Bhurji,True
+2026-07-22,breakfast,Whole fruit,True
+2026-07-22,breakfast,Tea,True
+2026-07-22,breakfast,Hot milk,True
+2026-07-22,lunch,Punjabi kadhi pakoda,True
+2026-07-22,lunch,Aloo mutter,True
+2026-07-22,lunch,Plain rice,True
+2026-07-22,lunch,Chapati,True
+2026-07-22,lunch,Green salad,True
+2026-07-22,lunch,Mint and cucumber raita,True
+2026-07-22,dinner,Veg kohlapuri,True
+2026-07-22,dinner,Chana dal,True
+2026-07-22,dinner,Masala pulao,True
+2026-07-22,dinner,Chapati,True
+2026-07-22,dinner,Green salad,True
+2026-07-22,dinner,Besan barfi,True
+2026-07-23,breakfast,Macaroni,True
+2026-07-23,breakfast,Mix veg paratha,True
+2026-07-23,breakfast,Bread,True
+2026-07-23,breakfast,Curd,True
+2026-07-23,breakfast,Boiled egg,True
+2026-07-23,breakfast,Omelette,True
+2026-07-23,breakfast,Cut fruit,True
+2026-07-23,breakfast,Tea,True
+2026-07-23,breakfast,Hot milk,True
+2026-07-23,lunch,Aloo beans,True
+2026-07-23,lunch,Punjabi kadhi pakoda,True
+2026-07-23,lunch,Veg biryani,True
+2026-07-23,lunch,Chapati,True
+2026-07-23,lunch,Fryums,True
+2026-07-23,dinner,Kadhai paneer,True
+2026-07-23,dinner,Mix dal,True
+2026-07-23,dinner,Veg fried rice,True
+2026-07-23,dinner,Tandoori roti,True
+2026-07-23,dinner,Sirka onion,True
+2026-07-23,dinner,Egg curry,True
+2026-07-23,dinner,Fruit custard,True
+2026-07-24,breakfast,Vermicelli,True
+2026-07-24,breakfast,Aloo bhaji,True
+2026-07-24,breakfast,Ajwaini paratha,True
+2026-07-24,breakfast,Bread,True
+2026-07-24,breakfast,Boiled egg,True
+2026-07-24,breakfast,Bhurji,True
+2026-07-24,breakfast,Banana,True
+2026-07-24,breakfast,Tea,True
+2026-07-24,breakfast,Hot milk,True
+2026-07-24,lunch,Aloo mutter,True
+2026-07-24,lunch,Rajma masala,True
+2026-07-24,lunch,Mix veg raita,True
+2026-07-24,lunch,Green salad,True
+2026-07-24,lunch,Chapati,True
+2026-07-24,lunch,Steamed rice,True
+2026-07-24,dinner,Malai kofta,True
+2026-07-24,dinner,Chana dal,True
+2026-07-24,dinner,Mint and onion pulao,True
+2026-07-24,dinner,Chapati,True
+2026-07-24,dinner,Sprout salad,True
+2026-07-24,dinner,Rice kheer,True
+2026-07-25,breakfast,Bread pakoda,True
+2026-07-25,breakfast,Aloo pyaz paratha,True
+2026-07-25,breakfast,Bread,True
+2026-07-25,breakfast,Curd,True
+2026-07-25,breakfast,Boiled egg,True
+2026-07-25,breakfast,Omelette,True
+2026-07-25,breakfast,Tea,True
+2026-07-25,breakfast,Hot milk,True
+2026-07-25,lunch,Rajma masala,True
+2026-07-25,lunch,Aloo beans,True
+2026-07-25,lunch,Jeera rice,True
+2026-07-25,lunch,Chapati,True
+2026-07-25,lunch,Green salad,True
+2026-07-25,lunch,Mint and cucumber raita,True
+2026-07-25,dinner,Mix veg handi,True
+2026-07-25,dinner,Dal makhani,True
+2026-07-25,dinner,Mint and onion pulao,True
+2026-07-25,dinner,Chapati,True
+2026-07-25,dinner,Three bean salad,True
+2026-07-25,dinner,Fruit custard,True
+2026-07-26,breakfast,Vermicelli,True
+2026-07-26,breakfast,Sambhar,True
+2026-07-26,breakfast,Uttapam,True
+2026-07-26,breakfast,Bread,True
+2026-07-26,breakfast,Boiled egg,True
+2026-07-26,breakfast,Bhurji,True
+2026-07-26,breakfast,Tea,True
+2026-07-26,breakfast,Hot milk,True
+2026-07-26,lunch,Bhature,True
+2026-07-26,lunch,Chole,True
+2026-07-26,lunch,Jeera rice,True
+2026-07-26,lunch,Laccha onion,True
+2026-07-26,dinner,White sauce pasta,True
+2026-07-26,dinner,Black masoor dal,True
+2026-07-26,dinner,Veg fried rice,True
+2026-07-26,dinner,Chapati,True
+2026-07-26,dinner,Tossed salad,True
+2026-07-26,dinner,Gulab jamun,True
+2026-07-27,breakfast,Vermicelli,True
+2026-07-27,breakfast,Paneer paratha,True
+2026-07-27,breakfast,Bread,True
+2026-07-27,breakfast,Boiled egg,True
+2026-07-27,breakfast,Bhurji,True
+2026-07-27,breakfast,Banana,True
+2026-07-27,breakfast,Tea,True
+2026-07-27,breakfast,Hot milk,True
+2026-07-27,lunch,Aloo beans,True
+2026-07-27,lunch,Pav,True
+2026-07-27,lunch,Veg biryani,True
+2026-07-27,lunch,Laccha onion,True
+2026-07-27,dinner,Ghiya kofta,True
+2026-07-27,dinner,Dal punjabi,True
+2026-07-27,dinner,Mint and onion pulao,True
+2026-07-27,dinner,Fryums,True
+2026-07-27,dinner,Chapati,True
+2026-07-27,dinner,Jalebi,True
+2026-07-28,breakfast,Peanut poha,True
+2026-07-28,breakfast,Aloo paratha,True
+2026-07-28,breakfast,Atta bread,True
+2026-07-28,breakfast,Plain curd,True
+2026-07-28,breakfast,Boiled egg,True
+2026-07-28,breakfast,Omelette,True
+2026-07-28,breakfast,Cut fruit,True
+2026-07-28,breakfast,Tea,True
+2026-07-28,breakfast,Hot milk,True
+2026-07-28,lunch,Mutter paneer,True
+2026-07-28,lunch,Chole,True
+2026-07-28,lunch,Plain rice,True
+2026-07-28,lunch,Chapati,True
+2026-07-28,lunch,OTC raita,True
+2026-07-28,lunch,Green salad,True
+2026-07-28,dinner,Kadhai soya,True
+2026-07-28,dinner,Dal bukhara,True
+2026-07-28,dinner,Masala pulao,True
+2026-07-28,dinner,Chapati,True
+2026-07-28,dinner,Tossed salad,True
+2026-07-28,dinner,Suji halwa,True
+2026-07-29,breakfast,Bombay sandwich,True
+2026-07-29,breakfast,Dal pyaz paratha,True
+2026-07-29,breakfast,Bread,True
+2026-07-29,breakfast,Curd,True
+2026-07-29,breakfast,Boiled egg,True
+2026-07-29,breakfast,Bhurji,True
+2026-07-29,breakfast,Whole fruit,True
+2026-07-29,breakfast,Tea,True
+2026-07-29,breakfast,Hot milk,True
+2026-07-29,lunch,Punjabi kadhi pakoda,True
+2026-07-29,lunch,Aloo mutter,True
+2026-07-29,lunch,Plain rice,True
+2026-07-29,lunch,Chapati,True
+2026-07-29,lunch,Green salad,True
+2026-07-29,lunch,Mint and cucumber raita,True
+2026-07-29,dinner,Veg kohlapuri,True
+2026-07-29,dinner,Chana dal,True
+2026-07-29,dinner,Masala pulao,True
+2026-07-29,dinner,Chapati,True
+2026-07-29,dinner,Green salad,True
+2026-07-29,dinner,Besan barfi,True
+2026-07-30,breakfast,Macaroni,True
+2026-07-30,breakfast,Mix veg paratha,True
+2026-07-30,breakfast,Bread,True
+2026-07-30,breakfast,Curd,True
+2026-07-30,breakfast,Boiled egg,True
+2026-07-30,breakfast,Omelette,True
+2026-07-30,breakfast,Cut fruit,True
+2026-07-30,breakfast,Tea,True
+2026-07-30,breakfast,Hot milk,True
+2026-07-30,lunch,Aloo beans,True
+2026-07-30,lunch,Punjabi kadhi pakoda,True
+2026-07-30,lunch,Veg biryani,True
+2026-07-30,lunch,Chapati,True
+2026-07-30,lunch,Fryums,True
+2026-07-30,dinner,Kadhai paneer,True
+2026-07-30,dinner,Mix dal,True
+2026-07-30,dinner,Veg fried rice,True
+2026-07-30,dinner,Tandoori roti,True
+2026-07-30,dinner,Sirka onion,True
+2026-07-30,dinner,Egg curry,True
+2026-07-30,dinner,Fruit custard,True
+2026-07-31,breakfast,Vermicelli,True
+2026-07-31,breakfast,Aloo bhaji,True
+2026-07-31,breakfast,Ajwaini paratha,True
+2026-07-31,breakfast,Bread,True
+2026-07-31,breakfast,Boiled egg,True
+2026-07-31,breakfast,Bhurji,True
+2026-07-31,breakfast,Banana,True
+2026-07-31,breakfast,Tea,True
+2026-07-31,breakfast,Hot milk,True
+2026-07-31,lunch,Aloo mutter,True
+2026-07-31,lunch,Rajma masala,True
+2026-07-31,lunch,Mix veg raita,True
+2026-07-31,lunch,Green salad,True
+2026-07-31,lunch,Chapati,True
+2026-07-31,lunch,Steamed rice,True
+2026-07-31,dinner,Malai kofta,True
+2026-07-31,dinner,Chana dal,True
+2026-07-31,dinner,Mint and onion pulao,True
+2026-07-31,dinner,Chapati,True
+2026-07-31,dinner,Sprout salad,True
+2026-07-31,dinner,Rice kheer,True
+2026-08-01,breakfast,Bread pakoda,True
+2026-08-01,breakfast,Aloo pyaz paratha,True
+2026-08-01,breakfast,Bread,True
+2026-08-01,breakfast,Plain curd,True
+2026-08-01,breakfast,Boiled egg,True
+2026-08-01,breakfast,Omelette,True
+2026-08-01,breakfast,Tea,True
+2026-08-01,breakfast,Hot milk,True
+2026-08-01,lunch,Chole,True
+2026-08-01,lunch,Aloo beans,True
+2026-08-01,lunch,Veg biryani,True
+2026-08-01,lunch,Chapati,True
+2026-08-01,lunch,Laccha onion,True
+2026-08-01,lunch,OTC raita,True
+2026-08-01,dinner,Mix veg handi,True
+2026-08-01,dinner,Dal punjabi,True
+2026-08-01,dinner,Steam rice,True
+2026-08-01,dinner,Chapati,True
+2026-08-01,dinner,Three bean salad,True
+2026-08-01,dinner,Rice kheer,True
+2026-08-02,breakfast,Vermicelli,True
+2026-08-02,breakfast,Sambhar,True
+2026-08-02,breakfast,Uttapam,True
+2026-08-02,breakfast,Bread,True
+2026-08-02,breakfast,Boiled egg,True
+2026-08-02,breakfast,Bhurji,True
+2026-08-02,breakfast,Tea,True
+2026-08-02,breakfast,Hot milk,True
+2026-08-02,lunch,Bhature,True
+2026-08-02,lunch,Chole,True
+2026-08-02,lunch,Steamed rice,True
+2026-08-02,lunch,Laccha onion,True
+2026-08-02,dinner,White sauce pasta,True
+2026-08-02,dinner,Dal bukhara,True
+2026-08-02,dinner,Veg fried rice,True
+2026-08-02,dinner,Chapati,True
+2026-08-02,dinner,Green salad,True
+2026-08-02,dinner,Fruit custard,True
+2026-08-03,breakfast,Vermicelli,True
+2026-08-03,breakfast,Paneer paratha,True
+2026-08-03,breakfast,Bread,True
+2026-08-03,breakfast,Boiled egg,True
+2026-08-03,breakfast,Bhurji,True
+2026-08-03,breakfast,Banana,True
+2026-08-03,breakfast,Tea,True
+2026-08-03,breakfast,Hot milk,True
+2026-08-03,lunch,Pav bhaji,True
+2026-08-03,lunch,Pav,True
+2026-08-03,lunch,Veg biryani,True
+2026-08-03,lunch,Green salad,True
+2026-08-03,dinner,Ghiya kofta,True
+2026-08-03,dinner,Dal punjabi,True
+2026-08-03,dinner,Steam rice,True
+2026-08-03,dinner,Fryums,True
+2026-08-03,dinner,Chapati,True
+2026-08-03,dinner,Gulab jamun,True
+2026-08-04,breakfast,Peanut poha,True
+2026-08-04,breakfast,Aloo paratha,True
+2026-08-04,breakfast,Atta bread,True
+2026-08-04,breakfast,Curd,True
+2026-08-04,breakfast,Boiled egg,True
+2026-08-04,breakfast,Omelette,True
+2026-08-04,breakfast,Cut fruit,True
+2026-08-04,breakfast,Tea,True
+2026-08-04,breakfast,Hot milk,True
+2026-08-04,lunch,Mutter paneer,True
+2026-08-04,lunch,Black masoor ki dal,True
+2026-08-04,lunch,Jeera rice,True
+2026-08-04,lunch,Chapati,True
+2026-08-04,lunch,OTC raita,True
+2026-08-04,lunch,Laccha onion,True
+2026-08-04,dinner,Kadhai soya,True
+2026-08-04,dinner,Dal bukhara,True
+2026-08-04,dinner,Veg pulao,True
+2026-08-04,dinner,Chapati,True
+2026-08-04,dinner,Three bean salad,True
+2026-08-04,dinner,Suji halwa,True
+2026-08-05,breakfast,Bombay sandwich,True
+2026-08-05,breakfast,Dal pyaz paratha,True
+2026-08-05,breakfast,Bread,True
+2026-08-05,breakfast,Plain curd,True
+2026-08-05,breakfast,Boiled egg,True
+2026-08-05,breakfast,Bhurji,True
+2026-08-05,breakfast,Whole fruit,True
+2026-08-05,breakfast,Tea,True
+2026-08-05,breakfast,Hot milk,True
+2026-08-05,lunch,Rajma raseela,True
+2026-08-05,lunch,Aloo mutter,True
+2026-08-05,lunch,Plain rice,True
+2026-08-05,lunch,Chapati,True
+2026-08-05,lunch,Laccha onion,True
+2026-08-05,lunch,Mix veg raita,True
+2026-08-05,dinner,Kadhai soya,True
+2026-08-05,dinner,Chana dal,True
+2026-08-05,dinner,Masala pulao,True
+2026-08-05,dinner,Chapati,True
+2026-08-05,dinner,Three bean salad,True
+2026-08-05,dinner,Suji halwa,True
+2026-08-06,breakfast,Macaroni,True
+2026-08-06,breakfast,Mix veg paratha,True
+2026-08-06,breakfast,Bread,True
+2026-08-06,breakfast,Plain curd,True
+2026-08-06,breakfast,Boiled egg,True
+2026-08-06,breakfast,Omelette,True
+2026-08-06,breakfast,Cut fruit,True
+2026-08-06,breakfast,Tea,True
+2026-08-06,breakfast,Hot milk,True
+2026-08-06,lunch,Aloo beans,True
+2026-08-06,lunch,Punjabi kadhi pakoda,True
+2026-08-06,lunch,Jeera rice,True
+2026-08-06,lunch,Chapati,True
+2026-08-06,lunch,Fryums,True
+2026-08-06,dinner,Kadhai paneer,True
+2026-08-06,dinner,Dal makhani,True
+2026-08-06,dinner,Jeera rice,True
+2026-08-06,dinner,Tandoori roti,True
+2026-08-06,dinner,Sirka onion,True
+2026-08-06,dinner,Egg curry,True
+2026-08-06,dinner,Gulab jamun,True
+2026-08-07,breakfast,Vermicelli,True
+2026-08-07,breakfast,Aloo bhaji,True
+2026-08-07,breakfast,Ajwaini paratha,True
+2026-08-07,breakfast,Bread,True
+2026-08-07,breakfast,Boiled egg,True
+2026-08-07,breakfast,Bhurji,True
+2026-08-07,breakfast,Banana,True
+2026-08-07,breakfast,Tea,True
+2026-08-07,breakfast,Hot milk,True
+2026-08-07,lunch,Veg soya keema,True
+2026-08-07,lunch,Black chana,True
+2026-08-07,lunch,Mix veg raita,True
+2026-08-07,lunch,Green salad,True
+2026-08-07,lunch,Chapati,True
+2026-08-07,lunch,Steamed rice,True
+2026-08-07,dinner,Malai kofta,True
+2026-08-07,dinner,Dal makhani,True
+2026-08-07,dinner,Mint and onion pulao,True
+2026-08-07,dinner,Chapati,True
+2026-08-07,dinner,Sprout salad,True
+2026-08-07,dinner,Ice cream,True
+2026-08-08,breakfast,Bread pakoda,True
+2026-08-08,breakfast,Aloo pyaz paratha,True
+2026-08-08,breakfast,Bread,True
+2026-08-08,breakfast,Plain curd,True
+2026-08-08,breakfast,Boiled egg,True
+2026-08-08,breakfast,Omelette,True
+2026-08-08,breakfast,Tea,True
+2026-08-08,breakfast,Hot milk,True
+2026-08-08,lunch,Chole,True
+2026-08-08,lunch,Aloo beans,True
+2026-08-08,lunch,Veg biryani,True
+2026-08-08,lunch,Chapati,True
+2026-08-08,lunch,Laccha onion,True
+2026-08-08,lunch,OTC raita,True
+2026-08-08,dinner,Mix veg handi,True
+2026-08-08,dinner,Dal punjabi,True
+2026-08-08,dinner,Steam rice,True
+2026-08-08,dinner,Chapati,True
+2026-08-08,dinner,Three bean salad,True
+2026-08-08,dinner,Rice kheer,True
+2026-08-09,breakfast,Vermicelli,True
+2026-08-09,breakfast,Sambhar,True
+2026-08-09,breakfast,Uttapam,True
+2026-08-09,breakfast,Bread,True
+2026-08-09,breakfast,Boiled egg,True
+2026-08-09,breakfast,Bhurji,True
+2026-08-09,breakfast,Tea,True
+2026-08-09,breakfast,Hot milk,True
+2026-08-09,lunch,Bhature,True
+2026-08-09,lunch,Chole,True
+2026-08-09,lunch,Steamed rice,True
+2026-08-09,lunch,Laccha onion,True
+2026-08-09,dinner,White sauce pasta,True
+2026-08-09,dinner,Dal bukhara,True
+2026-08-09,dinner,Veg fried rice,True
+2026-08-09,dinner,Chapati,True
+2026-08-09,dinner,Green salad,True
+2026-08-09,dinner,Fruit custard,True
+2026-08-10,breakfast,Vermicelli,True
+2026-08-10,breakfast,Paneer paratha,True
+2026-08-10,breakfast,Bread,True
+2026-08-10,breakfast,Boiled egg,True
+2026-08-10,breakfast,Bhurji,True
+2026-08-10,breakfast,Banana,True
+2026-08-10,breakfast,Tea,True
+2026-08-10,breakfast,Hot milk,True
+2026-08-10,lunch,Pav bhaji,True
+2026-08-10,lunch,Pav,True
+2026-08-10,lunch,Veg biryani,True
+2026-08-10,lunch,Green salad,True
+2026-08-10,dinner,Ghiya kofta,True
+2026-08-10,dinner,Dal punjabi,True
+2026-08-10,dinner,Steam rice,True
+2026-08-10,dinner,Fryums,True
+2026-08-10,dinner,Chapati,True
+2026-08-10,dinner,Gulab jamun,True
+2026-08-11,breakfast,Peanut poha,True
+2026-08-11,breakfast,Aloo paratha,True
+2026-08-11,breakfast,Atta bread,True
+2026-08-11,breakfast,Curd,True
+2026-08-11,breakfast,Boiled egg,True
+2026-08-11,breakfast,Omelette,True
+2026-08-11,breakfast,Cut fruit,True
+2026-08-11,breakfast,Tea,True
+2026-08-11,breakfast,Hot milk,True
+2026-08-11,lunch,Mutter paneer,True
+2026-08-11,lunch,Black masoor ki dal,True
+2026-08-11,lunch,Jeera rice,True
+2026-08-11,lunch,Chapati,True
+2026-08-11,lunch,OTC raita,True
+2026-08-11,lunch,Laccha onion,True
+2026-08-11,dinner,Kadhai soya,True
+2026-08-11,dinner,Dal bukhara,True
+2026-08-11,dinner,Veg pulao,True
+2026-08-11,dinner,Chapati,True
+2026-08-11,dinner,Three bean salad,True
+2026-08-11,dinner,Suji halwa,True
+2026-08-12,breakfast,Bombay sandwich,True
+2026-08-12,breakfast,Dal pyaz paratha,True
+2026-08-12,breakfast,Bread,True
+2026-08-12,breakfast,Plain curd,True
+2026-08-12,breakfast,Boiled egg,True
+2026-08-12,breakfast,Bhurji,True
+2026-08-12,breakfast,Whole fruit,True
+2026-08-12,breakfast,Tea,True
+2026-08-12,breakfast,Hot milk,True
+2026-08-12,lunch,Rajma raseela,True
+2026-08-12,lunch,Aloo mutter,True
+2026-08-12,lunch,Plain rice,True
+2026-08-12,lunch,Chapati,True
+2026-08-12,lunch,Laccha onion,True
+2026-08-12,lunch,Mix veg raita,True
+2026-08-12,dinner,Kadhai soya,True
+2026-08-12,dinner,Chana dal,True
+2026-08-12,dinner,Masala pulao,True
+2026-08-12,dinner,Chapati,True
+2026-08-12,dinner,Three bean salad,True
+2026-08-12,dinner,Suji halwa,True
+2026-08-13,breakfast,Macaroni,True
+2026-08-13,breakfast,Mix veg paratha,True
+2026-08-13,breakfast,Bread,True
+2026-08-13,breakfast,Plain curd,True
+2026-08-13,breakfast,Boiled egg,True
+2026-08-13,breakfast,Omelette,True
+2026-08-13,breakfast,Cut fruit,True
+2026-08-13,breakfast,Tea,True
+2026-08-13,breakfast,Hot milk,True
+2026-08-13,lunch,Aloo beans,True
+2026-08-13,lunch,Punjabi kadhi pakoda,True
+2026-08-13,lunch,Jeera rice,True
+2026-08-13,lunch,Chapati,True
+2026-08-13,lunch,Fryums,True
+2026-08-13,dinner,Kadhai paneer,True
+2026-08-13,dinner,Dal makhani,True
+2026-08-13,dinner,Jeera rice,True
+2026-08-13,dinner,Tandoori roti,True
+2026-08-13,dinner,Sirka onion,True
+2026-08-13,dinner,Egg curry,True
+2026-08-13,dinner,Gulab jamun,True
+2026-08-14,breakfast,Vermicelli,True
+2026-08-14,breakfast,Aloo bhaji,True
+2026-08-14,breakfast,Ajwaini paratha,True
+2026-08-14,breakfast,Bread,True
+2026-08-14,breakfast,Boiled egg,True
+2026-08-14,breakfast,Bhurji,True
+2026-08-14,breakfast,Banana,True
+2026-08-14,breakfast,Tea,True
+2026-08-14,breakfast,Hot milk,True
+2026-08-14,lunch,Veg soya keema,True
+2026-08-14,lunch,Black chana,True
+2026-08-14,lunch,Mix veg raita,True
+2026-08-14,lunch,Green salad,True
+2026-08-14,lunch,Chapati,True
+2026-08-14,lunch,Steamed rice,True
+2026-08-14,dinner,Malai kofta,True
+2026-08-14,dinner,Dal makhani,True
+2026-08-14,dinner,Mint and onion pulao,True
+2026-08-14,dinner,Chapati,True
+2026-08-14,dinner,Sprout salad,True
+2026-08-14,dinner,Ice cream,True
+2026-08-15,breakfast,Bread pakoda,True
+2026-08-15,breakfast,Aloo pyaz paratha,True
+2026-08-15,breakfast,Bread,True
+2026-08-15,breakfast,Plain curd,True
+2026-08-15,breakfast,Boiled egg,True
+2026-08-15,breakfast,Omelette,True
+2026-08-15,breakfast,Tea,True
+2026-08-15,breakfast,Hot milk,True
+2026-08-15,lunch,Chole,True
+2026-08-15,lunch,Aloo beans,True
+2026-08-15,lunch,Veg biryani,True
+2026-08-15,lunch,Chapati,True
+2026-08-15,lunch,Laccha onion,True
+2026-08-15,lunch,OTC raita,True
+2026-08-15,dinner,Mix veg handi,True
+2026-08-15,dinner,Dal punjabi,True
+2026-08-15,dinner,Steam rice,True
+2026-08-15,dinner,Chapati,True
+2026-08-15,dinner,Three bean salad,True
+2026-08-15,dinner,Rice kheer,True
+2026-08-16,breakfast,Vermicelli,True
+2026-08-16,breakfast,Sambhar,True
+2026-08-16,breakfast,Uttapam,True
+2026-08-16,breakfast,Bread,True
+2026-08-16,breakfast,Boiled egg,True
+2026-08-16,breakfast,Bhurji,True
+2026-08-16,breakfast,Tea,True
+2026-08-16,breakfast,Hot milk,True
+2026-08-16,lunch,Bhature,True
+2026-08-16,lunch,Chole,True
+2026-08-16,lunch,Steamed rice,True
+2026-08-16,lunch,Laccha onion,True
+2026-08-16,dinner,White sauce pasta,True
+2026-08-16,dinner,Dal bukhara,True
+2026-08-16,dinner,Veg fried rice,True
+2026-08-16,dinner,Chapati,True
+2026-08-16,dinner,Green salad,True
+2026-08-16,dinner,Fruit custard,True
+2026-08-17,breakfast,Vermicelli,True
+2026-08-17,breakfast,Paneer paratha,True
+2026-08-17,breakfast,Bread,True
+2026-08-17,breakfast,Boiled egg,True
+2026-08-17,breakfast,Bhurji,True
+2026-08-17,breakfast,Banana,True
+2026-08-17,breakfast,Tea,True
+2026-08-17,breakfast,Hot milk,True
+2026-08-17,lunch,Pav bhaji,True
+2026-08-17,lunch,Pav,True
+2026-08-17,lunch,Veg biryani,True
+2026-08-17,lunch,Green salad,True
+2026-08-17,dinner,Ghiya kofta,True
+2026-08-17,dinner,Dal punjabi,True
+2026-08-17,dinner,Steam rice,True
+2026-08-17,dinner,Fryums,True
+2026-08-17,dinner,Chapati,True
+2026-08-17,dinner,Gulab jamun,True
+2026-08-18,breakfast,Peanut poha,True
+2026-08-18,breakfast,Aloo paratha,True
+2026-08-18,breakfast,Atta bread,True
+2026-08-18,breakfast,Curd,True
+2026-08-18,breakfast,Boiled egg,True
+2026-08-18,breakfast,Omelette,True
+2026-08-18,breakfast,Cut fruit,True
+2026-08-18,breakfast,Tea,True
+2026-08-18,breakfast,Hot milk,True
+2026-08-18,lunch,Mutter paneer,True
+2026-08-18,lunch,Black masoor ki dal,True
+2026-08-18,lunch,Jeera rice,True
+2026-08-18,lunch,Chapati,True
+2026-08-18,lunch,OTC raita,True
+2026-08-18,lunch,Laccha onion,True
+2026-08-18,dinner,Kadhai soya,True
+2026-08-18,dinner,Dal bukhara,True
+2026-08-18,dinner,Veg pulao,True
+2026-08-18,dinner,Chapati,True
+2026-08-18,dinner,Three bean salad,True
+2026-08-18,dinner,Suji halwa,True
+2026-08-19,breakfast,Bombay sandwich,True
+2026-08-19,breakfast,Dal pyaz paratha,True
+2026-08-19,breakfast,Bread,True
+2026-08-19,breakfast,Plain curd,True
+2026-08-19,breakfast,Boiled egg,True
+2026-08-19,breakfast,Bhurji,True
+2026-08-19,breakfast,Whole fruit,True
+2026-08-19,breakfast,Tea,True
+2026-08-19,breakfast,Hot milk,True
+2026-08-19,lunch,Rajma raseela,True
+2026-08-19,lunch,Aloo mutter,True
+2026-08-19,lunch,Plain rice,True
+2026-08-19,lunch,Chapati,True
+2026-08-19,lunch,Laccha onion,True
+2026-08-19,lunch,Mix veg raita,True
+2026-08-19,dinner,Kadhai soya,True
+2026-08-19,dinner,Chana dal,True
+2026-08-19,dinner,Masala pulao,True
+2026-08-19,dinner,Chapati,True
+2026-08-19,dinner,Three bean salad,True
+2026-08-19,dinner,Suji halwa,True
+2026-08-20,breakfast,Macaroni,True
+2026-08-20,breakfast,Mix veg paratha,True
+2026-08-20,breakfast,Bread,True
+2026-08-20,breakfast,Plain curd,True
+2026-08-20,breakfast,Boiled egg,True
+2026-08-20,breakfast,Omelette,True
+2026-08-20,breakfast,Cut fruit,True
+2026-08-20,breakfast,Tea,True
+2026-08-20,breakfast,Hot milk,True
+2026-08-20,lunch,Aloo beans,True
+2026-08-20,lunch,Punjabi kadhi pakoda,True
+2026-08-20,lunch,Jeera rice,True
+2026-08-20,lunch,Chapati,True
+2026-08-20,lunch,Fryums,True
+2026-08-20,dinner,Kadhai paneer,True
+2026-08-20,dinner,Dal makhani,True
+2026-08-20,dinner,Jeera rice,True
+2026-08-20,dinner,Tandoori roti,True
+2026-08-20,dinner,Sirka onion,True
+2026-08-20,dinner,Egg curry,True
+2026-08-20,dinner,Gulab jamun,True
+2026-08-21,breakfast,Vermicelli,True
+2026-08-21,breakfast,Aloo bhaji,True
+2026-08-21,breakfast,Ajwaini paratha,True
+2026-08-21,breakfast,Bread,True
+2026-08-21,breakfast,Boiled egg,True
+2026-08-21,breakfast,Bhurji,True
+2026-08-21,breakfast,Banana,True
+2026-08-21,breakfast,Tea,True
+2026-08-21,breakfast,Hot milk,True
+2026-08-21,lunch,Veg soya keema,True
+2026-08-21,lunch,Black chana,True
+2026-08-21,lunch,Mix veg raita,True
+2026-08-21,lunch,Green salad,True
+2026-08-21,lunch,Chapati,True
+2026-08-21,lunch,Steamed rice,True
+2026-08-21,dinner,Malai kofta,True
+2026-08-21,dinner,Dal makhani,True
+2026-08-21,dinner,Mint and onion pulao,True
+2026-08-21,dinner,Chapati,True
+2026-08-21,dinner,Sprout salad,True
+2026-08-21,dinner,Ice cream,True
+2026-08-22,breakfast,Bread pakoda,True
+2026-08-22,breakfast,Aloo pyaz paratha,True
+2026-08-22,breakfast,Bread,True
+2026-08-22,breakfast,Plain curd,True
+2026-08-22,breakfast,Boiled egg,True
+2026-08-22,breakfast,Omelette,True
+2026-08-22,breakfast,Tea,True
+2026-08-22,breakfast,Hot milk,True
+2026-08-22,lunch,Chole,True
+2026-08-22,lunch,Aloo beans,True
+2026-08-22,lunch,Veg biryani,True
+2026-08-22,lunch,Chapati,True
+2026-08-22,lunch,Laccha onion,True
+2026-08-22,lunch,OTC raita,True
+2026-08-22,dinner,Mix veg handi,True
+2026-08-22,dinner,Dal punjabi,True
+2026-08-22,dinner,Steam rice,True
+2026-08-22,dinner,Chapati,True
+2026-08-22,dinner,Three bean salad,True
+2026-08-22,dinner,Rice kheer,True
+2026-08-23,breakfast,Vermicelli,True
+2026-08-23,breakfast,Sambhar,True
+2026-08-23,breakfast,Uttapam,True
+2026-08-23,breakfast,Bread,True
+2026-08-23,breakfast,Boiled egg,True
+2026-08-23,breakfast,Bhurji,True
+2026-08-23,breakfast,Tea,True
+2026-08-23,breakfast,Hot milk,True
+2026-08-23,lunch,Bhature,True
+2026-08-23,lunch,Chole,True
+2026-08-23,lunch,Steamed rice,True
+2026-08-23,lunch,Laccha onion,True
+2026-08-23,dinner,White sauce pasta,True
+2026-08-23,dinner,Dal bukhara,True
+2026-08-23,dinner,Veg fried rice,True
+2026-08-23,dinner,Chapati,True
+2026-08-23,dinner,Green salad,True
+2026-08-23,dinner,Fruit custard,True
+2026-08-24,breakfast,Vermicelli,True
+2026-08-24,breakfast,Paneer paratha,True
+2026-08-24,breakfast,Bread,True
+2026-08-24,breakfast,Boiled egg,True
+2026-08-24,breakfast,Bhurji,True
+2026-08-24,breakfast,Banana,True
+2026-08-24,breakfast,Tea,True
+2026-08-24,breakfast,Hot milk,True
+2026-08-24,lunch,Pav bhaji,True
+2026-08-24,lunch,Pav,True
+2026-08-24,lunch,Veg biryani,True
+2026-08-24,lunch,Green salad,True
+2026-08-24,dinner,Ghiya kofta,True
+2026-08-24,dinner,Dal punjabi,True
+2026-08-24,dinner,Steam rice,True
+2026-08-24,dinner,Fryums,True
+2026-08-24,dinner,Chapati,True
+2026-08-24,dinner,Gulab jamun,True
+2026-08-25,breakfast,Peanut poha,True
+2026-08-25,breakfast,Aloo paratha,True
+2026-08-25,breakfast,Atta bread,True
+2026-08-25,breakfast,Curd,True
+2026-08-25,breakfast,Boiled egg,True
+2026-08-25,breakfast,Omelette,True
+2026-08-25,breakfast,Cut fruit,True
+2026-08-25,breakfast,Tea,True
+2026-08-25,breakfast,Hot milk,True
+2026-08-25,lunch,Mutter paneer,True
+2026-08-25,lunch,Black masoor ki dal,True
+2026-08-25,lunch,Jeera rice,True
+2026-08-25,lunch,Chapati,True
+2026-08-25,lunch,OTC raita,True
+2026-08-25,lunch,Laccha onion,True
+2026-08-25,dinner,Kadhai soya,True
+2026-08-25,dinner,Dal bukhara,True
+2026-08-25,dinner,Veg pulao,True
+2026-08-25,dinner,Chapati,True
+2026-08-25,dinner,Three bean salad,True
+2026-08-25,dinner,Suji halwa,True
+2026-08-26,breakfast,Bombay sandwich,True
+2026-08-26,breakfast,Dal pyaz paratha,True
+2026-08-26,breakfast,Bread,True
+2026-08-26,breakfast,Plain curd,True
+2026-08-26,breakfast,Boiled egg,True
+2026-08-26,breakfast,Bhurji,True
+2026-08-26,breakfast,Whole fruit,True
+2026-08-26,breakfast,Tea,True
+2026-08-26,breakfast,Hot milk,True
+2026-08-26,lunch,Rajma raseela,True
+2026-08-26,lunch,Aloo mutter,True
+2026-08-26,lunch,Plain rice,True
+2026-08-26,lunch,Chapati,True
+2026-08-26,lunch,Laccha onion,True
+2026-08-26,lunch,Mix veg raita,True
+2026-08-26,dinner,Kadhai soya,True
+2026-08-26,dinner,Chana dal,True
+2026-08-26,dinner,Masala pulao,True
+2026-08-26,dinner,Chapati,True
+2026-08-26,dinner,Three bean salad,True
+2026-08-26,dinner,Suji halwa,True
+2026-08-27,breakfast,Macaroni,True
+2026-08-27,breakfast,Mix veg paratha,True
+2026-08-27,breakfast,Bread,True
+2026-08-27,breakfast,Plain curd,True
+2026-08-27,breakfast,Boiled egg,True
+2026-08-27,breakfast,Omelette,True
+2026-08-27,breakfast,Cut fruit,True
+2026-08-27,breakfast,Tea,True
+2026-08-27,breakfast,Hot milk,True
+2026-08-27,lunch,Aloo beans,True
+2026-08-27,lunch,Punjabi kadhi pakoda,True
+2026-08-27,lunch,Jeera rice,True
+2026-08-27,lunch,Chapati,True
+2026-08-27,lunch,Fryums,True
+2026-08-27,dinner,Kadhai paneer,True
+2026-08-27,dinner,Dal makhani,True
+2026-08-27,dinner,Jeera rice,True
+2026-08-27,dinner,Tandoori roti,True
+2026-08-27,dinner,Sirka onion,True
+2026-08-27,dinner,Egg curry,True
+2026-08-27,dinner,Gulab jamun,True
+2026-08-28,breakfast,Vermicelli,True
+2026-08-28,breakfast,Aloo bhaji,True
+2026-08-28,breakfast,Ajwaini paratha,True
+2026-08-28,breakfast,Bread,True
+2026-08-28,breakfast,Boiled egg,True
+2026-08-28,breakfast,Bhurji,True
+2026-08-28,breakfast,Banana,True
+2026-08-28,breakfast,Tea,True
+2026-08-28,breakfast,Hot milk,True
+2026-08-28,lunch,Veg soya keema,True
+2026-08-28,lunch,Black chana,True
+2026-08-28,lunch,Mix veg raita,True
+2026-08-28,lunch,Green salad,True
+2026-08-28,lunch,Chapati,True
+2026-08-28,lunch,Steamed rice,True
+2026-08-28,dinner,Malai kofta,True
+2026-08-28,dinner,Dal makhani,True
+2026-08-28,dinner,Mint and onion pulao,True
+2026-08-28,dinner,Chapati,True
+2026-08-28,dinner,Sprout salad,True
+2026-08-28,dinner,Ice cream,True
+2026-08-29,breakfast,Bread pakoda,True
+2026-08-29,breakfast,Aloo pyaz paratha,True
+2026-08-29,breakfast,Bread,True
+2026-08-29,breakfast,Plain curd,True
+2026-08-29,breakfast,Boiled egg,True
+2026-08-29,breakfast,Omelette,True
+2026-08-29,breakfast,Tea,True
+2026-08-29,breakfast,Hot milk,True
+2026-08-29,lunch,Chole,True
+2026-08-29,lunch,Aloo beans,True
+2026-08-29,lunch,Veg biryani,True
+2026-08-29,lunch,Chapati,True
+2026-08-29,lunch,Laccha onion,True
+2026-08-29,lunch,OTC raita,True
+2026-08-29,dinner,Mix veg handi,True
+2026-08-29,dinner,Dal punjabi,True
+2026-08-29,dinner,Steam rice,True
+2026-08-29,dinner,Chapati,True
+2026-08-29,dinner,Three bean salad,True
+2026-08-29,dinner,Rice kheer,True
+2026-08-30,breakfast,Vermicelli,True
+2026-08-30,breakfast,Sambhar,True
+2026-08-30,breakfast,Uttapam,True
+2026-08-30,breakfast,Bread,True
+2026-08-30,breakfast,Boiled egg,True
+2026-08-30,breakfast,Bhurji,True
+2026-08-30,breakfast,Tea,True
+2026-08-30,breakfast,Hot milk,True
+2026-08-30,lunch,Bhature,True
+2026-08-30,lunch,Chole,True
+2026-08-30,lunch,Steamed rice,True
+2026-08-30,lunch,Laccha onion,True
+2026-08-30,dinner,White sauce pasta,True
+2026-08-30,dinner,Dal bukhara,True
+2026-08-30,dinner,Veg fried rice,True
+2026-08-30,dinner,Chapati,True
+2026-08-30,dinner,Green salad,True
+2026-08-30,dinner,Fruit custard,True
+2026-08-31,breakfast,Vermicelli,True
+2026-08-31,breakfast,Paneer paratha,True
+2026-08-31,breakfast,Bread,True
+2026-08-31,breakfast,Boiled egg,True
+2026-08-31,breakfast,Bhurji,True
+2026-08-31,breakfast,Banana,True
+2026-08-31,breakfast,Tea,True
+2026-08-31,breakfast,Hot milk,True
+2026-08-31,lunch,Pav bhaji,True
+2026-08-31,lunch,Pav,True
+2026-08-31,lunch,Veg biryani,True
+2026-08-31,lunch,Green salad,True
+2026-08-31,dinner,Ghiya kofta,True
+2026-08-31,dinner,Dal punjabi,True
+2026-08-31,dinner,Steam rice,True
+2026-08-31,dinner,Fryums,True
+2026-08-31,dinner,Chapati,True
+2026-08-31,dinner,Gulab jamun,True
+2026-09-01,breakfast,Veg upma,True
+2026-09-01,breakfast,Aloo paratha,True
+2026-09-01,breakfast,Atta bread,True
+2026-09-01,breakfast,Plain curd,True
+2026-09-01,breakfast,Boiled egg,True
+2026-09-01,breakfast,Omelette,True
+2026-09-01,breakfast,Cut fruit,True
+2026-09-01,breakfast,Tea,True
+2026-09-01,breakfast,Hot milk,True
+2026-09-01,lunch,Pav bhaji,True
+2026-09-01,lunch,Chole,True
+2026-09-01,lunch,Veg biryani,True
+2026-09-01,lunch,Chapati,True
+2026-09-01,lunch,OTC raita,True
+2026-09-01,lunch,Green salad,True
+2026-09-01,dinner,Kadhai soya,True
+2026-09-01,dinner,Dal bukhara,True
+2026-09-01,dinner,Veg pulao,True
+2026-09-01,dinner,Chapati,True
+2026-09-01,dinner,Tossed salad,True
+2026-09-01,dinner,Jalebi,True
+2026-09-02,breakfast,Bombay sandwich,True
+2026-09-02,breakfast,Dal pyaz paratha,True
+2026-09-02,breakfast,Bread,True
+2026-09-02,breakfast,Curd,True
+2026-09-02,breakfast,Boiled egg,True
+2026-09-02,breakfast,Bhurji,True
+2026-09-02,breakfast,Whole fruit,True
+2026-09-02,breakfast,Tea,True
+2026-09-02,breakfast,Hot milk,True
+2026-09-02,lunch,Rajma raseela,True
+2026-09-02,lunch,Aloo mutter,True
+2026-09-02,lunch,Plain rice,True
+2026-09-02,lunch,Chapati,True
+2026-09-02,lunch,Green salad,True
+2026-09-02,lunch,Mint and cucumber raita,True
+2026-09-02,dinner,Veg kohlapuri,True
+2026-09-02,dinner,Chana dal,True
+2026-09-02,dinner,Masala pulao,True
+2026-09-02,dinner,Chapati,True
+2026-09-02,dinner,Green salad,True
+2026-09-02,dinner,Besan barfi,True
+2026-09-03,breakfast,Macaroni,True
+2026-09-03,breakfast,Mix veg paratha,True
+2026-09-03,breakfast,Bread,True
+2026-09-03,breakfast,Curd,True
+2026-09-03,breakfast,Boiled egg,True
+2026-09-03,breakfast,Omelette,True
+2026-09-03,breakfast,Cut fruit,True
+2026-09-03,breakfast,Tea,True
+2026-09-03,breakfast,Hot milk,True
+2026-09-03,lunch,Veg soya keema,True
+2026-09-03,lunch,Punjabi kadhi pakoda,True
+2026-09-03,lunch,Plain rice,True
+2026-09-03,lunch,Chapati,True
+2026-09-03,lunch,Fryums,True
+2026-09-03,dinner,Kadhai paneer,True
+2026-09-03,dinner,Mix dal,True
+2026-09-03,dinner,Steam rice,True
+2026-09-03,dinner,Tandoori roti,True
+2026-09-03,dinner,Sirka onion,True
+2026-09-03,dinner,Egg curry,True
+2026-09-03,dinner,Fruit custard,True
+2026-09-04,breakfast,Peanut poha,True
+2026-09-04,breakfast,Aloo bhaji,True
+2026-09-04,breakfast,Ajwaini paratha,True
+2026-09-04,breakfast,Bread,True
+2026-09-04,breakfast,Boiled egg,True
+2026-09-04,breakfast,Bhurji,True
+2026-09-04,breakfast,Banana,True
+2026-09-04,breakfast,Tea,True
+2026-09-04,breakfast,Hot milk,True
+2026-09-04,lunch,Veg soya keema,True
+2026-09-04,lunch,Black chana,True
+2026-09-04,lunch,Mix veg raita,True
+2026-09-04,lunch,Green salad,True
+2026-09-04,lunch,Chapati,True
+2026-09-04,lunch,Plain rice,True
+2026-09-04,dinner,Veg kohlapuri,True
+2026-09-04,dinner,Black masoor dal,True
+2026-09-04,dinner,Mint and onion pulao,True
+2026-09-04,dinner,Chapati,True
+2026-09-04,dinner,Sprout salad,True
+2026-09-04,dinner,Ice cream,True
+2026-09-05,breakfast,Bread pakoda,True
+2026-09-05,breakfast,Aloo pyaz paratha,True
+2026-09-05,breakfast,Bread,True
+2026-09-05,breakfast,Plain curd,True
+2026-09-05,breakfast,Boiled egg,True
+2026-09-05,breakfast,Omelette,True
+2026-09-05,breakfast,Tea,True
+2026-09-05,breakfast,Hot milk,True
+2026-09-05,lunch,Rajma masala,True
+2026-09-05,lunch,Aloo beans,True
+2026-09-05,lunch,Plain rice,True
+2026-09-05,lunch,Chapati,True
+2026-09-05,lunch,Green salad,True
+2026-09-05,lunch,OTC raita,True
+2026-09-05,dinner,Mix veg handi,True
+2026-09-05,dinner,Dal panchratan mix,True
+2026-09-05,dinner,Jeera rice,True
+2026-09-05,dinner,Chapati,True
+2026-09-05,dinner,Sprout salad,True
+2026-09-05,dinner,Rice kheer,True
+2026-09-06,breakfast,Veg upma,True
+2026-09-06,breakfast,Sambhar,True
+2026-09-06,breakfast,Uttapam,True
+2026-09-06,breakfast,Bread,True
+2026-09-06,breakfast,Boiled egg,True
+2026-09-06,breakfast,Bhurji,True
+2026-09-06,breakfast,Tea,True
+2026-09-06,breakfast,Hot milk,True
+2026-09-06,lunch,Bhature,True
+2026-09-06,lunch,Punjabi kadhi pakoda,True
+2026-09-06,lunch,Steamed rice,True
+2026-09-06,lunch,Green salad,True
+2026-09-06,dinner,White sauce pasta,True
+2026-09-06,dinner,Dal punjabi,True
+2026-09-06,dinner,Veg fried rice,True
+2026-09-06,dinner,Chapati,True
+2026-09-06,dinner,Sirka onion,True
+2026-09-06,dinner,Gulab jamun,True
+2026-09-07,breakfast,Macaroni,True
+2026-09-07,breakfast,Paneer paratha,True
+2026-09-07,breakfast,Bread,True
+2026-09-07,breakfast,Boiled egg,True
+2026-09-07,breakfast,Bhurji,True
+2026-09-07,breakfast,Banana,True
+2026-09-07,breakfast,Tea,True
+2026-09-07,breakfast,Hot milk,True
+2026-09-07,lunch,Veg soya keema,True
+2026-09-07,lunch,Pav,True
+2026-09-07,lunch,Steamed rice,True
+2026-09-07,lunch,Laccha onion,True
+2026-09-07,dinner,Ghiya kofta,True
+2026-09-07,dinner,Dal panchratan mix,True
+2026-09-07,dinner,Steam rice,True
+2026-09-07,dinner,Fryums,True
+2026-09-07,dinner,Chapati,True
+2026-09-07,dinner,Jalebi,True
+2026-09-08,breakfast,Veg upma,True
+2026-09-08,breakfast,Aloo paratha,True
+2026-09-08,breakfast,Atta bread,True
+2026-09-08,breakfast,Plain curd,True
+2026-09-08,breakfast,Boiled egg,True
+2026-09-08,breakfast,Omelette,True
+2026-09-08,breakfast,Cut fruit,True
+2026-09-08,breakfast,Tea,True
+2026-09-08,breakfast,Hot milk,True
+2026-09-08,lunch,Pav bhaji,True
+2026-09-08,lunch,Chole,True
+2026-09-08,lunch,Veg biryani,True
+2026-09-08,lunch,Chapati,True
+2026-09-08,lunch,OTC raita,True
+2026-09-08,lunch,Green salad,True
+2026-09-08,dinner,Kadhai soya,True
+2026-09-08,dinner,Dal bukhara,True
+2026-09-08,dinner,Veg pulao,True
+2026-09-08,dinner,Chapati,True
+2026-09-08,dinner,Tossed salad,True
+2026-09-08,dinner,Jalebi,True
+2026-09-09,breakfast,Bombay sandwich,True
+2026-09-09,breakfast,Dal pyaz paratha,True
+2026-09-09,breakfast,Bread,True
+2026-09-09,breakfast,Curd,True
+2026-09-09,breakfast,Boiled egg,True
+2026-09-09,breakfast,Bhurji,True
+2026-09-09,breakfast,Whole fruit,True
+2026-09-09,breakfast,Tea,True
+2026-09-09,breakfast,Hot milk,True
+2026-09-09,lunch,Rajma raseela,True
+2026-09-09,lunch,Aloo mutter,True
+2026-09-09,lunch,Plain rice,True
+2026-09-09,lunch,Chapati,True
+2026-09-09,lunch,Green salad,True
+2026-09-09,lunch,Mint and cucumber raita,True
+2026-09-09,dinner,Veg kohlapuri,True
+2026-09-09,dinner,Chana dal,True
+2026-09-09,dinner,Masala pulao,True
+2026-09-09,dinner,Chapati,True
+2026-09-09,dinner,Green salad,True
+2026-09-09,dinner,Besan barfi,True
+2026-09-10,breakfast,Macaroni,True
+2026-09-10,breakfast,Mix veg paratha,True
+2026-09-10,breakfast,Bread,True
+2026-09-10,breakfast,Curd,True
+2026-09-10,breakfast,Boiled egg,True
+2026-09-10,breakfast,Omelette,True
+2026-09-10,breakfast,Cut fruit,True
+2026-09-10,breakfast,Tea,True
+2026-09-10,breakfast,Hot milk,True
+2026-09-10,lunch,Veg soya keema,True
+2026-09-10,lunch,Punjabi kadhi pakoda,True
+2026-09-10,lunch,Plain rice,True
+2026-09-10,lunch,Chapati,True
+2026-09-10,lunch,Fryums,True
+2026-09-10,dinner,Kadhai paneer,True
+2026-09-10,dinner,Mix dal,True
+2026-09-10,dinner,Steam rice,True
+2026-09-10,dinner,Tandoori roti,True
+2026-09-10,dinner,Sirka onion,True
+2026-09-10,dinner,Egg curry,True
+2026-09-10,dinner,Fruit custard,True
+2026-09-11,breakfast,Peanut poha,True
+2026-09-11,breakfast,Aloo bhaji,True
+2026-09-11,breakfast,Ajwaini paratha,True
+2026-09-11,breakfast,Bread,True
+2026-09-11,breakfast,Boiled egg,True
+2026-09-11,breakfast,Bhurji,True
+2026-09-11,breakfast,Banana,True
+2026-09-11,breakfast,Tea,True
+2026-09-11,breakfast,Hot milk,True
+2026-09-11,lunch,Veg soya keema,True
+2026-09-11,lunch,Black chana,True
+2026-09-11,lunch,Mix veg raita,True
+2026-09-11,lunch,Green salad,True
+2026-09-11,lunch,Chapati,True
+2026-09-11,lunch,Plain rice,True
+2026-09-11,dinner,Veg kohlapuri,True
+2026-09-11,dinner,Black masoor dal,True
+2026-09-11,dinner,Mint and onion pulao,True
+2026-09-11,dinner,Chapati,True
+2026-09-11,dinner,Sprout salad,True
+2026-09-11,dinner,Ice cream,True
+2026-09-12,breakfast,Bread pakoda,True
+2026-09-12,breakfast,Aloo pyaz paratha,True
+2026-09-12,breakfast,Bread,True
+2026-09-12,breakfast,Plain curd,True
+2026-09-12,breakfast,Boiled egg,True
+2026-09-12,breakfast,Omelette,True
+2026-09-12,breakfast,Tea,True
+2026-09-12,breakfast,Hot milk,True
+2026-09-12,lunch,Rajma masala,True
+2026-09-12,lunch,Aloo beans,True
+2026-09-12,lunch,Plain rice,True
+2026-09-12,lunch,Chapati,True
+2026-09-12,lunch,Green salad,True
+2026-09-12,lunch,OTC raita,True
+2026-09-12,dinner,Mix veg handi,True
+2026-09-12,dinner,Dal panchratan mix,True
+2026-09-12,dinner,Jeera rice,True
+2026-09-12,dinner,Chapati,True
+2026-09-12,dinner,Sprout salad,True
+2026-09-12,dinner,Rice kheer,True
+2026-09-13,breakfast,Veg upma,True
+2026-09-13,breakfast,Sambhar,True
+2026-09-13,breakfast,Uttapam,True
+2026-09-13,breakfast,Bread,True
+2026-09-13,breakfast,Boiled egg,True
+2026-09-13,breakfast,Bhurji,True
+2026-09-13,breakfast,Tea,True
+2026-09-13,breakfast,Hot milk,True
+2026-09-13,lunch,Bhature,True
+2026-09-13,lunch,Punjabi kadhi pakoda,True
+2026-09-13,lunch,Steamed rice,True
+2026-09-13,lunch,Green salad,True
+2026-09-13,dinner,White sauce pasta,True
+2026-09-13,dinner,Dal punjabi,True
+2026-09-13,dinner,Veg fried rice,True
+2026-09-13,dinner,Chapati,True
+2026-09-13,dinner,Sirka onion,True
+2026-09-13,dinner,Gulab jamun,True
+2026-09-14,breakfast,Macaroni,True
+2026-09-14,breakfast,Paneer paratha,True
+2026-09-14,breakfast,Bread,True
+2026-09-14,breakfast,Boiled egg,True
+2026-09-14,breakfast,Bhurji,True
+2026-09-14,breakfast,Banana,True
+2026-09-14,breakfast,Tea,True
+2026-09-14,breakfast,Hot milk,True
+2026-09-14,lunch,Veg soya keema,True
+2026-09-14,lunch,Pav,True
+2026-09-14,lunch,Steamed rice,True
+2026-09-14,lunch,Laccha onion,True
+2026-09-14,dinner,Ghiya kofta,True
+2026-09-14,dinner,Dal panchratan mix,True
+2026-09-14,dinner,Steam rice,True
+2026-09-14,dinner,Fryums,True
+2026-09-14,dinner,Chapati,True
+2026-09-14,dinner,Jalebi,True
+2026-09-15,breakfast,Veg upma,True
+2026-09-15,breakfast,Aloo paratha,True
+2026-09-15,breakfast,Atta bread,True
+2026-09-15,breakfast,Plain curd,True
+2026-09-15,breakfast,Boiled egg,True
+2026-09-15,breakfast,Omelette,True
+2026-09-15,breakfast,Cut fruit,True
+2026-09-15,breakfast,Tea,True
+2026-09-15,breakfast,Hot milk,True
+2026-09-15,lunch,Pav bhaji,True
+2026-09-15,lunch,Chole,True
+2026-09-15,lunch,Veg biryani,True
+2026-09-15,lunch,Chapati,True
+2026-09-15,lunch,OTC raita,True
+2026-09-15,lunch,Green salad,True
+2026-09-15,dinner,Kadhai soya,True
+2026-09-15,dinner,Dal bukhara,True
+2026-09-15,dinner,Veg pulao,True
+2026-09-15,dinner,Chapati,True
+2026-09-15,dinner,Tossed salad,True
+2026-09-15,dinner,Jalebi,True
+2026-09-16,breakfast,Bombay sandwich,True
+2026-09-16,breakfast,Dal pyaz paratha,True
+2026-09-16,breakfast,Bread,True
+2026-09-16,breakfast,Curd,True
+2026-09-16,breakfast,Boiled egg,True
+2026-09-16,breakfast,Bhurji,True
+2026-09-16,breakfast,Whole fruit,True
+2026-09-16,breakfast,Tea,True
+2026-09-16,breakfast,Hot milk,True
+2026-09-16,lunch,Rajma raseela,True
+2026-09-16,lunch,Aloo mutter,True
+2026-09-16,lunch,Plain rice,True
+2026-09-16,lunch,Chapati,True
+2026-09-16,lunch,Green salad,True
+2026-09-16,lunch,Mint and cucumber raita,True
+2026-09-16,dinner,Veg kohlapuri,True
+2026-09-16,dinner,Chana dal,True
+2026-09-16,dinner,Masala pulao,True
+2026-09-16,dinner,Chapati,True
+2026-09-16,dinner,Green salad,True
+2026-09-16,dinner,Besan barfi,True
+2026-09-17,breakfast,Macaroni,True
+2026-09-17,breakfast,Mix veg paratha,True
+2026-09-17,breakfast,Bread,True
+2026-09-17,breakfast,Curd,True
+2026-09-17,breakfast,Boiled egg,True
+2026-09-17,breakfast,Omelette,True
+2026-09-17,breakfast,Cut fruit,True
+2026-09-17,breakfast,Tea,True
+2026-09-17,breakfast,Hot milk,True
+2026-09-17,lunch,Veg soya keema,True
+2026-09-17,lunch,Punjabi kadhi pakoda,True
+2026-09-17,lunch,Plain rice,True
+2026-09-17,lunch,Chapati,True
+2026-09-17,lunch,Fryums,True
+2026-09-17,dinner,Kadhai paneer,True
+2026-09-17,dinner,Mix dal,True
+2026-09-17,dinner,Steam rice,True
+2026-09-17,dinner,Tandoori roti,True
+2026-09-17,dinner,Sirka onion,True
+2026-09-17,dinner,Egg curry,True
+2026-09-17,dinner,Fruit custard,True
+2026-09-18,breakfast,Peanut poha,True
+2026-09-18,breakfast,Aloo bhaji,True
+2026-09-18,breakfast,Ajwaini paratha,True
+2026-09-18,breakfast,Bread,True
+2026-09-18,breakfast,Boiled egg,True
+2026-09-18,breakfast,Bhurji,True
+2026-09-18,breakfast,Banana,True
+2026-09-18,breakfast,Tea,True
+2026-09-18,breakfast,Hot milk,True
+2026-09-18,lunch,Veg soya keema,True
+2026-09-18,lunch,Black chana,True
+2026-09-18,lunch,Mix veg raita,True
+2026-09-18,lunch,Green salad,True
+2026-09-18,lunch,Chapati,True
+2026-09-18,lunch,Plain rice,True
+2026-09-18,dinner,Veg kohlapuri,True
+2026-09-18,dinner,Black masoor dal,True
+2026-09-18,dinner,Mint and onion pulao,True
+2026-09-18,dinner,Chapati,True
+2026-09-18,dinner,Sprout salad,True
+2026-09-18,dinner,Ice cream,True
+2026-09-19,breakfast,Bread pakoda,True
+2026-09-19,breakfast,Aloo pyaz paratha,True
+2026-09-19,breakfast,Bread,True
+2026-09-19,breakfast,Plain curd,True
+2026-09-19,breakfast,Boiled egg,True
+2026-09-19,breakfast,Omelette,True
+2026-09-19,breakfast,Tea,True
+2026-09-19,breakfast,Hot milk,True
+2026-09-19,lunch,Rajma masala,True
+2026-09-19,lunch,Aloo beans,True
+2026-09-19,lunch,Plain rice,True
+2026-09-19,lunch,Chapati,True
+2026-09-19,lunch,Green salad,True
+2026-09-19,lunch,OTC raita,True
+2026-09-19,dinner,Mix veg handi,True
+2026-09-19,dinner,Dal panchratan mix,True
+2026-09-19,dinner,Jeera rice,True
+2026-09-19,dinner,Chapati,True
+2026-09-19,dinner,Sprout salad,True
+2026-09-19,dinner,Rice kheer,True
+2026-09-20,breakfast,Veg upma,True
+2026-09-20,breakfast,Sambhar,True
+2026-09-20,breakfast,Uttapam,True
+2026-09-20,breakfast,Bread,True
+2026-09-20,breakfast,Boiled egg,True
+2026-09-20,breakfast,Bhurji,True
+2026-09-20,breakfast,Tea,True
+2026-09-20,breakfast,Hot milk,True
+2026-09-20,lunch,Bhature,True
+2026-09-20,lunch,Punjabi kadhi pakoda,True
+2026-09-20,lunch,Steamed rice,True
+2026-09-20,lunch,Green salad,True
+2026-09-20,dinner,White sauce pasta,True
+2026-09-20,dinner,Dal punjabi,True
+2026-09-20,dinner,Veg fried rice,True
+2026-09-20,dinner,Chapati,True
+2026-09-20,dinner,Sirka onion,True
+2026-09-20,dinner,Gulab jamun,True
+2026-09-21,breakfast,Macaroni,True
+2026-09-21,breakfast,Paneer paratha,True
+2026-09-21,breakfast,Bread,True
+2026-09-21,breakfast,Boiled egg,True
+2026-09-21,breakfast,Bhurji,True
+2026-09-21,breakfast,Banana,True
+2026-09-21,breakfast,Tea,True
+2026-09-21,breakfast,Hot milk,True
+2026-09-21,lunch,Veg soya keema,True
+2026-09-21,lunch,Pav,True
+2026-09-21,lunch,Steamed rice,True
+2026-09-21,lunch,Laccha onion,True
+2026-09-21,dinner,Ghiya kofta,True
+2026-09-21,dinner,Dal panchratan mix,True
+2026-09-21,dinner,Steam rice,True
+2026-09-21,dinner,Fryums,True
+2026-09-21,dinner,Chapati,True
+2026-09-21,dinner,Jalebi,True
+2026-09-22,breakfast,Veg upma,True
+2026-09-22,breakfast,Aloo paratha,True
+2026-09-22,breakfast,Atta bread,True
+2026-09-22,breakfast,Plain curd,True
+2026-09-22,breakfast,Boiled egg,True
+2026-09-22,breakfast,Omelette,True
+2026-09-22,breakfast,Cut fruit,True
+2026-09-22,breakfast,Tea,True
+2026-09-22,breakfast,Hot milk,True
+2026-09-22,lunch,Pav bhaji,True
+2026-09-22,lunch,Chole,True
+2026-09-22,lunch,Veg biryani,True
+2026-09-22,lunch,Chapati,True
+2026-09-22,lunch,OTC raita,True
+2026-09-22,lunch,Green salad,True
+2026-09-22,dinner,Kadhai soya,True
+2026-09-22,dinner,Dal bukhara,True
+2026-09-22,dinner,Veg pulao,True
+2026-09-22,dinner,Chapati,True
+2026-09-22,dinner,Tossed salad,True
+2026-09-22,dinner,Jalebi,True
+2026-09-23,breakfast,Bombay sandwich,True
+2026-09-23,breakfast,Dal pyaz paratha,True
+2026-09-23,breakfast,Bread,True
+2026-09-23,breakfast,Curd,True
+2026-09-23,breakfast,Boiled egg,True
+2026-09-23,breakfast,Bhurji,True
+2026-09-23,breakfast,Whole fruit,True
+2026-09-23,breakfast,Tea,True
+2026-09-23,breakfast,Hot milk,True
+2026-09-23,lunch,Rajma raseela,True
+2026-09-23,lunch,Aloo mutter,True
+2026-09-23,lunch,Plain rice,True
+2026-09-23,lunch,Chapati,True
+2026-09-23,lunch,Green salad,True
+2026-09-23,lunch,Mint and cucumber raita,True
+2026-09-23,dinner,Veg kohlapuri,True
+2026-09-23,dinner,Chana dal,True
+2026-09-23,dinner,Masala pulao,True
+2026-09-23,dinner,Chapati,True
+2026-09-23,dinner,Green salad,True
+2026-09-23,dinner,Besan barfi,True
+2026-09-24,breakfast,Macaroni,True
+2026-09-24,breakfast,Mix veg paratha,True
+2026-09-24,breakfast,Bread,True
+2026-09-24,breakfast,Curd,True
+2026-09-24,breakfast,Boiled egg,True
+2026-09-24,breakfast,Omelette,True
+2026-09-24,breakfast,Cut fruit,True
+2026-09-24,breakfast,Tea,True
+2026-09-24,breakfast,Hot milk,True
+2026-09-24,lunch,Veg soya keema,True
+2026-09-24,lunch,Punjabi kadhi pakoda,True
+2026-09-24,lunch,Plain rice,True
+2026-09-24,lunch,Chapati,True
+2026-09-24,lunch,Fryums,True
+2026-09-24,dinner,Kadhai paneer,True
+2026-09-24,dinner,Mix dal,True
+2026-09-24,dinner,Steam rice,True
+2026-09-24,dinner,Tandoori roti,True
+2026-09-24,dinner,Sirka onion,True
+2026-09-24,dinner,Egg curry,True
+2026-09-24,dinner,Fruit custard,True
+2026-09-25,breakfast,Peanut poha,True
+2026-09-25,breakfast,Aloo bhaji,True
+2026-09-25,breakfast,Ajwaini paratha,True
+2026-09-25,breakfast,Bread,True
+2026-09-25,breakfast,Boiled egg,True
+2026-09-25,breakfast,Bhurji,True
+2026-09-25,breakfast,Banana,True
+2026-09-25,breakfast,Tea,True
+2026-09-25,breakfast,Hot milk,True
+2026-09-25,lunch,Veg soya keema,True
+2026-09-25,lunch,Black chana,True
+2026-09-25,lunch,Mix veg raita,True
+2026-09-25,lunch,Green salad,True
+2026-09-25,lunch,Chapati,True
+2026-09-25,lunch,Plain rice,True
+2026-09-25,dinner,Veg kohlapuri,True
+2026-09-25,dinner,Black masoor dal,True
+2026-09-25,dinner,Mint and onion pulao,True
+2026-09-25,dinner,Chapati,True
+2026-09-25,dinner,Sprout salad,True
+2026-09-25,dinner,Ice cream,True
+2026-09-26,breakfast,Bread pakoda,True
+2026-09-26,breakfast,Aloo pyaz paratha,True
+2026-09-26,breakfast,Bread,True
+2026-09-26,breakfast,Plain curd,True
+2026-09-26,breakfast,Boiled egg,True
+2026-09-26,breakfast,Omelette,True
+2026-09-26,breakfast,Tea,True
+2026-09-26,breakfast,Hot milk,True
+2026-09-26,lunch,Rajma masala,True
+2026-09-26,lunch,Aloo beans,True
+2026-09-26,lunch,Plain rice,True
+2026-09-26,lunch,Chapati,True
+2026-09-26,lunch,Green salad,True
+2026-09-26,lunch,OTC raita,True
+2026-09-26,dinner,Mix veg handi,True
+2026-09-26,dinner,Dal panchratan mix,True
+2026-09-26,dinner,Jeera rice,True
+2026-09-26,dinner,Chapati,True
+2026-09-26,dinner,Sprout salad,True
+2026-09-26,dinner,Rice kheer,True
+2026-09-27,breakfast,Veg upma,True
+2026-09-27,breakfast,Sambhar,True
+2026-09-27,breakfast,Uttapam,True
+2026-09-27,breakfast,Bread,True
+2026-09-27,breakfast,Boiled egg,True
+2026-09-27,breakfast,Bhurji,True
+2026-09-27,breakfast,Tea,True
+2026-09-27,breakfast,Hot milk,True
+2026-09-27,lunch,Bhature,True
+2026-09-27,lunch,Punjabi kadhi pakoda,True
+2026-09-27,lunch,Steamed rice,True
+2026-09-27,lunch,Green salad,True
+2026-09-27,dinner,White sauce pasta,True
+2026-09-27,dinner,Dal punjabi,True
+2026-09-27,dinner,Veg fried rice,True
+2026-09-27,dinner,Chapati,True
+2026-09-27,dinner,Sirka onion,True
+2026-09-27,dinner,Gulab jamun,True
+2026-09-28,breakfast,Macaroni,True
+2026-09-28,breakfast,Paneer paratha,True
+2026-09-28,breakfast,Bread,True
+2026-09-28,breakfast,Boiled egg,True
+2026-09-28,breakfast,Bhurji,True
+2026-09-28,breakfast,Banana,True
+2026-09-28,breakfast,Tea,True
+2026-09-28,breakfast,Hot milk,True
+2026-09-28,lunch,Veg soya keema,True
+2026-09-28,lunch,Pav,True
+2026-09-28,lunch,Steamed rice,True
+2026-09-28,lunch,Laccha onion,True
+2026-09-28,dinner,Ghiya kofta,True
+2026-09-28,dinner,Dal panchratan mix,True
+2026-09-28,dinner,Steam rice,True
+2026-09-28,dinner,Fryums,True
+2026-09-28,dinner,Chapati,True
+2026-09-28,dinner,Jalebi,True
+2026-09-29,breakfast,Veg upma,True
+2026-09-29,breakfast,Aloo paratha,True
+2026-09-29,breakfast,Atta bread,True
+2026-09-29,breakfast,Plain curd,True
+2026-09-29,breakfast,Boiled egg,True
+2026-09-29,breakfast,Omelette,True
+2026-09-29,breakfast,Cut fruit,True
+2026-09-29,breakfast,Tea,True
+2026-09-29,breakfast,Hot milk,True
+2026-09-29,lunch,Pav bhaji,True
+2026-09-29,lunch,Chole,True
+2026-09-29,lunch,Veg biryani,True
+2026-09-29,lunch,Chapati,True
+2026-09-29,lunch,OTC raita,True
+2026-09-29,lunch,Green salad,True
+2026-09-29,dinner,Kadhai soya,True
+2026-09-29,dinner,Dal bukhara,True
+2026-09-29,dinner,Veg pulao,True
+2026-09-29,dinner,Chapati,True
+2026-09-29,dinner,Tossed salad,True
+2026-09-29,dinner,Jalebi,True
+2026-09-30,breakfast,Bombay sandwich,True
+2026-09-30,breakfast,Dal pyaz paratha,True
+2026-09-30,breakfast,Bread,True
+2026-09-30,breakfast,Curd,True
+2026-09-30,breakfast,Boiled egg,True
+2026-09-30,breakfast,Bhurji,True
+2026-09-30,breakfast,Whole fruit,True
+2026-09-30,breakfast,Tea,True
+2026-09-30,breakfast,Hot milk,True
+2026-09-30,lunch,Rajma raseela,True
+2026-09-30,lunch,Aloo mutter,True
+2026-09-30,lunch,Plain rice,True
+2026-09-30,lunch,Chapati,True
+2026-09-30,lunch,Green salad,True
+2026-09-30,lunch,Mint and cucumber raita,True
+2026-09-30,dinner,Veg kohlapuri,True
+2026-09-30,dinner,Chana dal,True
+2026-09-30,dinner,Masala pulao,True
+2026-09-30,dinner,Chapati,True
+2026-09-30,dinner,Green salad,True
+2026-09-30,dinner,Besan barfi,True
+2026-10-01,breakfast,Macaroni,True
+2026-10-01,breakfast,Mix veg paratha,True
+2026-10-01,breakfast,Bread,True
+2026-10-01,breakfast,Curd,True
+2026-10-01,breakfast,Boiled egg,True
+2026-10-01,breakfast,Omelette,True
+2026-10-01,breakfast,Cut fruit,True
+2026-10-01,breakfast,Tea,True
+2026-10-01,breakfast,Hot milk,True
+2026-10-01,lunch,Aloo beans,True
+2026-10-01,lunch,Punjabi kadhi pakoda,True
+2026-10-01,lunch,Plain rice,True
+2026-10-01,lunch,Chapati,True
+2026-10-01,lunch,Fryums,True
+2026-10-01,dinner,Veg kohlapuri,True
+2026-10-01,dinner,Mix dal,True
+2026-10-01,dinner,Steam rice,True
+2026-10-01,dinner,Tandoori roti,True
+2026-10-01,dinner,Sirka onion,True
+2026-10-01,dinner,Egg curry,True
+2026-10-01,dinner,Fruit custard,True
+2026-10-02,breakfast,Vermicelli,True
+2026-10-02,breakfast,Aloo bhaji,True
+2026-10-02,breakfast,Ajwaini paratha,True
+2026-10-02,breakfast,Bread,True
+2026-10-02,breakfast,Boiled egg,True
+2026-10-02,breakfast,Bhurji,True
+2026-10-02,breakfast,Banana,True
+2026-10-02,breakfast,Tea,True
+2026-10-02,breakfast,Hot milk,True
+2026-10-02,lunch,Veg soya keema,True
+2026-10-02,lunch,Black chana,True
+2026-10-02,lunch,Mix veg raita,True
+2026-10-02,lunch,Green salad,True
+2026-10-02,lunch,Chapati,True
+2026-10-02,lunch,Steamed rice,True
+2026-10-02,dinner,Malai kofta,True
+2026-10-02,dinner,Black masoor dal,True
+2026-10-02,dinner,Mint and onion pulao,True
+2026-10-02,dinner,Chapati,True
+2026-10-02,dinner,Sprout salad,True
+2026-10-02,dinner,Besan barfi,True
+2026-10-03,breakfast,Bread pakoda,True
+2026-10-03,breakfast,Aloo pyaz paratha,True
+2026-10-03,breakfast,Bread,True
+2026-10-03,breakfast,Curd,True
+2026-10-03,breakfast,Boiled egg,True
+2026-10-03,breakfast,Omelette,True
+2026-10-03,breakfast,Tea,True
+2026-10-03,breakfast,Hot milk,True
+2026-10-03,lunch,Rajma masala,True
+2026-10-03,lunch,Aloo beans,True
+2026-10-03,lunch,Plain rice,True
+2026-10-03,lunch,Chapati,True
+2026-10-03,lunch,Green salad,True
+2026-10-03,lunch,OTC raita,True
+2026-10-03,dinner,Mix veg handi,True
+2026-10-03,dinner,Dal bukhara,True
+2026-10-03,dinner,Mint and onion pulao,True
+2026-10-03,dinner,Chapati,True
+2026-10-03,dinner,Three bean salad,True
+2026-10-03,dinner,Rice kheer,True
+2026-10-04,breakfast,Veg upma,True
+2026-10-04,breakfast,Sambhar,True
+2026-10-04,breakfast,Uttapam,True
+2026-10-04,breakfast,Bread,True
+2026-10-04,breakfast,Boiled egg,True
+2026-10-04,breakfast,Bhurji,True
+2026-10-04,breakfast,Tea,True
+2026-10-04,breakfast,Hot milk,True
+2026-10-04,lunch,Bhature,True
+2026-10-04,lunch,Rajma raseela,True
+2026-10-04,lunch,Steamed rice,True
+2026-10-04,lunch,Green salad,True
+2026-10-04,dinner,White sauce pasta,True
+2026-10-04,dinner,Dal makhani,True
+2026-10-04,dinner,Masala pulao,True
+2026-10-04,dinner,Chapati,True
+2026-10-04,dinner,Green salad,True
+2026-10-04,dinner,Gulab jamun,True
+2026-10-05,breakfast,Vermicelli,True
+2026-10-05,breakfast,Paneer paratha,True
+2026-10-05,breakfast,Bread,True
+2026-10-05,breakfast,Boiled egg,True
+2026-10-05,breakfast,Bhurji,True
+2026-10-05,breakfast,Banana,True
+2026-10-05,breakfast,Tea,True
+2026-10-05,breakfast,Hot milk,True
+2026-10-05,lunch,Pav bhaji,True
+2026-10-05,lunch,Pav,True
+2026-10-05,lunch,Veg biryani,True
+2026-10-05,lunch,Laccha onion,True
+2026-10-05,dinner,Ghiya kofta,True
+2026-10-05,dinner,Dal punjabi,True
+2026-10-05,dinner,Steam rice,True
+2026-10-05,dinner,Fryums,True
+2026-10-05,dinner,Chapati,True
+2026-10-05,dinner,Jalebi,True
+2026-10-06,breakfast,Macaroni,True
+2026-10-06,breakfast,Aloo paratha,True
+2026-10-06,breakfast,Atta bread,True
+2026-10-06,breakfast,Curd,True
+2026-10-06,breakfast,Boiled egg,True
+2026-10-06,breakfast,Omelette,True
+2026-10-06,breakfast,Cut fruit,True
+2026-10-06,breakfast,Tea,True
+2026-10-06,breakfast,Hot milk,True
+2026-10-06,lunch,Mutter paneer,True
+2026-10-06,lunch,Black masoor ki dal,True
+2026-10-06,lunch,Veg biryani,True
+2026-10-06,lunch,Chapati,True
+2026-10-06,lunch,OTC raita,True
+2026-10-06,lunch,Laccha onion,True
+2026-10-06,dinner,Kadhai soya,True
+2026-10-06,dinner,Dal bukhara,True
+2026-10-06,dinner,Veg pulao,True
+2026-10-06,dinner,Chapati,True
+2026-10-06,dinner,Tossed salad,True
+2026-10-06,dinner,Fruit custard,True
+2026-10-07,breakfast,Bombay sandwich,True
+2026-10-07,breakfast,Dal pyaz paratha,True
+2026-10-07,breakfast,Bread,True
+2026-10-07,breakfast,Curd,True
+2026-10-07,breakfast,Boiled egg,True
+2026-10-07,breakfast,Bhurji,True
+2026-10-07,breakfast,Whole fruit,True
+2026-10-07,breakfast,Tea,True
+2026-10-07,breakfast,Hot milk,True
+2026-10-07,lunch,Chole,True
+2026-10-07,lunch,Aloo mutter,True
+2026-10-07,lunch,Veg biryani,True
+2026-10-07,lunch,Chapati,True
+2026-10-07,lunch,Laccha onion,True
+2026-10-07,lunch,Mix veg raita,True
+2026-10-07,dinner,Veg kohlapuri,True
+2026-10-07,dinner,Chana dal,True
+2026-10-07,dinner,Mint and onion pulao,True
+2026-10-07,dinner,Chapati,True
+2026-10-07,dinner,Green salad,True
+2026-10-07,dinner,Besan barfi,True

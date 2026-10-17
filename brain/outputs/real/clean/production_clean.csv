@@ -1,0 +1,107 @@
+date,meal,weekday,dish,category,vision_class,on_thali,cooked_kg,leftover_kg,served_kg,headcount,served_per_head,leftover_frac,ran_out,special_day,leftover_from_group,is_outlier,bad_row,usable,raw_dish,is_synthetic
+2026-10-12,breakfast,Monday,Banana,fruit,other,True,,,,,,,False,normal,False,False,False,False,Banana,False
+2026-10-12,breakfast,Monday,Boiled egg,egg_boiled,other,True,,,,,,,False,normal,False,False,False,False,boiled egg,False
+2026-10-12,breakfast,Monday,Cold milk,drink,,False,,0.0,,,,,False,normal,False,False,False,False,cold milk,False
+2026-10-12,breakfast,Monday,Curd,curd,curd,True,,,,,,,False,normal,False,False,False,False,curd,False
+2026-10-12,breakfast,Monday,Green chutney,condiment,other,True,,,,,,,False,normal,False,False,False,False,green chutney,False
+2026-10-12,breakfast,Monday,Hot milk,drink,,False,,0.0,,,,,False,normal,False,False,False,False,Hot milk,False
+2026-10-12,breakfast,Monday,Omelette,egg_cooked,other,True,,,,,,,False,normal,False,False,False,False,omelette,False
+2026-10-12,breakfast,Monday,Paneer paratha,flatbread,flatbread,True,,,,,,,False,normal,False,False,False,False,Paneer paratha,False
+2026-10-12,breakfast,Monday,Tea,drink,,False,,,,,,,False,normal,False,False,False,False,tea,False
+2026-10-12,dinner,Monday,Chapati,flatbread,flatbread,True,,0.0,,,,,False,normal,False,False,False,False,chapati,False
+2026-10-12,dinner,Monday,Dal punjabi,dal_legume,dal_legume,True,,0.0,,,,,False,normal,False,False,False,False,Dal punjabi,False
+2026-10-12,dinner,Monday,Fryums,fried_snack,other,True,,0.0,,,,,False,normal,False,False,False,False,fryums,False
+2026-10-12,dinner,Monday,Ghiya kofta,sabzi,sabzi,True,,1.3,,,,,False,normal,False,False,False,False,Ghiya kofta,False
+2026-10-12,dinner,Monday,Jalebi,sweet,other,True,,0.0,,,,,False,normal,False,False,False,False,jalebi,False
+2026-10-12,dinner,Monday,Steam rice,rice,rice,True,,0.0,,,,,False,normal,False,False,False,False,steam rice,False
+2026-10-12,lunch,Monday,Aam panna,drink,,False,,0.0,,,,,False,normal,False,False,False,False,aam panna,False
+2026-10-12,lunch,Monday,Boondi raita,curd,curd,True,,0.0,,,,,False,normal,False,False,False,False,Boondi raita,False
+2026-10-12,lunch,Monday,Green chutney,condiment,other,True,,0.0,,,,,False,normal,False,False,False,False,Green chutney,False
+2026-10-12,lunch,Monday,Laccha onion,salad,other,True,,0.0,,,,,False,normal,False,False,False,False,laccha onion,False
+2026-10-12,lunch,Monday,Pav,bread_slice,other,True,,,,,,,False,normal,False,False,False,False,Pav,False
+2026-10-12,lunch,Monday,Pav bhaji,sabzi,sabzi,True,,,,,,,False,normal,False,False,False,False,bhaji,False
+2026-10-12,lunch,Monday,Plain rice,rice,rice,True,,,,,,,False,normal,False,False,False,False,plain rice,False
+2026-10-13,breakfast,Tuesday,Aloo paratha,flatbread,flatbread,True,,1.3,,,,,False,normal,False,False,False,False,Aloo paratha,False
+2026-10-13,breakfast,Tuesday,Bhurji,egg_cooked,other,True,,0.0,,,,,False,normal,False,False,False,False,egg bhurji,False
+2026-10-13,breakfast,Tuesday,Boiled egg,egg_boiled,other,True,,0.0,,,,,False,normal,False,False,False,False,boiled egg,False
+2026-10-13,breakfast,Tuesday,Cold milk,drink,,False,,0.0,,,,,False,normal,False,False,False,False,cold milk,False
+2026-10-13,breakfast,Tuesday,Curd,curd,curd,True,,0.0,,,,,False,normal,False,False,False,False,curd,False
+2026-10-13,breakfast,Tuesday,Cut fruit,fruit,other,True,,0.0,,,,,False,normal,False,False,False,False,cut fruit,False
+2026-10-13,breakfast,Tuesday,Hot milk,drink,,False,,0.0,,,,,False,normal,False,False,False,False,hot milk,False
+2026-10-13,breakfast,Tuesday,Peanut poha,grain_dish,other,True,,1.2,,,,,False,normal,False,False,False,False,Peanut poha,False
+2026-10-13,breakfast,Tuesday,Tea,drink,,False,,0.0,,,,,False,normal,False,False,False,False,Tea,False
+2026-10-13,dinner,Tuesday,Chapati,flatbread,flatbread,True,,0.0,,,,,False,normal,False,False,False,False,chapati,False
+2026-10-13,dinner,Tuesday,Dal bukhara,dal_legume,dal_legume,True,,0.0,,,,,False,normal,False,False,False,False,dal bukhara,False
+2026-10-13,dinner,Tuesday,Kadhai soya,sabzi,sabzi,True,,0.0,,,,,False,normal,False,False,False,False,Kadhai soya,False
+2026-10-13,dinner,Tuesday,Suji halwa,sweet,other,True,,0.0,,,,,False,normal,False,False,False,False,suji halwa,False
+2026-10-13,dinner,Tuesday,Tossed salad,salad,other,True,,0.0,,,,,False,normal,False,False,False,False,tossed salad,False
+2026-10-13,dinner,Tuesday,Veg pulao,rice,rice,True,,0.0,,,,,False,normal,False,False,False,False,veg pulao,False
+2026-10-13,lunch,Tuesday,Black masoor ki dal,dal_legume,dal_legume,True,,,,,,,False,normal,False,False,False,False,black masoor dal,False
+2026-10-13,lunch,Tuesday,Chapati,flatbread,flatbread,True,,0.0,,,,,False,normal,False,False,False,False,chapati,False
+2026-10-13,lunch,Tuesday,Green salad,salad,other,True,,0.0,,,,,False,normal,False,False,False,False,green salad,False
+2026-10-13,lunch,Tuesday,Jeera rice,rice,rice,True,,0.0,,,,,False,normal,False,False,False,False,Jeera rice,False
+2026-10-13,lunch,Tuesday,Mutter paneer,sabzi,sabzi,True,,,,,,,False,normal,False,False,False,False,Mattar paneer,False
+2026-10-13,lunch,Tuesday,OTC raita,curd,curd,True,,0.0,,,,,False,normal,False,False,False,False,OTC raita,False
+2026-10-13,lunch,Tuesday,Orange tang,drink,,False,,0.0,,,,,False,normal,False,False,False,False,orange tang,False
+2026-10-14,breakfast,Wednesday,Banana,fruit,other,True,,0.0,,,,,False,normal,False,False,False,False,banana,False
+2026-10-14,breakfast,Wednesday,Boiled egg,egg_boiled,other,True,,0.0,,,,,False,normal,False,False,False,False,boiled egg,False
+2026-10-14,breakfast,Wednesday,Bombay sandwich,bread_slice,other,True,,,,,,,False,normal,False,False,False,False,Bombay sandwich,False
+2026-10-14,breakfast,Wednesday,Cold milk,drink,,False,,0.0,,,,,False,normal,False,False,False,False,cold milk,False
+2026-10-14,breakfast,Wednesday,Curd,curd,curd,True,,0.0,,,,,False,normal,False,False,False,False,Curd,False
+2026-10-14,breakfast,Wednesday,Dal pyaz paratha,flatbread,flatbread,True,,,,,,,False,normal,False,False,False,False,dal pyaz paratha,False
+2026-10-14,breakfast,Wednesday,Hot milk,drink,,False,,0.0,,,,,False,normal,False,False,False,False,hot milk,False
+2026-10-14,breakfast,Wednesday,Omelette,egg_cooked,other,True,,0.0,,,,,False,normal,False,False,False,False,omelette,False
+2026-10-14,breakfast,Wednesday,Tea,drink,,False,,0.0,,,,,False,normal,False,False,False,False,tea,False
+2026-10-14,dinner,Wednesday,Cabbage salad,salad,other,True,,0.0,,,,,False,special meal,False,False,False,False,cabbage salad,False
+2026-10-14,dinner,Wednesday,Dal (name unclear),dal_legume,dal_legume,True,,2.8,,,,,False,special meal,False,False,False,False,Dal (name unclear),False
+2026-10-14,dinner,Wednesday,Green salad,salad,other,True,,0.0,,,,,False,special meal,False,False,False,False,green salad,False
+2026-10-14,dinner,Wednesday,Ice cream,sweet,other,True,,0.0,,,,,False,special meal,False,False,False,False,Ice cream,False
+2026-10-14,dinner,Wednesday,Jeera raita,curd,curd,True,,0.0,,,,,False,special meal,False,False,False,False,jeera raita,False
+2026-10-14,dinner,Wednesday,Nawabi pulao,rice,rice,True,,0.0,,,,,False,special meal,False,False,False,False,Nawabi pulao,False
+2026-10-14,dinner,Wednesday,Orange drink,drink,,False,,0.0,,,,,False,special meal,False,False,False,False,orange drink,False
+2026-10-14,dinner,Wednesday,Paneer (name unclear),sabzi,sabzi,True,,0.0,,,,,False,special meal,False,False,False,False,Paneer (name unclear),False
+2026-10-14,dinner,Wednesday,Tawa roti,flatbread,flatbread,True,,0.8,,,,,False,special meal,False,False,False,False,Tawa roti,False
+2026-10-14,dinner,Wednesday,Tawa veg masala,sabzi,sabzi,True,,1.0,,,,,False,special meal,False,False,False,False,Tawa veg masala,False
+2026-10-14,dinner,Wednesday,Tender corn soup,drink,,False,,1.6,,,,,False,special meal,False,False,False,False,Tender corn soup,False
+2026-10-14,lunch,Wednesday,Aloo mutter,sabzi,sabzi,True,,,,,,,False,normal,False,False,False,False,aloo mattar,False
+2026-10-14,lunch,Wednesday,Chapati,flatbread,flatbread,True,,0.0,,,,,False,normal,False,False,False,False,chapati,False
+2026-10-14,lunch,Wednesday,Green salad,salad,other,True,,0.0,,,,,False,normal,False,False,False,False,green salad,False
+2026-10-14,lunch,Wednesday,Lemon water,drink,,False,,0.0,,,,,False,normal,False,False,False,False,lemon water,False
+2026-10-14,lunch,Wednesday,Mint and cucumber raita,curd,curd,True,,0.0,,,,,False,normal,False,False,False,False,cucumber raita,False
+2026-10-14,lunch,Wednesday,Rajma raseela,dal_legume,dal_legume,True,,,,,,,False,normal,False,False,False,False,Rajma,False
+2026-10-14,lunch,Wednesday,Steam rice,rice,rice,True,,0.0,,,,,False,normal,False,False,False,False,Steam rice,False
+2026-10-15,breakfast,Thursday,Bhurji,egg_cooked,other,True,,0.0,,,,,False,normal,False,False,False,False,egg bhurji,False
+2026-10-15,breakfast,Thursday,Boiled egg,egg_boiled,other,True,,1.3,,,,,False,normal,False,False,False,False,Boiled egg,False
+2026-10-15,breakfast,Thursday,Cold milk,drink,,False,,0.0,,,,,False,normal,False,False,False,False,cold milk,False
+2026-10-15,breakfast,Thursday,Curd,curd,curd,True,,0.0,,,,,False,normal,False,False,False,False,curd,False
+2026-10-15,breakfast,Thursday,Cut fruit,fruit,other,True,,0.0,,,,,False,normal,False,False,False,False,cut fruit,False
+2026-10-15,breakfast,Thursday,Hot milk,drink,,False,,0.0,,,,,False,normal,False,False,False,False,hot milk,False
+2026-10-15,breakfast,Thursday,Macaroni,grain_dish,other,True,,1.2,,,,,False,normal,False,False,False,False,Macaroni,False
+2026-10-15,breakfast,Thursday,Mix veg paratha,flatbread,flatbread,True,,0.0,,,,,False,normal,False,False,False,False,Mix veg paratha,False
+2026-10-15,breakfast,Thursday,Tea,drink,,False,,0.0,,,,,False,normal,False,False,False,False,tea,False
+2026-10-15,dinner,Thursday,Egg curry,egg_cooked,other,True,,1.2,,,,,False,normal,False,False,False,False,Egg curry,False
+2026-10-15,dinner,Thursday,Fruit custard,sweet,other,True,,0.0,,,,,False,normal,False,False,False,False,fruit custard,False
+2026-10-15,dinner,Thursday,Kadhai paneer,sabzi,sabzi,True,,1.1,,,,,False,normal,False,False,False,False,Kadhai paneer,False
+2026-10-15,dinner,Thursday,Mix dal,dal_legume,dal_legume,True,,1.5,,,,,False,normal,False,False,False,False,Mix dal,False
+2026-10-15,dinner,Thursday,Naan,flatbread,flatbread,True,,0.0,,,,,False,normal,False,False,False,False,tandoori naan,False
+2026-10-15,dinner,Thursday,Plain rice,rice,rice,True,,0.0,,,,,False,normal,False,False,False,False,Plain rice,False
+2026-10-15,dinner,Thursday,Sirka onion,salad,other,True,,0.0,,,,,False,normal,False,False,False,False,sirka onion,False
+2026-10-15,lunch,Thursday,Aloo beans,sabzi,sabzi,True,,,,,,,False,normal,False,False,False,False,aloo beans,False
+2026-10-15,lunch,Thursday,Chapati,flatbread,flatbread,True,,0.0,,,,,False,normal,False,False,False,False,chapati,False
+2026-10-15,lunch,Thursday,Fryums,fried_snack,other,True,,,,,,,False,normal,False,False,False,False,Fryums,False
+2026-10-15,lunch,Thursday,Iced tea,drink,,False,,,,,,,False,normal,False,False,False,False,iced tea,False
+2026-10-15,lunch,Thursday,Plain rice,rice,rice,True,,0.0,,,,,False,normal,False,False,False,False,Plain rice,False
+2026-10-15,lunch,Thursday,Punjabi kadhi pakoda,dal_legume,dal_legume,True,,,,,,,False,normal,False,False,False,False,Kadhi pakoda,False
+2026-10-16,breakfast,Friday,Ajwaini paratha,flatbread,flatbread,True,,0.0,,,,,False,normal,False,False,False,False,Ajwaini paratha,False
+2026-10-16,breakfast,Friday,Aloo bhaji,sabzi,sabzi,True,,,,,,,False,normal,False,False,False,False,aloo bhaji,False
+2026-10-16,breakfast,Friday,Banana,fruit,other,True,,0.0,,,,,False,normal,False,False,False,False,banana,False
+2026-10-16,breakfast,Friday,Cold milk,drink,,False,,0.0,,,,,False,normal,False,False,False,False,cold milk,False
+2026-10-16,breakfast,Friday,Hot milk,drink,,False,,0.0,,,,,False,normal,False,False,False,False,hot milk,False
+2026-10-16,breakfast,Friday,Tea,drink,,False,,0.0,,,,,False,normal,False,False,False,False,tea,False
+2026-10-16,breakfast,Friday,Vermicelli,grain_dish,other,True,,,,,,,False,normal,False,False,False,False,Vermicelli,False
+2026-10-16,lunch,Friday,Black chana,dal_legume,dal_legume,True,,,,,,,False,normal,False,False,False,False,black chana,False
+2026-10-16,lunch,Friday,Chapati,flatbread,flatbread,True,,,,,,,False,normal,False,False,False,False,Chapati,False
+2026-10-16,lunch,Friday,Mix veg raita,curd,curd,True,,0.0,,,,,False,normal,False,False,False,False,Mix veg raita,False
+2026-10-16,lunch,Friday,Salad (name unclear),salad,other,True,,0.0,,,,,False,normal,False,False,False,False,salad (name unclear),False
+2026-10-16,lunch,Friday,Steamed rice,rice,rice,True,,,,,,,False,normal,False,False,False,False,steamed rice,False
+2026-10-16,lunch,Friday,Veg soya keema,sabzi,sabzi,True,,,,,,,False,normal,False,False,False,False,Veg soya keema,False
