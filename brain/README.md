@@ -17,7 +17,7 @@ cd brain
 python3 -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-python -m pytest -q tests      # 7 tests
+python -m pytest -q tests      # 9 tests
 ```
 
 ## Running
@@ -43,6 +43,21 @@ python run.py --register data/real/register.csv \
 
 `outputs/vision_sample_SYNTHETIC` is the same command run on the output of
 `vision/src/make_synthetic.py`.
+
+## Six months of mess data (Apr-Sep 2026)
+
+The mess's six months come from the mess waste website for the whole campus. They have no
+plate photos, so the split above can't use them. They're used to see what a normal meal looks
+like instead:
+
+```bash
+python mess_export.py     # data/mess_raw/*.xlsx -> data/campus/campus_register.csv
+python normal_levels.py   # -> outputs/six_months/normal_levels.csv and register_check.csv
+```
+
+`register_check.csv` marks every meal in `data/real/register.csv` as low / normal / high against
+Tejas's own levels (late August onwards). On photo day, check that the day was normal before
+reading its split. The "Six months" tab in app.py shows all of it.
 
 ## Inputs
 

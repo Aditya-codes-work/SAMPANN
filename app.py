@@ -14,6 +14,8 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
+from six_months_tab import show_six_months
+
 HERE = Path(__file__).resolve().parent
 OUT_DIR = HERE / "brain" / "outputs"
 REGISTER_FILE = HERE / "brain" / "data" / "real" / "register.csv"
@@ -255,7 +257,8 @@ with st.sidebar:
             with st.expander("run_report.md"):
                 st.markdown(report.read_text())
 
-tab1, tab2, tab3, tab4, tab5 = st.tabs(["Waste register", "Per-dish waste", "Trends", "Split check", "Measure a plate"])
+tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs(["Waste register", "Per-dish waste", "Trends", "Split check",
+                                              "Measure a plate", "Six months"])
 with tab1:
     show_register()
 with tab2:
@@ -268,3 +271,5 @@ with tab4:
     show_split_check()
 with tab5:
     show_plate()
+with tab6:
+    show_six_months()
