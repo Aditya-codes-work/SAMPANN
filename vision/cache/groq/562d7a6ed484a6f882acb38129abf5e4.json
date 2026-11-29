@@ -1,0 +1,32 @@
+{
+  "model": "qwen/qwen3.8-27b",
+  "model_version": "groq:qwen/qwen3.8-27b",
+  "prompt_version": "plate_v1",
+  "temperature": 0,
+  "created": "2026-11-28T22:36:30",
+  "image_sha256": "c5d08143e48c0e64b4ac50443e70e90551af5d71eacee9391134713ae3556c3d",
+  "parsed": {
+    "plate_visible": true,
+    "people_visible": false,
+    "items": [
+      {
+        "cls": "rice",
+        "area_frac": 0.15,
+        "leftover_level": 2,
+        "confidence": 0.9
+      },
+      {
+        "cls": "dal_legume",
+        "area_frac": 0.12,
+        "leftover_level": 2,
+        "confidence": 0.85
+      },
+      {
+        "cls": "sabzi",
+        "area_frac": 0.08,
+        "leftover_level": 1,
+        "confidence": 0.8
+      }
+    ]
+  }
+}

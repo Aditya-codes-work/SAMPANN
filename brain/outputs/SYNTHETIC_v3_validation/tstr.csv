@@ -1,0 +1,181 @@
+seed,target,train_set,model,n_train,wape_real_jul_sep,wape_real_term_days
+7,plate_waste_kg,train on real (Apr-Jun),baseline_mean,243,0.1279,0.1177
+7,plate_waste_kg,train on real (Apr-Jun),baseline_recent,243,0.175,0.1623
+7,plate_waste_kg,train on real (Apr-Jun),lightgbm,243,0.1238,0.1114
+7,plate_waste_kg,train on real (Apr-Jun),xgboost,243,0.1058,0.0936
+7,plate_waste_kg,train on real (Apr-Jun),random_forest,243,0.102,0.0871
+7,plate_waste_kg,train on real (Apr-Jun),ridge,243,0.0946,0.0768
+7,plate_waste_kg,train on synthetic only (TSTR),baseline_mean,2463,0.124,0.1146
+7,plate_waste_kg,train on synthetic only (TSTR),baseline_recent,2463,0.1761,0.1634
+7,plate_waste_kg,train on synthetic only (TSTR),lightgbm,2463,0.1058,0.0935
+7,plate_waste_kg,train on synthetic only (TSTR),xgboost,2463,0.1054,0.0933
+7,plate_waste_kg,train on synthetic only (TSTR),random_forest,2463,0.1164,0.1046
+7,plate_waste_kg,train on synthetic only (TSTR),ridge,2463,0.1016,0.0778
+7,plate_waste_kg,real + synthetic back-cast,baseline_mean,2433,0.1225,0.1122
+7,plate_waste_kg,real + synthetic back-cast,baseline_recent,2433,0.1761,0.1633
+7,plate_waste_kg,real + synthetic back-cast,lightgbm,2433,0.1028,0.0908
+7,plate_waste_kg,real + synthetic back-cast,xgboost,2433,0.104,0.0919
+7,plate_waste_kg,real + synthetic back-cast,random_forest,2433,0.1142,0.1021
+7,plate_waste_kg,real + synthetic back-cast,ridge,2433,0.1001,0.0767
+7,leftover_kg,train on real (Apr-Jun),baseline_mean,243,0.217,0.1961
+7,leftover_kg,train on real (Apr-Jun),baseline_recent,243,0.2601,0.2497
+7,leftover_kg,train on real (Apr-Jun),lightgbm,243,0.2537,0.2426
+7,leftover_kg,train on real (Apr-Jun),xgboost,243,0.2206,0.2054
+7,leftover_kg,train on real (Apr-Jun),random_forest,243,0.2258,0.2117
+7,leftover_kg,train on real (Apr-Jun),ridge,243,0.202,0.1804
+7,leftover_kg,train on synthetic only (TSTR),baseline_mean,2463,0.203,0.1943
+7,leftover_kg,train on synthetic only (TSTR),baseline_recent,2463,0.2602,0.2493
+7,leftover_kg,train on synthetic only (TSTR),lightgbm,2463,0.2048,0.1944
+7,leftover_kg,train on synthetic only (TSTR),xgboost,2463,0.202,0.1881
+7,leftover_kg,train on synthetic only (TSTR),random_forest,2463,0.2088,0.1944
+7,leftover_kg,train on synthetic only (TSTR),ridge,2463,0.203,0.175
+7,leftover_kg,real + synthetic back-cast,baseline_mean,2433,0.202,0.1929
+7,leftover_kg,real + synthetic back-cast,baseline_recent,2433,0.2599,0.2492
+7,leftover_kg,real + synthetic back-cast,lightgbm,2433,0.2071,0.1954
+7,leftover_kg,real + synthetic back-cast,xgboost,2433,0.1998,0.1871
+7,leftover_kg,real + synthetic back-cast,random_forest,2433,0.2061,0.1893
+7,leftover_kg,real + synthetic back-cast,ridge,2433,0.2029,0.175
+11,plate_waste_kg,train on real (Apr-Jun),baseline_mean,243,0.1279,0.1177
+11,plate_waste_kg,train on real (Apr-Jun),baseline_recent,243,0.175,0.1623
+11,plate_waste_kg,train on real (Apr-Jun),lightgbm,243,0.1238,0.1114
+11,plate_waste_kg,train on real (Apr-Jun),xgboost,243,0.1058,0.0936
+11,plate_waste_kg,train on real (Apr-Jun),random_forest,243,0.102,0.0871
+11,plate_waste_kg,train on real (Apr-Jun),ridge,243,0.0946,0.0768
+11,plate_waste_kg,train on synthetic only (TSTR),baseline_mean,2463,0.1233,0.1152
+11,plate_waste_kg,train on synthetic only (TSTR),baseline_recent,2463,0.1757,0.1633
+11,plate_waste_kg,train on synthetic only (TSTR),lightgbm,2463,0.0985,0.0869
+11,plate_waste_kg,train on synthetic only (TSTR),xgboost,2463,0.0979,0.0873
+11,plate_waste_kg,train on synthetic only (TSTR),random_forest,2463,0.0995,0.0895
+11,plate_waste_kg,train on synthetic only (TSTR),ridge,2463,0.0997,0.077
+11,plate_waste_kg,real + synthetic back-cast,baseline_mean,2433,0.1237,0.1149
+11,plate_waste_kg,real + synthetic back-cast,baseline_recent,2433,0.1758,0.1632
+11,plate_waste_kg,real + synthetic back-cast,lightgbm,2433,0.0999,0.089
+11,plate_waste_kg,real + synthetic back-cast,xgboost,2433,0.0972,0.0856
+11,plate_waste_kg,real + synthetic back-cast,random_forest,2433,0.1042,0.0943
+11,plate_waste_kg,real + synthetic back-cast,ridge,2433,0.1005,0.077
+11,leftover_kg,train on real (Apr-Jun),baseline_mean,243,0.217,0.1961
+11,leftover_kg,train on real (Apr-Jun),baseline_recent,243,0.2601,0.2497
+11,leftover_kg,train on real (Apr-Jun),lightgbm,243,0.2537,0.2426
+11,leftover_kg,train on real (Apr-Jun),xgboost,243,0.2206,0.2054
+11,leftover_kg,train on real (Apr-Jun),random_forest,243,0.2258,0.2117
+11,leftover_kg,train on real (Apr-Jun),ridge,243,0.202,0.1804
+11,leftover_kg,train on synthetic only (TSTR),baseline_mean,2463,0.2074,0.1958
+11,leftover_kg,train on synthetic only (TSTR),baseline_recent,2463,0.2609,0.2493
+11,leftover_kg,train on synthetic only (TSTR),lightgbm,2463,0.2142,0.2006
+11,leftover_kg,train on synthetic only (TSTR),xgboost,2463,0.2105,0.1966
+11,leftover_kg,train on synthetic only (TSTR),random_forest,2463,0.205,0.1896
+11,leftover_kg,train on synthetic only (TSTR),ridge,2463,0.2061,0.1772
+11,leftover_kg,real + synthetic back-cast,baseline_mean,2433,0.2046,0.1942
+11,leftover_kg,real + synthetic back-cast,baseline_recent,2433,0.2605,0.2492
+11,leftover_kg,real + synthetic back-cast,lightgbm,2433,0.2116,0.1999
+11,leftover_kg,real + synthetic back-cast,xgboost,2433,0.2093,0.1967
+11,leftover_kg,real + synthetic back-cast,random_forest,2433,0.205,0.1883
+11,leftover_kg,real + synthetic back-cast,ridge,2433,0.2056,0.1754
+23,plate_waste_kg,train on real (Apr-Jun),baseline_mean,243,0.1279,0.1177
+23,plate_waste_kg,train on real (Apr-Jun),baseline_recent,243,0.175,0.1623
+23,plate_waste_kg,train on real (Apr-Jun),lightgbm,243,0.1238,0.1114
+23,plate_waste_kg,train on real (Apr-Jun),xgboost,243,0.1058,0.0936
+23,plate_waste_kg,train on real (Apr-Jun),random_forest,243,0.102,0.0871
+23,plate_waste_kg,train on real (Apr-Jun),ridge,243,0.0946,0.0768
+23,plate_waste_kg,train on synthetic only (TSTR),baseline_mean,2463,0.1232,0.114
+23,plate_waste_kg,train on synthetic only (TSTR),baseline_recent,2463,0.1757,0.1631
+23,plate_waste_kg,train on synthetic only (TSTR),lightgbm,2463,0.0958,0.0852
+23,plate_waste_kg,train on synthetic only (TSTR),xgboost,2463,0.0943,0.0821
+23,plate_waste_kg,train on synthetic only (TSTR),random_forest,2463,0.0988,0.087
+23,plate_waste_kg,train on synthetic only (TSTR),ridge,2463,0.0979,0.0745
+23,plate_waste_kg,real + synthetic back-cast,baseline_mean,2433,0.1215,0.1126
+23,plate_waste_kg,real + synthetic back-cast,baseline_recent,2433,0.1755,0.163
+23,plate_waste_kg,real + synthetic back-cast,lightgbm,2433,0.0962,0.0861
+23,plate_waste_kg,real + synthetic back-cast,xgboost,2433,0.0964,0.085
+23,plate_waste_kg,real + synthetic back-cast,random_forest,2433,0.0979,0.0863
+23,plate_waste_kg,real + synthetic back-cast,ridge,2433,0.097,0.0742
+23,leftover_kg,train on real (Apr-Jun),baseline_mean,243,0.217,0.1961
+23,leftover_kg,train on real (Apr-Jun),baseline_recent,243,0.2601,0.2497
+23,leftover_kg,train on real (Apr-Jun),lightgbm,243,0.2537,0.2426
+23,leftover_kg,train on real (Apr-Jun),xgboost,243,0.2206,0.2054
+23,leftover_kg,train on real (Apr-Jun),random_forest,243,0.2258,0.2117
+23,leftover_kg,train on real (Apr-Jun),ridge,243,0.202,0.1804
+23,leftover_kg,train on synthetic only (TSTR),baseline_mean,2463,0.2028,0.1913
+23,leftover_kg,train on synthetic only (TSTR),baseline_recent,2463,0.2606,0.2494
+23,leftover_kg,train on synthetic only (TSTR),lightgbm,2463,0.2154,0.205
+23,leftover_kg,train on synthetic only (TSTR),xgboost,2463,0.2063,0.1932
+23,leftover_kg,train on synthetic only (TSTR),random_forest,2463,0.21,0.1941
+23,leftover_kg,train on synthetic only (TSTR),ridge,2463,0.2061,0.1774
+23,leftover_kg,real + synthetic back-cast,baseline_mean,2433,0.2025,0.1901
+23,leftover_kg,real + synthetic back-cast,baseline_recent,2433,0.2603,0.2494
+23,leftover_kg,real + synthetic back-cast,lightgbm,2433,0.2221,0.212
+23,leftover_kg,real + synthetic back-cast,xgboost,2433,0.2135,0.202
+23,leftover_kg,real + synthetic back-cast,random_forest,2433,0.2106,0.1964
+23,leftover_kg,real + synthetic back-cast,ridge,2433,0.2047,0.1771
+42,plate_waste_kg,train on real (Apr-Jun),baseline_mean,243,0.1279,0.1177
+42,plate_waste_kg,train on real (Apr-Jun),baseline_recent,243,0.175,0.1623
+42,plate_waste_kg,train on real (Apr-Jun),lightgbm,243,0.1238,0.1114
+42,plate_waste_kg,train on real (Apr-Jun),xgboost,243,0.1058,0.0936
+42,plate_waste_kg,train on real (Apr-Jun),random_forest,243,0.102,0.0871
+42,plate_waste_kg,train on real (Apr-Jun),ridge,243,0.0946,0.0768
+42,plate_waste_kg,train on synthetic only (TSTR),baseline_mean,2463,0.1277,0.1179
+42,plate_waste_kg,train on synthetic only (TSTR),baseline_recent,2463,0.1763,0.1636
+42,plate_waste_kg,train on synthetic only (TSTR),lightgbm,2463,0.1051,0.0939
+42,plate_waste_kg,train on synthetic only (TSTR),xgboost,2463,0.1016,0.0895
+42,plate_waste_kg,train on synthetic only (TSTR),random_forest,2463,0.1047,0.0937
+42,plate_waste_kg,train on synthetic only (TSTR),ridge,2463,0.1018,0.0773
+42,plate_waste_kg,real + synthetic back-cast,baseline_mean,2433,0.1258,0.117
+42,plate_waste_kg,real + synthetic back-cast,baseline_recent,2433,0.1761,0.1634
+42,plate_waste_kg,real + synthetic back-cast,lightgbm,2433,0.1061,0.0961
+42,plate_waste_kg,real + synthetic back-cast,xgboost,2433,0.1033,0.0913
+42,plate_waste_kg,real + synthetic back-cast,random_forest,2433,0.1038,0.0927
+42,plate_waste_kg,real + synthetic back-cast,ridge,2433,0.101,0.0766
+42,leftover_kg,train on real (Apr-Jun),baseline_mean,243,0.217,0.1961
+42,leftover_kg,train on real (Apr-Jun),baseline_recent,243,0.2601,0.2497
+42,leftover_kg,train on real (Apr-Jun),lightgbm,243,0.2537,0.2426
+42,leftover_kg,train on real (Apr-Jun),xgboost,243,0.2206,0.2054
+42,leftover_kg,train on real (Apr-Jun),random_forest,243,0.2258,0.2117
+42,leftover_kg,train on real (Apr-Jun),ridge,243,0.202,0.1804
+42,leftover_kg,train on synthetic only (TSTR),baseline_mean,2463,0.2039,0.1922
+42,leftover_kg,train on synthetic only (TSTR),baseline_recent,2463,0.2597,0.2491
+42,leftover_kg,train on synthetic only (TSTR),lightgbm,2463,0.214,0.2033
+42,leftover_kg,train on synthetic only (TSTR),xgboost,2463,0.2044,0.1924
+42,leftover_kg,train on synthetic only (TSTR),random_forest,2463,0.2039,0.1891
+42,leftover_kg,train on synthetic only (TSTR),ridge,2463,0.2043,0.1753
+42,leftover_kg,real + synthetic back-cast,baseline_mean,2433,0.2018,0.1924
+42,leftover_kg,real + synthetic back-cast,baseline_recent,2433,0.2597,0.2492
+42,leftover_kg,real + synthetic back-cast,lightgbm,2433,0.2156,0.2048
+42,leftover_kg,real + synthetic back-cast,xgboost,2433,0.2085,0.1973
+42,leftover_kg,real + synthetic back-cast,random_forest,2433,0.2034,0.1893
+42,leftover_kg,real + synthetic back-cast,ridge,2433,0.2052,0.1758
+101,plate_waste_kg,train on real (Apr-Jun),baseline_mean,243,0.1279,0.1177
+101,plate_waste_kg,train on real (Apr-Jun),baseline_recent,243,0.175,0.1623
+101,plate_waste_kg,train on real (Apr-Jun),lightgbm,243,0.1238,0.1114
+101,plate_waste_kg,train on real (Apr-Jun),xgboost,243,0.1058,0.0936
+101,plate_waste_kg,train on real (Apr-Jun),random_forest,243,0.102,0.0871
+101,plate_waste_kg,train on real (Apr-Jun),ridge,243,0.0946,0.0768
+101,plate_waste_kg,train on synthetic only (TSTR),baseline_mean,2463,0.1301,0.1209
+101,plate_waste_kg,train on synthetic only (TSTR),baseline_recent,2463,0.1761,0.1633
+101,plate_waste_kg,train on synthetic only (TSTR),lightgbm,2463,0.1016,0.0942
+101,plate_waste_kg,train on synthetic only (TSTR),xgboost,2463,0.0996,0.0901
+101,plate_waste_kg,train on synthetic only (TSTR),random_forest,2463,0.1057,0.0966
+101,plate_waste_kg,train on synthetic only (TSTR),ridge,2463,0.1027,0.0801
+101,plate_waste_kg,real + synthetic back-cast,baseline_mean,2433,0.1287,0.1197
+101,plate_waste_kg,real + synthetic back-cast,baseline_recent,2433,0.176,0.1632
+101,plate_waste_kg,real + synthetic back-cast,lightgbm,2433,0.1012,0.0932
+101,plate_waste_kg,real + synthetic back-cast,xgboost,2433,0.1,0.0893
+101,plate_waste_kg,real + synthetic back-cast,random_forest,2433,0.1049,0.0961
+101,plate_waste_kg,real + synthetic back-cast,ridge,2433,0.1017,0.0798
+101,leftover_kg,train on real (Apr-Jun),baseline_mean,243,0.217,0.1961
+101,leftover_kg,train on real (Apr-Jun),baseline_recent,243,0.2601,0.2497
+101,leftover_kg,train on real (Apr-Jun),lightgbm,243,0.2537,0.2426
+101,leftover_kg,train on real (Apr-Jun),xgboost,243,0.2206,0.2054
+101,leftover_kg,train on real (Apr-Jun),random_forest,243,0.2258,0.2117
+101,leftover_kg,train on real (Apr-Jun),ridge,243,0.202,0.1804
+101,leftover_kg,train on synthetic only (TSTR),baseline_mean,2463,0.2038,0.1985
+101,leftover_kg,train on synthetic only (TSTR),baseline_recent,2463,0.2604,0.25
+101,leftover_kg,train on synthetic only (TSTR),lightgbm,2463,0.2037,0.1916
+101,leftover_kg,train on synthetic only (TSTR),xgboost,2463,0.2007,0.1882
+101,leftover_kg,train on synthetic only (TSTR),random_forest,2463,0.2125,0.1971
+101,leftover_kg,train on synthetic only (TSTR),ridge,2463,0.2042,0.1755
+101,leftover_kg,real + synthetic back-cast,baseline_mean,2433,0.2051,0.1985
+101,leftover_kg,real + synthetic back-cast,baseline_recent,2433,0.2605,0.2501
+101,leftover_kg,real + synthetic back-cast,lightgbm,2433,0.2064,0.1958
+101,leftover_kg,real + synthetic back-cast,xgboost,2433,0.2026,0.19
+101,leftover_kg,real + synthetic back-cast,random_forest,2433,0.208,0.1936
+101,leftover_kg,real + synthetic back-cast,ridge,2433,0.2038,0.1755

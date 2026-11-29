@@ -1,0 +1,17 @@
+{
+  "version": "20261129_0037",
+  "synthetic": true,
+  "trained_to": "2026-11-29",
+  "headcount": {
+    "model": "xgboost",
+    "wape": 0.0462
+  },
+  "demand": {
+    "model": "baseline_mean",
+    "wape": 0.0541
+  },
+  "quantile": {
+    "method": "lightgbm",
+    "pinball_kg": 57.975
+  }
+}

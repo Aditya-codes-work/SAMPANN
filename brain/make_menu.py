@@ -95,11 +95,12 @@ def dish_windows(slots, window):
 def solve(slots, cost, windows, max_in, before):
     """slots: list of (date, meal, category, count, candidates). Returns {(date, meal, category): [dishes]}."""
     import pulp
+    import lp_compat
     prob = pulp.LpProblem("menu", pulp.LpMinimize)
     x = {}
     for date, meal, cat, count, cands in slots:
         for d in cands:
-            x[(d, date, meal)] = pulp.LpVariable(f"x{len(x)}", cat="Binary")
+            x[(d, date, meal)] = lp_compat.binary(pulp, prob, f"x{len(x)}")
     prob += pulp.lpSum(cost[(d, meal)] * v for (d, date, meal), v in x.items())
     for date, meal, cat, count, cands in slots:
         prob += pulp.lpSum(x[(d, date, meal)] for d in cands) == min(count, len(cands))
@@ -131,14 +132,8 @@ def solve(slots, cost, windows, max_in, before):
 
 
 def pick_solver(pulp):
-    for make in (lambda: pulp.HiGHS(msg=False), lambda: pulp.PULP_CBC_CMD(msg=False)):
-        try:
-            s = make()
-            if s.available():
-                return s
-        except Exception:
-            continue
-    return None
+    import lp_compat
+    return lp_compat.solver(pulp)
 
 
 def greedy(slots, cost, windows, max_in, before):

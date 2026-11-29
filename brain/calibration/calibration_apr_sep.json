@@ -1,0 +1,223 @@
+{
+  "window": "apr_sep",
+  "dates": [
+    "2026-04-01",
+    "2026-09-30"
+  ],
+  "n_meals": 507,
+  "recent_term_level": {
+    "breakfast": {
+      "plate_waste_kg": 53.919,
+      "leftover_kg": 19.607
+    },
+    "dinner": {
+      "plate_waste_kg": 81.868,
+      "leftover_kg": 37.884
+    },
+    "lunch": {
+      "plate_waste_kg": 80.374,
+      "leftover_kg": 35.867
+    }
+  },
+  "note": "Aggregates of the real campus export only. No rows, no hall names.",
+  "levels": {
+    "break": {
+      "breakfast": {
+        "plate_waste_kg": {
+          "mean": 1.917,
+          "sd": 0.953
+        },
+        "leftover_kg": {
+          "mean": 2.55,
+          "sd": 2.34
+        },
+        "n": 12
+      },
+      "dinner": {
+        "plate_waste_kg": {
+          "mean": 5.542,
+          "sd": 1.496
+        },
+        "leftover_kg": {
+          "mean": 8.675,
+          "sd": 2.587
+        },
+        "n": 12
+      },
+      "lunch": {
+        "plate_waste_kg": {
+          "mean": 5.533,
+          "sd": 1.355
+        },
+        "leftover_kg": {
+          "mean": 3.367,
+          "sd": 2.52
+        },
+        "n": 12
+      }
+    },
+    "changeover": {
+      "breakfast": {
+        "plate_waste_kg": {
+          "mean": 25.04,
+          "sd": 9.119
+        },
+        "leftover_kg": {
+          "mean": 7.66,
+          "sd": 5.507
+        },
+        "n": 5
+      },
+      "dinner": {
+        "plate_waste_kg": {
+          "mean": 42.72,
+          "sd": 14.658
+        },
+        "leftover_kg": {
+          "mean": 23.74,
+          "sd": 10.263
+        },
+        "n": 5
+      },
+      "lunch": {
+        "plate_waste_kg": {
+          "mean": 44.76,
+          "sd": 13.341
+        },
+        "leftover_kg": {
+          "mean": 16.22,
+          "sd": 15.559
+        },
+        "n": 5
+      }
+    },
+    "summer_sem": {
+      "breakfast": {
+        "plate_waste_kg": {
+          "mean": 9.269,
+          "sd": 2.796
+        },
+        "leftover_kg": {
+          "mean": 5.564,
+          "sd": 3.039
+        },
+        "n": 42
+      },
+      "dinner": {
+        "plate_waste_kg": {
+          "mean": 15.64,
+          "sd": 2.657
+        },
+        "leftover_kg": {
+          "mean": 13.062,
+          "sd": 2.645
+        },
+        "n": 42
+      },
+      "lunch": {
+        "plate_waste_kg": {
+          "mean": 15.467,
+          "sd": 3.763
+        },
+        "leftover_kg": {
+          "mean": 9.481,
+          "sd": 5.127
+        },
+        "n": 42
+      }
+    },
+    "term": {
+      "breakfast": {
+        "plate_waste_kg": {
+          "mean": 48.768,
+          "sd": 7.662
+        },
+        "leftover_kg": {
+          "mean": 17.254,
+          "sd": 7.319
+        },
+        "n": 110
+      },
+      "dinner": {
+        "plate_waste_kg": {
+          "mean": 76.582,
+          "sd": 10.812
+        },
+        "leftover_kg": {
+          "mean": 40.983,
+          "sd": 7.351
+        },
+        "n": 110
+      },
+      "lunch": {
+        "plate_waste_kg": {
+          "mean": 75.782,
+          "sd": 9.199
+        },
+        "leftover_kg": {
+          "mean": 34.112,
+          "sd": 7.8
+        },
+        "n": 110
+      }
+    }
+  },
+  "weekday_ratio_term": {
+    "plate_waste_kg": {
+      "Friday": 0.9965,
+      "Monday": 1.037,
+      "Saturday": 0.9692,
+      "Sunday": 0.9387,
+      "Thursday": 1.0039,
+      "Tuesday": 1.0401,
+      "Wednesday": 1.0086
+    },
+    "leftover_kg": {
+      "Friday": 1.0604,
+      "Monday": 0.9793,
+      "Saturday": 1.059,
+      "Sunday": 0.9444,
+      "Thursday": 1.0301,
+      "Tuesday": 0.9781,
+      "Wednesday": 0.9469
+    }
+  },
+  "persistence": {
+    "plate_waste_kg": {
+      "lag1": 0.726,
+      "lag7": 0.086,
+      "meal_resid_sd": 0.1518,
+      "day_resid_sd": 0.1322
+    },
+    "leftover_kg": {
+      "lag1": 0.14,
+      "lag7": 0.246,
+      "meal_resid_sd": 0.441,
+      "day_resid_sd": 0.246
+    }
+  },
+  "resid_corr_plate_leftover": 0.2,
+  "leftover_category_share_term": {
+    "sabzi": 0.3081,
+    "dal_legume": 0.2691,
+    "rice": 0.1526,
+    "flatbread": 0.1047,
+    "egg_cooked": 0.0596,
+    "grain_dish": 0.0389,
+    "sweet": 0.0337,
+    "drink": 0.0184,
+    "salad": 0.0075,
+    "bread_slice": 0.0027,
+    "condiment": 0.0023,
+    "curd": 0.0009,
+    "fruit": 0.0009,
+    "fried_snack": 0.0006
+  },
+  "hall_spread": {
+    "n_halls": 13,
+    "min_over_mean": 0.754,
+    "max_over_mean": 1.436,
+    "mean_leftover_kg_per_hall_meal": 2.775,
+    "from": "2026-08-27"
+  }
+}

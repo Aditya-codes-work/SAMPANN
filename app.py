@@ -3,7 +3,8 @@
 # run with: python -m streamlit run app.py
 #
 # the brain tabs need brain/retrain.py and brain/insights.py to have run on the chosen data folder
-# (the "Retrain now" button in the sidebar does both). The photo tabs need a .pt file in vision/weights/
+# (the "Retrain now" button in the sidebar does both). The photo tabs use the .pt in vision/weights/ if there is
+# one, else a colour heuristic fallback (labelled on screen). The Gemini comparison is in ui_plate_scan.py.
 
 import json
 import re
@@ -23,6 +24,8 @@ WEIGHTS_DIR = VISION / "weights"
 sys.path.insert(0, str(BRAIN))
 
 import feedback  # noqa: E402
+import ui_plate_scan  # noqa: E402
+import ui_menu_engine  # noqa: E402
 import make_menu  # noqa: E402
 from clean_data import load_and_clean  # noqa: E402
 from utils import load_config, out_dir  # noqa: E402
@@ -200,12 +203,11 @@ def show_after_photo(folder, d):
         st.info("vision/src/leftover_signal.py is missing.")
         return
     if not weights:
-        st.info("No trained model yet: copy the .pt from Colab into vision/weights/ and refresh.")
-        return
+        st.info(ui_plate_scan.HEURISTIC_NOTE + " Copy the .pt from Colab into vision/weights/ to use the model.")
     if d["synthetic"]:
         st.warning("This is a SYNTHETIC data folder. Real photos are not added to it; pick data/real in the sidebar.")
         return
-    w = st.selectbox("Weights", weights, format_func=lambda p: p.name)
+    w = st.selectbox("Weights", weights, format_func=lambda p: p.name) if weights else None
     c1, c2 = st.columns(2)
     day = c1.date_input("Date", date.today(), key="photo_day")
     meal = c2.selectbox("Meal", ["breakfast", "lunch", "dinner"], key="photo_meal")
@@ -220,8 +222,8 @@ def show_after_photo(folder, d):
             # name them like the camera rule so photo_id is unique: date_meal_id_after
             stem = re.sub(r"[^A-Za-z0-9-]", "-", Path(f.name).stem) + f"-{i}"
             (photos / f"{day.isoformat()}_{meal}_{stem}_after{Path(f.name).suffix.lower()}").write_bytes(f.getvalue())
-        cmd = [sys.executable, str(script), "--weights", str(w), "--photos", str(photos), "--out", str(tmp / "out"),
-               "--date", day.isoformat(), "--meal", meal]
+        cmd = [sys.executable, str(script), "--photos", str(photos), "--out", str(tmp / "out"),
+               "--date", day.isoformat(), "--meal", meal] + (["--weights", str(w)] if w else [])
         with st.spinner("Running the model..."):
             res = subprocess.run(cmd, capture_output=True, text=True, cwd=str(VISION))
         if res.returncode != 0:
@@ -450,20 +452,33 @@ with st.sidebar:
             except SystemExit as e:
                 st.error(str(e))
 
-tabs = st.tabs(["Campus waste", "Daily plan", "Menu draft", "Waste insights", "After photos", "Log actuals",
-                "Measure a plate"])
-with tabs[0]:
+# tabs in demo order: the loop first, then the older per-module tabs
+names = ["Overview", "Forecast (real)", "Menu planner", "Log actuals", "Plate scan + Gemini", "Waste insights",
+         "Is the synthetic data honest?", "Compare menus with Gemini", "Daily plan", "Menu draft (v2)",
+         "After photos", "Measure a plate"]
+tabs = dict(zip(names, st.tabs(names)))
+with tabs["Overview"]:
+    ui_menu_engine.show_overview()
+with tabs["Forecast (real)"]:
     show_campus()
-with tabs[1]:
+with tabs["Menu planner"]:
+    ui_menu_engine.show_menu_planner(cfg)
+with tabs["Log actuals"]:
+    show_log(folder, d, cfg)
+with tabs["Plate scan + Gemini"]:
+    ui_plate_scan.show_plate_scan(folder, d)
+with tabs["Waste insights"]:
+    show_insights(folder, d)
+with tabs["Is the synthetic data honest?"]:
+    ui_menu_engine.show_synth_check(cfg)
+with tabs["Compare menus with Gemini"]:
+    ui_menu_engine.show_gemini_menu(cfg)
+with tabs["Daily plan"]:
     show_plan(folder, d, cfg)
     show_plan_table(folder, d)
-with tabs[2]:
+with tabs["Menu draft (v2)"]:
     show_menu(folder, d, cfg)
-with tabs[3]:
-    show_insights(folder, d)
-with tabs[4]:
+with tabs["After photos"]:
     show_after_photo(folder, d)
-with tabs[5]:
-    show_log(folder, d, cfg)
-with tabs[6]:
+with tabs["Measure a plate"]:
     show_plate()

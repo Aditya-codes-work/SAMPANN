@@ -312,10 +312,26 @@ def missing_days(meals, issues):
                    + ", ".join(gone[:15]) + (" ..." if len(gone) > 15 else ""))
 
 
+def folder_overrides(cfg, data_dir):
+    """A data folder can carry cleaning.yaml to change cleaning limits for itself only.
+
+    The SYNTHETIC v3 folders hold campus totals for 13 halls, so a dish can be well over the
+    200 kg that would be a typo in one hall's register."""
+    path = Path(data_dir) / "cleaning.yaml"
+    if not path.exists():
+        return cfg
+    import copy
+    import yaml
+    cfg = copy.deepcopy(cfg)
+    cfg["cleaning"].update(yaml.safe_load(path.read_text()) or {})
+    return cfg
+
+
 def load_and_clean(data_dir, cfg=None):
     """Returns a dict with meals, production, menu, signal, issues, synthetic."""
     cfg = cfg or load_config()
     data_dir = resolve(data_dir)
+    cfg = folder_overrides(cfg, data_dir)
     issues = Issues()
     raw_meals = read_csv(data_dir / "meals.csv", MEALS_COLS, "meals.csv")
     raw_prod = read_csv(data_dir / "production.csv", PRODUCTION_COLS, "production.csv")

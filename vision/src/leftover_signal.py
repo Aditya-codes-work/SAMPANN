@@ -17,6 +17,10 @@ scale_ref = image means no thali was found and area_frac depends on framing.
 Overlapping masks: the pixel goes to the more confident mask, as in measure_pairs.
 
     python src/leftover_signal.py --weights weights/sampann_seg_v1.pt --photos data/after --out outputs/signal
+
+With no --weights (or a .pt that isn't there) it falls back to the colour heuristic in
+heuristic_segmenter.py, so the path to plate_signal.csv runs with no trained model. Rows from
+the fallback have model_version heuristic_colour_v0: they show the pipeline, not a measurement.
 """
 from __future__ import annotations
 
@@ -136,9 +140,26 @@ def run(photos: list, segmenter, food: set[str], scale: str | None, ref: dict, m
     return status_rows, signal_rows
 
 
+def make_segmenter(weights: Path | None, **yolo_kwargs):
+    """(segmenter, model_version). YOLO when the .pt exists and ultralytics imports, else the heuristic."""
+    if weights is not None and Path(weights).exists():
+        try:
+            from measure_pairs import YoloSegmenter
+            return YoloSegmenter(Path(weights), **yolo_kwargs), Path(weights).name
+        except ImportError as e:
+            print(f"WARNING could not load ultralytics ({e}); using the colour heuristic", file=sys.stderr)
+    elif weights is not None:
+        print(f"WARNING {weights} not found; using the colour heuristic", file=sys.stderr)
+    else:
+        print("WARNING no --weights given; using the colour heuristic (not a trained model)", file=sys.stderr)
+    from heuristic_segmenter import MODEL_VERSION, HeuristicSegmenter
+    return HeuristicSegmenter(), MODEL_VERSION
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--weights", required=True, type=Path)
+    ap.add_argument("--weights", type=Path, default=None,
+                    help="trained .pt; if missing, the colour heuristic fallback is used")
     ap.add_argument("--photos", required=True, type=Path, help="folder of after photos")
     ap.add_argument("--out", type=Path, default=Path("outputs/signal"))
     ap.add_argument("--reference", type=Path, default=DEFAULT_REFERENCE, help="normal serving areas per class")
@@ -165,10 +186,8 @@ def main() -> None:
         print("WARNING reference table is empty, leftover_level will be blank. Run make_reference.py first.",
               file=sys.stderr)
 
-    from measure_pairs import YoloSegmenter
-
     cfg = load_classes(args.classes)
-    seg = YoloSegmenter(args.weights, conf=args.conf, imgsz=args.imgsz, device=args.device)
+    seg, model_version = make_segmenter(args.weights, conf=args.conf, imgsz=args.imgsz, device=args.device)
     names = set(seg.names.values())
     food = names & set(cfg["emitted_classes"])
     scale = cfg.get("scale_reference_class")
@@ -180,7 +199,7 @@ def main() -> None:
 
     args.out.mkdir(parents=True, exist_ok=True)
     skip = read_ids(args.out / "photo_status.csv") if args.append else set()
-    status_rows, signal_rows = run(photos, seg, food, scale, ref, args.weights.name, tuple(args.cuts),
+    status_rows, signal_rows = run(photos, seg, food, scale, ref, model_version, tuple(args.cuts),
                                    args.overlays, skip)
     write_csv(args.out / "plate_signal.csv", SIGNAL_COLUMNS, signal_rows, args.append)
     write_csv(args.out / "photo_status.csv", STATUS_COLUMNS, status_rows, args.append)

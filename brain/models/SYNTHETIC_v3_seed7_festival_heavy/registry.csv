@@ -1,0 +1,3 @@
+version,trained_to,headcount_model,headcount_wape,demand_model,demand_wape,quantile_method,headcount_note,demand_note,is_synthetic
+20261129_0040,2026-11-29,xgboost,0.0542,baseline_mean,0.0552,lightgbm,new,new,True
+20261129_0044,2026-11-29,xgboost,0.0542,baseline_mean,0.0552,lightgbm,same as before,same as before,True

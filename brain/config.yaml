@@ -87,3 +87,74 @@ synthetic:
   planted_drop_dish: Kadhai soya     # demand falls 35% in the last month
   photos_per_meal: 15
   photo_months: 2                     # plate photos only for the last 2 months
+
+# SYNTHETIC generator v3 (synth_generate.py). Calibrated to the real campus export through
+# calibration/calibration_<window>.json; every number below is an ASSUMPTION the export cannot check.
+synthetic_v3:
+  seeds: [7, 11, 23, 42, 101]
+  start: "2024-04-01"
+  end: "2026-11-29"            # a Sunday, so the live plan starts on Monday 30 Nov
+  # hall capacities (students). From Ritvik, 27 Nov: hall M 2500-3000, Tejas 1200-1300, the other
+  # eleven about 700-800 each. Generic names so nothing hall-level from the export is published.
+  halls:
+    Hall_M: 2750
+    Hall_T: 1250
+    Hall_03: 750
+    Hall_04: 750
+    Hall_05: 750
+    Hall_06: 750
+    Hall_07: 750
+    Hall_08: 750
+    Hall_09: 750
+    Hall_10: 750
+    Hall_11: 750
+    Hall_12: 750
+    Hall_13: 750
+  attendance_term: {breakfast: 0.40, lunch: 0.55, dinner: 0.60}   # share of students eating, term days (guess)
+  attendance_sensitivity: 0.20  # validation reruns with attendance x0.8 and x1.2
+  # kg served per head when a category is on the menu (one dish of it)
+  portion_kg: {rice: 0.13, flatbread: 0.10, bread_slice: 0.05, dal_legume: 0.11, sabzi: 0.10, curd: 0.06,
+               grain_dish: 0.12, egg_boiled: 0.05, egg_cooked: 0.06, fried_snack: 0.04, sweet: 0.06,
+               salad: 0.03, fruit: 0.07, drink: 0.18, unknown: 0.08}
+  # share of what is served that ends in the bin, before the calibration scale (relative only)
+  plate_waste_rate: {rice: 0.12, flatbread: 0.08, bread_slice: 0.10, dal_legume: 0.10, sabzi: 0.12,
+                     curd: 0.08, grain_dish: 0.10, egg_boiled: 0.06, egg_cooked: 0.08, fried_snack: 0.15,
+                     sweet: 0.05, salad: 0.25, fruit: 0.05, drink: 0.0, unknown: 0.10}
+  popularity_sd: 0.25          # log-normal spread of hidden dish popularity inside a category
+  waste_sd: 0.30               # log-normal spread of hidden dish waste propensity
+  leftover_pop_power: 1.5      # unpopular dishes leave more in the pot: leftover ~ popularity^-1.5
+  menu_variance_share: 0.5   # at most this share of the real meal-to-meal variance comes from the menu
+  swap_prob: 0.40              # share of non-staple dishes swapped each day in the historical menu
+  special_effects:             # multipliers (guess)
+    exam: {attendance: 1.03, plate_waste: 1.05}
+    festival: {attendance: 1.00, plate_waste: 1.15}
+    holiday: {attendance: 0.60, plate_waste: 1.00}
+  planted_high_waste: [Ghiya kofta, Dal bukhara, Macaroni]
+  planted_popular: [Rajma masala, Chole, Veg biryani]
+  photos_per_meal: 30
+  photos_from: "2026-04-01"    # plate signals only from April 2026 (keeps files small)
+  plates_per_hall_meal: 25     # only with --plates
+  dish_noise_sd: {served: 0.06, leftover: 0.20}
+  headcount_noise_sd: 0.04
+  scenarios:
+    attendance_minus20: {attendance: 0.8}
+    attendance_plus20: {attendance: 1.2}
+    festival_heavy: {extra_festivals: 12}
+  scenario_from: "2026-04-01"
+
+# menu engine (menu_engine.py): forecast -> dish scores -> weekly menu with cook kg -> feedback
+menu_engine:
+  history_days: 120            # dish scores and slot pattern use this much history
+  protein_categories: [dal_legume, egg_cooked, egg_boiled]
+  protein_meals: [lunch, dinner]
+  no_consecutive_days: true    # the same dish not on two days in a row (any meal)
+  repeat_window_days: 5
+  max_in_window: 1
+  demand_weight: 0.3           # kg of extra food eaten counted against kg of waste (guess)
+  reject_penalty_kg: 5.0       # extra cost per time staff removed the dish from a draft
+  slack_penalty: 1000.0        # cost of breaking a slot or rule when no menu can meet them all
+  time_limit_s: 30
+  cost_per_kg: {rice: 45, flatbread: 40, bread_slice: 60, dal_legume: 90, sabzi: 80, curd: 70,
+                grain_dish: 60, egg_boiled: 150, egg_cooked: 150, fried_snack: 120, sweet: 150,
+                salad: 50, fruit: 80, drink: 40, unknown: 70}   # INR per kg, guess; only used with a cost cap
+  weekly_cost_cap_inr: null    # set a number to switch the cost cap on

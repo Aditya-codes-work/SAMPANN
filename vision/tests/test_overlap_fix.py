@@ -1,4 +1,8 @@
 import numpy as np
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from measure_pairs import Detection, measure_image
 
 def test_overlap_goes_to_higher_conf():
