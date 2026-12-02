@@ -1,30 +1,57 @@
-"""The streamlit app loads and every tab draws without an error (needs streamlit installed)."""
+"""The dashboard loads and every page draws without an error (needs streamlit installed)."""
 from pathlib import Path
 
 import pytest
 
 st_testing = pytest.importorskip("streamlit.testing.v1")
 
-APP = Path(__file__).resolve().parent.parent.parent / "app.py"
+ROOT = Path(__file__).resolve().parent.parent.parent
+APP = ROOT / "app.py"
+WORLD = ROOT / "brain" / "data" / "synthetic" / "SYNTHETIC_v3_seed7" / "meals.csv"
 
 
-def test_app_tabs_draw():
-    at = st_testing.AppTest.from_file(str(APP), default_timeout=120)
+def _page(name):
+    at = st_testing.AppTest.from_file(str(APP), default_timeout=300)
+    at.query_params["page"] = name
     at.run()
+    assert not at.exception, name
+    return at
+
+
+@pytest.mark.parametrize("name", ["home", "trends", "plates", "menu", "log"])
+def test_pages_draw(name):
+    _page(name)
+
+
+def test_plate_meal_summary():
+    at = _page("plates")
+    at.segmented_control(key="pl_mode").set_value("Meal summary").run()
     assert not at.exception
-    options = at.sidebar.selectbox[0].options
-    # the v1/v2 folders, plus one generated v3 world if it exists (the others look the same)
-    v3 = [f for f in options if "SYNTHETIC_v3_" in f][:1]
-    for folder in [f for f in options if "SYNTHETIC_v3" not in f] + v3:
-        # a fresh app per folder: AppTest keeps widget keys from earlier runs (e.g. log_day),
-        # which breaks the next set_value when a tab hides its widgets for synthetic folders
-        at = st_testing.AppTest.from_file(str(APP), default_timeout=300)
-        at.run()
-        at.sidebar.selectbox[0].set_value(folder).run()
-        assert not at.exception, folder
-        [b for b in at.button if b.label == "Make plan"][0].click().run()
-        assert not at.exception, folder
-    # the menu planner on the v3 world: plan a week
-    if v3:
-        [b for b in at.button if b.label == "Plan"][0].click().run()
+
+
+@pytest.mark.skipif(not WORLD.exists(), reason="demo data not generated (cd brain && python run_v3.py --quick)")
+def test_menu_week_month_and_hostel():
+    at = _page("menu")
+    [b for b in at.button if b.label == "Plan menu"][0].click().run()
+    assert not at.exception and any("sp-menu" in m.value for m in at.markdown)
+    at.selectbox(key="q_hall").set_value("Hostel M").run()
+    assert not at.exception
+    at = _page("menu")
+    at.segmented_control(key="mn_mode").set_value("Month").run()
+    [b for b in at.button if b.label == "Plan menu"][0].click().run()
+    assert not at.exception
+
+
+@pytest.mark.skipif(not WORLD.exists(), reason="demo data not generated (cd brain && python run_v3.py --quick)")
+def test_log_save_replan_and_undo():
+    before = WORLD.read_bytes()
+    at = _page("log")
+    try:
+        [b for b in at.button if b.label == "Fill with example readings"][0].click().run()
+        [b for b in at.button if b.label.startswith("Save and re-plan")][0].click().run()
         assert not at.exception
+        assert any("re-planned" in s.value for s in at.success)
+    finally:
+        at2 = _page("log")
+        [b for b in at2.button if b.label == "Undo all logged entries"][0].click().run()
+    assert WORLD.read_bytes() == before
