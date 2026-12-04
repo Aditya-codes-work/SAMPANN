@@ -1,0 +1,85 @@
+dish,category,popularity,true_bin_rate,planted_high_bin,planted_drop,is_synthetic
+Ajwaini paratha,flatbread,0.827,0.068,False,False,True
+Aloo beans,sabzi,0.954,0.135,False,False,True
+Aloo bhaji,sabzi,0.896,0.102,False,False,True
+Aloo mutter,sabzi,1.048,0.121,False,False,True
+Aloo paratha,flatbread,0.999,0.065,False,False,True
+Aloo pyaz paratha,flatbread,0.762,0.082,False,False,True
+Atta bread,bread_slice,1.014,0.114,False,False,True
+Banana,fruit,0.764,0.042,False,False,True
+Besan barfi,sweet,0.884,0.045,False,False,True
+Bhature,flatbread,0.943,0.088,False,False,True
+Bhurji,egg_cooked,0.66,0.083,False,False,True
+Black chana,dal_legume,1.018,0.093,False,False,True
+Black masoor dal,dal_legume,1.031,0.105,False,False,True
+Black masoor ki dal,dal_legume,0.969,0.098,False,False,True
+Boiled egg,egg_boiled,0.919,0.069,False,False,True
+Bombay sandwich,bread_slice,0.928,0.092,False,False,True
+Bread,bread_slice,0.823,0.11,False,False,True
+Bread pakoda,fried_snack,0.947,0.158,False,False,True
+Chana dal,dal_legume,0.895,0.11,False,False,True
+Chapati,flatbread,1.019,0.076,False,False,True
+Chole,dal_legume,0.786,0.109,False,False,True
+Cornflakes,grain_dish,1.048,0.108,False,False,True
+Curd,curd,1.029,0.076,False,False,True
+Cut fruit,fruit,0.972,0.041,False,False,True
+Dal bukhara,dal_legume,0.916,0.4,True,False,True
+Dal makhani,dal_legume,1.117,0.109,False,False,True
+Dal panchratan mix,dal_legume,0.717,0.088,False,False,True
+Dal punjabi,dal_legume,1.096,0.109,False,False,True
+Dal pyaz paratha,flatbread,1.05,0.073,False,False,True
+Egg curry,egg_cooked,1.058,0.079,False,False,True
+Fruit custard,sweet,1.08,0.057,False,False,True
+Fryums,fried_snack,0.877,0.147,False,False,True
+Ghiya kofta,sabzi,0.949,0.4,True,False,True
+Green salad,salad,1.136,0.231,False,False,True
+Gulab jamun,sweet,1.09,0.042,False,False,True
+Hot milk,drink,1.042,0.0,False,False,True
+Ice cream,sweet,0.739,0.045,False,False,True
+Jalebi,sweet,1.114,0.043,False,False,True
+Jeera rice,rice,1.264,0.099,False,False,True
+Kadhai paneer,sabzi,1.224,0.118,False,False,True
+Kadhai soya,sabzi,1.048,0.106,False,True,True
+Laccha onion,salad,0.732,0.274,False,False,True
+Macaroni,grain_dish,1.207,0.4,True,False,True
+Malai kofta,sabzi,0.971,0.109,False,False,True
+Masala pulao,rice,0.603,0.123,False,False,True
+Mint and cucumber raita,curd,1.078,0.08,False,False,True
+Mint and onion pulao,rice,0.742,0.1,False,False,True
+Mix dal,dal_legume,0.772,0.085,False,False,True
+Mix veg handi,sabzi,0.881,0.138,False,False,True
+Mix veg paratha,flatbread,1.29,0.079,False,False,True
+Mix veg raita,curd,0.929,0.09,False,False,True
+Mutter paneer,sabzi,1.056,0.099,False,False,True
+OTC raita,curd,1.418,0.083,False,False,True
+Omelette,egg_cooked,1.375,0.092,False,False,True
+Paneer paratha,flatbread,0.98,0.092,False,False,True
+Pav,bread_slice,0.953,0.08,False,False,True
+Pav bhaji,sabzi,0.777,0.121,False,False,True
+Peanut poha,grain_dish,0.87,0.095,False,False,True
+Plain curd,curd,1.089,0.088,False,False,True
+Plain rice,rice,1.082,0.1,False,False,True
+Punjabi kadhi pakoda,dal_legume,1.022,0.091,False,False,True
+Rajma masala,dal_legume,1.22,0.113,False,False,True
+Rajma raseela,dal_legume,0.857,0.099,False,False,True
+Rice kheer,sweet,0.989,0.049,False,False,True
+Sambhar,dal_legume,1.157,0.119,False,False,True
+Sirka onion,salad,1.124,0.232,False,False,True
+Sprout salad,salad,1.239,0.204,False,False,True
+Steam rice,rice,1.083,0.115,False,False,True
+Steamed rice,rice,0.94,0.103,False,False,True
+Suji halwa,sweet,1.075,0.042,False,False,True
+Tandoori roti,flatbread,0.818,0.082,False,False,True
+Tea,drink,0.72,0.0,False,False,True
+Three bean salad,salad,1.123,0.258,False,False,True
+Tossed salad,salad,0.989,0.265,False,False,True
+Uttapam,flatbread,1.064,0.074,False,False,True
+Veg biryani,rice,0.712,0.123,False,False,True
+Veg fried rice,rice,0.93,0.132,False,False,True
+Veg kohlapuri,sabzi,0.887,0.124,False,False,True
+Veg pulao,rice,0.841,0.135,False,False,True
+Veg soya keema,sabzi,0.637,0.122,False,False,True
+Veg upma,grain_dish,0.935,0.088,False,False,True
+Vermicelli,grain_dish,1.197,0.103,False,False,True
+White sauce pasta,grain_dish,1.079,0.1,False,False,True
+Whole fruit,fruit,0.887,0.043,False,False,True

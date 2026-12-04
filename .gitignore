@@ -10,3 +10,22 @@ data/raw/
 /outputs/
 vision/data/
 vision/outputs/
+
+# trained brain models (rebuild with brain/retrain.py)
+*.pkl
+
+# API keys: never commit
+.streamlit/secrets.toml
+.env
+
+# SYNTHETIC v3: generated data stays local (rebuild with: cd brain && python run_v3.py)
+brain/data/synthetic/SYNTHETIC_v3*/
+brain/outputs/SYNTHETIC_v3_seed*/
+brain/outputs/SYNTHETIC_v3cal_seed*/
+brain/outputs/SYNTHETIC_v3_validation/series_daily.csv
+brain/replay/
+brain/feedback/SYNTHETIC_v3*/
+brain/data/mess_raw/
+brain/data/campus/
+brain/outputs/campus/
+

@@ -1,0 +1,44 @@
+{
+  "model": "gemini_3.8-flash",
+  "model_version": "gemini:gemini-3.8-flash",
+  "prompt_version": "plate_v1",
+  "temperature": 0,
+  "created": "2026-11-28T04:23:06",
+  "image_sha256": "794b27158252f0cf195cdc0974d4b2b7509bedccf88de14d15c0fc39409c7569",
+  "parsed": {
+    "plate_visible": true,
+    "people_visible": false,
+    "items": [
+      {
+        "cls": "flatbread",
+        "area_frac": 0.22,
+        "leftover_level": 3,
+        "confidence": 0.95
+      },
+      {
+        "cls": "sabzi",
+        "area_frac": 0.18,
+        "leftover_level": 3,
+        "confidence": 0.95
+      },
+      {
+        "cls": "rice",
+        "area_frac": 0.14,
+        "leftover_level": 3,
+        "confidence": 0.95
+      },
+      {
+        "cls": "other",
+        "area_frac": 0.14,
+        "leftover_level": 3,
+        "confidence": 0.9
+      },
+      {
+        "cls": "dal_legume",
+        "area_frac": 0.07,
+        "leftover_level": 3,
+        "confidence": 0.9
+      }
+    ]
+  }
+}

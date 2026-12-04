@@ -1,0 +1,27 @@
+level,file,date,meal,dish,problem
+WARN,meals.csv,2026-10-12,breakfast,,headcount missing: this meal can't be used for per-head numbers
+WARN,meals.csv,2026-10-12,lunch,,headcount missing: this meal can't be used for per-head numbers
+WARN,meals.csv,2026-10-12,dinner,,headcount missing: this meal can't be used for per-head numbers
+WARN,meals.csv,2026-10-13,breakfast,,headcount missing: this meal can't be used for per-head numbers
+WARN,meals.csv,2026-10-13,lunch,,headcount missing: this meal can't be used for per-head numbers
+WARN,meals.csv,2026-10-13,dinner,,headcount missing: this meal can't be used for per-head numbers
+WARN,meals.csv,2026-10-14,breakfast,,headcount missing: this meal can't be used for per-head numbers
+WARN,meals.csv,2026-10-14,lunch,,headcount missing: this meal can't be used for per-head numbers
+WARN,meals.csv,2026-10-14,dinner,,headcount missing: this meal can't be used for per-head numbers
+WARN,meals.csv,2026-10-15,breakfast,,headcount missing: this meal can't be used for per-head numbers
+WARN,meals.csv,2026-10-15,lunch,,headcount missing: this meal can't be used for per-head numbers
+WARN,meals.csv,2026-10-15,dinner,,headcount missing: this meal can't be used for per-head numbers
+WARN,meals.csv,2026-10-16,breakfast,,headcount missing: this meal can't be used for per-head numbers
+WARN,meals.csv,2026-10-16,lunch,,headcount missing: this meal can't be used for per-head numbers
+WARN,production.csv,2026-10-12,breakfast,,group g1: can't split the leftover without cooked kg for every dish
+WARN,production.csv,2026-10-12,breakfast,,group g2: can't split the leftover without cooked kg for every dish
+WARN,production.csv,2026-10-12,lunch,,group g1: can't split the leftover without cooked kg for every dish
+WARN,production.csv,2026-10-13,lunch,,group g1: can't split the leftover without cooked kg for every dish
+WARN,production.csv,2026-10-14,breakfast,,group g1: can't split the leftover without cooked kg for every dish
+WARN,production.csv,2026-10-14,lunch,,group g1: can't split the leftover without cooked kg for every dish
+WARN,production.csv,2026-10-15,lunch,,group g1: can't split the leftover without cooked kg for every dish
+WARN,production.csv,2026-10-15,lunch,,group g2: can't split the leftover without cooked kg for every dish
+WARN,production.csv,2026-10-16,breakfast,,group g1: can't split the leftover without cooked kg for every dish
+WARN,production.csv,2026-10-16,lunch,,group g1: can't split the leftover without cooked kg for every dish
+WARN,production.csv,2026-10-16,lunch,,group g2: can't split the leftover without cooked kg for every dish
+ERROR,production.csv,,,,"no cooked_kg values at all: the demand forecast, daily plan and register-only bin split need cooked kg"

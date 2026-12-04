@@ -1,0 +1,632 @@
+date,weekday,meal,dish,category,staple,served_per_head_g,waste_per_head_g,cost,times_served_before,staff_rejections,is_synthetic
+2026-10-01,Thursday,breakfast,Plain curd,curd,False,64.3,10.3,-1.061,44,0,True
+2026-10-01,Thursday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-01,Thursday,breakfast,Mix veg paratha,flatbread,False,112.6,15.4,-1.929,26,0,True
+2026-10-01,Thursday,breakfast,Banana,fruit,False,53.6,34.8,1.582,50,0,True
+2026-10-01,Thursday,breakfast,Cornflakes,grain_dish,False,126.1,25.5,-0.449,12,0,True
+2026-10-01,Thursday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-01,Thursday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-01,Thursday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-01,Thursday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-01,Thursday,dinner,Dal makhani,dal_legume,False,119.1,25.3,-1.607,24,0,True
+2026-10-01,Thursday,dinner,Egg curry,egg_cooked,False,52.3,12.2,0.0,26,0,True
+2026-10-01,Thursday,dinner,Tandoori roti,flatbread,False,86.1,38.9,1.061,26,0,True
+2026-10-01,Thursday,dinner,Jeera rice,rice,False,143.9,20.4,-2.021,29,0,True
+2026-10-01,Thursday,dinner,Malai kofta,sabzi,False,98.3,30.5,-0.504,21,0,True
+2026-10-01,Thursday,dinner,Three bean salad,salad,False,32.4,7.6,0.176,29,0,True
+2026-10-01,Thursday,dinner,Fruit custard,sweet,False,63.7,14.7,-0.879,39,0,True
+2026-10-01,Thursday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-01,Thursday,lunch,Black chana,dal_legume,False,112.6,28.5,-0.574,17,0,True
+2026-10-01,Thursday,lunch,Bhature,flatbread,False,100.6,29.0,1.061,26,0,True
+2026-10-01,Thursday,lunch,Fryums,fried_snack,False,34.7,19.1,0.0,26,0,True
+2026-10-01,Thursday,lunch,Jeera rice,rice,False,148.9,20.2,-1.456,32,0,True
+2026-10-01,Thursday,lunch,Mutter paneer,sabzi,False,101.7,22.7,-1.421,25,0,True
+2026-10-02,Friday,breakfast,Bhurji,egg_cooked,False,33.4,28.2,1.061,103,0,True
+2026-10-02,Friday,breakfast,Uttapam,flatbread,False,102.8,23.0,-0.849,26,0,True
+2026-10-02,Friday,breakfast,Cut fruit,fruit,False,68.3,19.8,-1.401,52,0,True
+2026-10-02,Friday,breakfast,Vermicelli,grain_dish,False,136.4,14.4,-1.779,34,0,True
+2026-10-02,Friday,breakfast,Aloo bhaji,sabzi,False,91.5,33.8,0.0,25,0,True
+2026-10-02,Friday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-02,Friday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-02,Friday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-02,Friday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-02,Friday,dinner,Black masoor dal,dal_legume,False,112.1,26.2,-1.32,26,0,True
+2026-10-02,Friday,dinner,Veg fried rice,rice,False,122.7,49.3,-0.169,23,0,True
+2026-10-02,Friday,dinner,Mix veg handi,sabzi,False,89.8,40.1,0.882,21,0,True
+2026-10-02,Friday,dinner,Sprout salad,salad,False,34.2,3.0,-1.922,29,0,True
+2026-10-02,Friday,dinner,Gulab jamun,sweet,False,63.5,13.3,-1.078,17,0,True
+2026-10-02,Friday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-02,Friday,lunch,OTC raita,curd,False,69.4,7.7,-1.351,44,0,True
+2026-10-02,Friday,lunch,Rajma masala,dal_legume,False,123.2,20.1,-1.838,28,0,True
+2026-10-02,Friday,lunch,Chapati,flatbread,False,101.8,24.7,-1.061,129,0,True
+2026-10-02,Friday,lunch,Steamed rice,rice,False,127.0,41.7,0.114,43,0,True
+2026-10-02,Friday,lunch,Aloo beans,sabzi,False,96.0,34.4,-0.455,51,0,True
+2026-10-02,Friday,lunch,Green salad,salad,False,32.7,8.1,-1.061,89,0,True
+2026-10-03,Saturday,breakfast,Plain curd,curd,False,64.3,10.3,-1.061,44,0,True
+2026-10-03,Saturday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-03,Saturday,breakfast,Paneer paratha,flatbread,False,98.5,31.1,0.037,25,0,True
+2026-10-03,Saturday,breakfast,Bread pakoda,fried_snack,False,37.6,13.8,0.0,25,0,True
+2026-10-03,Saturday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-03,Saturday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-03,Saturday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-03,Saturday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-03,Saturday,dinner,Dal punjabi,dal_legume,False,116.3,31.0,-1.166,30,0,True
+2026-10-03,Saturday,dinner,Steam rice,rice,False,137.0,33.9,-1.22,45,0,True
+2026-10-03,Saturday,dinner,Kadhai paneer,sabzi,False,110.5,16.2,-2.536,26,0,True
+2026-10-03,Saturday,dinner,Sirka onion,salad,False,32.7,6.0,-0.493,34,0,True
+2026-10-03,Saturday,dinner,Suji halwa,sweet,False,62.5,14.9,-0.746,21,0,True
+2026-10-03,Saturday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-03,Saturday,lunch,Mint and cucumber raita,curd,False,64.2,12.2,-0.263,34,0,True
+2026-10-03,Saturday,lunch,Punjabi kadhi pakoda,dal_legume,False,112.1,25.4,-0.859,36,0,True
+2026-10-03,Saturday,lunch,Bhature,flatbread,False,100.6,29.0,1.061,26,0,True
+2026-10-03,Saturday,lunch,Veg biryani,rice,False,95.1,65.9,2.033,48,0,True
+2026-10-03,Saturday,lunch,Veg soya keema,sabzi,False,68.0,56.0,1.912,24,0,True
+2026-10-03,Saturday,lunch,Laccha onion,salad,False,22.7,17.7,1.061,65,0,True
+2026-10-04,Sunday,breakfast,Sambhar,dal_legume,False,124.0,21.3,0.0,26,0,True
+2026-10-04,Sunday,breakfast,Bhurji,egg_cooked,False,33.4,28.2,1.061,103,0,True
+2026-10-04,Sunday,breakfast,Aloo paratha,flatbread,False,100.5,24.2,-0.645,26,0,True
+2026-10-04,Sunday,breakfast,Veg upma,grain_dish,False,113.9,29.7,0.384,31,0,True
+2026-10-04,Sunday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-04,Sunday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-04,Sunday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-04,Sunday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-04,Sunday,dinner,Dal bukhara,dal_legume,False,102.8,61.3,1.12,31,0,True
+2026-10-04,Sunday,dinner,White sauce pasta,grain_dish,False,124.7,25.2,0.0,26,0,True
+2026-10-04,Sunday,dinner,Mint and onion pulao,rice,False,99.2,65.9,1.14,26,0,True
+2026-10-04,Sunday,dinner,Tossed salad,salad,False,29.3,11.1,2.212,26,0,True
+2026-10-04,Sunday,dinner,Jalebi,sweet,False,64.7,14.0,-1.073,33,0,True
+2026-10-04,Sunday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-04,Sunday,lunch,Black masoor ki dal,dal_legume,False,107.2,28.9,-0.299,20,0,True
+2026-10-04,Sunday,lunch,Chapati,flatbread,False,101.8,24.7,-1.061,129,0,True
+2026-10-04,Sunday,lunch,Plain rice,rice,False,138.5,30.8,-0.69,57,0,True
+2026-10-04,Sunday,lunch,Green salad,salad,False,32.7,8.1,-1.061,89,0,True
+2026-10-05,Monday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-05,Monday,breakfast,Dal pyaz paratha,flatbread,False,101.8,24.9,-0.647,27,0,True
+2026-10-05,Monday,breakfast,Cut fruit,fruit,False,68.3,19.8,-1.401,52,0,True
+2026-10-05,Monday,breakfast,Macaroni,grain_dish,False,138.0,47.3,0.859,34,0,True
+2026-10-05,Monday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-05,Monday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-05,Monday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-05,Monday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-05,Monday,dinner,Chana dal,dal_legume,False,103.3,37.3,-0.349,22,0,True
+2026-10-05,Monday,dinner,Fryums,fried_snack,False,35.6,19.3,0.0,25,0,True
+2026-10-05,Monday,dinner,Veg pulao,rice,False,113.7,53.2,0.213,27,0,True
+2026-10-05,Monday,dinner,Kadhai soya,sabzi,False,98.4,32.6,-0.323,30,0,True
+2026-10-05,Monday,dinner,Rice kheer,sweet,False,60.3,17.9,-0.096,34,0,True
+2026-10-05,Monday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-05,Monday,lunch,Pav,bread_slice,False,48.0,18.4,0.0,25,0,True
+2026-10-05,Monday,lunch,Jeera rice,rice,False,148.9,20.2,-1.456,32,0,True
+2026-10-05,Monday,lunch,Aloo mutter,sabzi,False,101.1,25.0,-1.25,31,0,True
+2026-10-05,Monday,lunch,Laccha onion,salad,False,22.7,17.7,1.061,65,0,True
+2026-10-06,Tuesday,breakfast,Atta bread,bread_slice,False,50.1,13.1,-1.726,26,0,True
+2026-10-06,Tuesday,breakfast,Plain curd,curd,False,64.3,10.3,-1.061,44,0,True
+2026-10-06,Tuesday,breakfast,Bhurji,egg_cooked,False,33.4,28.2,1.061,103,0,True
+2026-10-06,Tuesday,breakfast,Mix veg paratha,flatbread,False,112.6,15.4,-1.929,26,0,True
+2026-10-06,Tuesday,breakfast,Whole fruit,fruit,False,62.7,26.2,-0.181,27,0,True
+2026-10-06,Tuesday,breakfast,Cornflakes,grain_dish,False,126.1,25.5,-0.449,12,0,True
+2026-10-06,Tuesday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-06,Tuesday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-06,Tuesday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-06,Tuesday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-06,Tuesday,dinner,Dal makhani,dal_legume,False,119.1,25.3,-1.607,24,0,True
+2026-10-06,Tuesday,dinner,Jeera rice,rice,False,143.9,20.4,-2.021,29,0,True
+2026-10-06,Tuesday,dinner,Malai kofta,sabzi,False,98.3,30.5,-0.504,21,0,True
+2026-10-06,Tuesday,dinner,Green salad,salad,False,32.5,7.2,0.026,37,0,True
+2026-10-06,Tuesday,dinner,Fruit custard,sweet,False,63.7,14.7,-0.879,39,0,True
+2026-10-06,Tuesday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-06,Tuesday,lunch,Mint and cucumber raita,curd,False,64.2,12.2,-0.263,34,0,True
+2026-10-06,Tuesday,lunch,Black chana,dal_legume,False,112.6,28.5,-0.574,17,0,True
+2026-10-06,Tuesday,lunch,Chapati,flatbread,False,101.8,24.7,-1.061,129,0,True
+2026-10-06,Tuesday,lunch,Steamed rice,rice,False,127.0,41.7,0.114,43,0,True
+2026-10-06,Tuesday,lunch,Mutter paneer,sabzi,False,101.7,22.7,-1.421,25,0,True
+2026-10-06,Tuesday,lunch,Green salad,salad,False,32.7,8.1,-1.061,89,0,True
+2026-10-07,Wednesday,breakfast,Bombay sandwich,bread_slice,False,38.7,22.0,0.869,27,0,True
+2026-10-07,Wednesday,breakfast,Curd,curd,False,61.7,12.5,1.061,60,0,True
+2026-10-07,Wednesday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-07,Wednesday,breakfast,Uttapam,flatbread,False,102.8,23.0,-0.849,26,0,True
+2026-10-07,Wednesday,breakfast,Banana,fruit,False,53.6,34.8,1.582,50,0,True
+2026-10-07,Wednesday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-07,Wednesday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-07,Wednesday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-07,Wednesday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-07,Wednesday,dinner,Black masoor dal,dal_legume,False,112.1,26.2,-1.32,26,0,True
+2026-10-07,Wednesday,dinner,Veg fried rice,rice,False,122.7,49.3,-0.169,23,0,True
+2026-10-07,Wednesday,dinner,Mix veg handi,sabzi,False,89.8,40.1,0.882,21,0,True
+2026-10-07,Wednesday,dinner,Sprout salad,salad,False,34.2,3.0,-1.922,29,0,True
+2026-10-07,Wednesday,dinner,Gulab jamun,sweet,False,63.5,13.3,-1.078,17,0,True
+2026-10-07,Wednesday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-07,Wednesday,lunch,OTC raita,curd,False,69.4,7.7,-1.351,44,0,True
+2026-10-07,Wednesday,lunch,Rajma masala,dal_legume,False,123.2,20.1,-1.838,28,0,True
+2026-10-07,Wednesday,lunch,Bhature,flatbread,False,100.6,29.0,1.061,26,0,True
+2026-10-07,Wednesday,lunch,Veg biryani,rice,False,95.1,65.9,2.033,48,0,True
+2026-10-07,Wednesday,lunch,Pav bhaji,sabzi,False,79.0,51.0,1.214,23,0,True
+2026-10-07,Wednesday,lunch,Laccha onion,salad,False,22.7,17.7,1.061,65,0,True
+2026-10-08,Thursday,breakfast,Plain curd,curd,False,64.3,10.3,-1.061,44,0,True
+2026-10-08,Thursday,breakfast,Bhurji,egg_cooked,False,33.4,28.2,1.061,103,0,True
+2026-10-08,Thursday,breakfast,Paneer paratha,flatbread,False,98.5,31.1,0.037,25,0,True
+2026-10-08,Thursday,breakfast,Cut fruit,fruit,False,68.3,19.8,-1.401,52,0,True
+2026-10-08,Thursday,breakfast,Vermicelli,grain_dish,False,136.4,14.4,-1.779,34,0,True
+2026-10-08,Thursday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-08,Thursday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-08,Thursday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-08,Thursday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-08,Thursday,dinner,Dal punjabi,dal_legume,False,116.3,31.0,-1.166,30,0,True
+2026-10-08,Thursday,dinner,Egg curry,egg_cooked,False,52.3,12.2,0.0,26,0,True
+2026-10-08,Thursday,dinner,Tandoori roti,flatbread,False,86.1,38.9,1.061,26,0,True
+2026-10-08,Thursday,dinner,Steam rice,rice,False,137.0,33.9,-1.22,45,0,True
+2026-10-08,Thursday,dinner,Kadhai paneer,sabzi,False,110.5,16.2,-2.536,26,0,True
+2026-10-08,Thursday,dinner,Sirka onion,salad,False,32.7,6.0,-0.493,34,0,True
+2026-10-08,Thursday,dinner,Suji halwa,sweet,False,62.5,14.9,-0.746,21,0,True
+2026-10-08,Thursday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-08,Thursday,lunch,Punjabi kadhi pakoda,dal_legume,False,112.1,25.4,-0.859,36,0,True
+2026-10-08,Thursday,lunch,Chapati,flatbread,False,101.8,24.7,-1.061,129,0,True
+2026-10-08,Thursday,lunch,Fryums,fried_snack,False,34.7,19.1,0.0,26,0,True
+2026-10-08,Thursday,lunch,Plain rice,rice,False,138.5,30.8,-0.69,57,0,True
+2026-10-08,Thursday,lunch,Aloo beans,sabzi,False,96.0,34.4,-0.455,51,0,True
+2026-10-09,Friday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-09,Friday,breakfast,Aloo paratha,flatbread,False,100.5,24.2,-0.645,26,0,True
+2026-10-09,Friday,breakfast,Whole fruit,fruit,False,62.7,26.2,-0.181,27,0,True
+2026-10-09,Friday,breakfast,Veg upma,grain_dish,False,113.9,29.7,0.384,31,0,True
+2026-10-09,Friday,breakfast,Aloo bhaji,sabzi,False,91.5,33.8,0.0,25,0,True
+2026-10-09,Friday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-09,Friday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-09,Friday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-09,Friday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-09,Friday,dinner,Dal bukhara,dal_legume,False,102.8,61.3,1.12,31,0,True
+2026-10-09,Friday,dinner,Mint and onion pulao,rice,False,99.2,65.9,1.14,26,0,True
+2026-10-09,Friday,dinner,Veg kohlapuri,sabzi,False,89.8,42.6,1.105,26,0,True
+2026-10-09,Friday,dinner,Three bean salad,salad,False,32.4,7.6,0.176,29,0,True
+2026-10-09,Friday,dinner,Jalebi,sweet,False,64.7,14.0,-1.073,33,0,True
+2026-10-09,Friday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-09,Friday,lunch,Mint and cucumber raita,curd,False,64.2,12.2,-0.263,34,0,True
+2026-10-09,Friday,lunch,Rajma raseela,dal_legume,False,96.8,42.1,1.435,26,0,True
+2026-10-09,Friday,lunch,Bhature,flatbread,False,100.6,29.0,1.061,26,0,True
+2026-10-09,Friday,lunch,Jeera rice,rice,False,148.9,20.2,-1.456,32,0,True
+2026-10-09,Friday,lunch,Veg soya keema,sabzi,False,68.0,56.0,1.912,24,0,True
+2026-10-09,Friday,lunch,Green salad,salad,False,32.7,8.1,-1.061,89,0,True
+2026-10-10,Saturday,breakfast,Plain curd,curd,False,64.3,10.3,-1.061,44,0,True
+2026-10-10,Saturday,breakfast,Bhurji,egg_cooked,False,33.4,28.2,1.061,103,0,True
+2026-10-10,Saturday,breakfast,Dal pyaz paratha,flatbread,False,101.8,24.9,-0.647,27,0,True
+2026-10-10,Saturday,breakfast,Bread pakoda,fried_snack,False,37.6,13.8,0.0,25,0,True
+2026-10-10,Saturday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-10,Saturday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-10,Saturday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-10,Saturday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-10,Saturday,dinner,Chana dal,dal_legume,False,103.3,37.3,-0.349,22,0,True
+2026-10-10,Saturday,dinner,Veg pulao,rice,False,113.7,53.2,0.213,27,0,True
+2026-10-10,Saturday,dinner,Kadhai soya,sabzi,False,98.4,32.6,-0.323,30,0,True
+2026-10-10,Saturday,dinner,Tossed salad,salad,False,29.3,11.1,2.212,26,0,True
+2026-10-10,Saturday,dinner,Rice kheer,sweet,False,60.3,17.9,-0.096,34,0,True
+2026-10-10,Saturday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-10,Saturday,lunch,OTC raita,curd,False,69.4,7.7,-1.351,44,0,True
+2026-10-10,Saturday,lunch,Black masoor ki dal,dal_legume,False,107.2,28.9,-0.299,20,0,True
+2026-10-10,Saturday,lunch,Chapati,flatbread,False,101.8,24.7,-1.061,129,0,True
+2026-10-10,Saturday,lunch,Steamed rice,rice,False,127.0,41.7,0.114,43,0,True
+2026-10-10,Saturday,lunch,Aloo mutter,sabzi,False,101.1,25.0,-1.25,31,0,True
+2026-10-10,Saturday,lunch,Laccha onion,salad,False,22.7,17.7,1.061,65,0,True
+2026-10-11,Sunday,breakfast,Sambhar,dal_legume,False,124.0,21.3,0.0,26,0,True
+2026-10-11,Sunday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-11,Sunday,breakfast,Mix veg paratha,flatbread,False,112.6,15.4,-1.929,26,0,True
+2026-10-11,Sunday,breakfast,Cornflakes,grain_dish,False,126.1,25.5,-0.449,12,0,True
+2026-10-11,Sunday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-11,Sunday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-11,Sunday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-11,Sunday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-11,Sunday,dinner,Dal makhani,dal_legume,False,119.1,25.3,-1.607,24,0,True
+2026-10-11,Sunday,dinner,White sauce pasta,grain_dish,False,124.7,25.2,0.0,26,0,True
+2026-10-11,Sunday,dinner,Jeera rice,rice,False,143.9,20.4,-2.021,29,0,True
+2026-10-11,Sunday,dinner,Green salad,salad,False,32.5,7.2,0.026,37,0,True
+2026-10-11,Sunday,dinner,Fruit custard,sweet,False,63.7,14.7,-0.879,39,0,True
+2026-10-11,Sunday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-11,Sunday,lunch,Black chana,dal_legume,False,112.6,28.5,-0.574,17,0,True
+2026-10-11,Sunday,lunch,Bhature,flatbread,False,100.6,29.0,1.061,26,0,True
+2026-10-11,Sunday,lunch,Veg biryani,rice,False,95.1,65.9,2.033,48,0,True
+2026-10-11,Sunday,lunch,Green salad,salad,False,32.7,8.1,-1.061,89,0,True
+2026-10-12,Monday,breakfast,Bhurji,egg_cooked,False,33.4,28.2,1.061,103,0,True
+2026-10-12,Monday,breakfast,Uttapam,flatbread,False,102.8,23.0,-0.849,26,0,True
+2026-10-12,Monday,breakfast,Cut fruit,fruit,False,68.3,19.8,-1.401,52,0,True
+2026-10-12,Monday,breakfast,Macaroni,grain_dish,False,138.0,47.3,0.859,34,0,True
+2026-10-12,Monday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-12,Monday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-12,Monday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-12,Monday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-12,Monday,dinner,Black masoor dal,dal_legume,False,112.1,26.2,-1.32,26,0,True
+2026-10-12,Monday,dinner,Fryums,fried_snack,False,35.6,19.3,0.0,25,0,True
+2026-10-12,Monday,dinner,Veg fried rice,rice,False,122.7,49.3,-0.169,23,0,True
+2026-10-12,Monday,dinner,Malai kofta,sabzi,False,98.3,30.5,-0.504,21,0,True
+2026-10-12,Monday,dinner,Gulab jamun,sweet,False,63.5,13.3,-1.078,17,0,True
+2026-10-12,Monday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-12,Monday,lunch,Pav,bread_slice,False,48.0,18.4,0.0,25,0,True
+2026-10-12,Monday,lunch,Plain rice,rice,False,138.5,30.8,-0.69,57,0,True
+2026-10-12,Monday,lunch,Mutter paneer,sabzi,False,101.7,22.7,-1.421,25,0,True
+2026-10-12,Monday,lunch,Laccha onion,salad,False,22.7,17.7,1.061,65,0,True
+2026-10-13,Tuesday,breakfast,Atta bread,bread_slice,False,50.1,13.1,-1.726,26,0,True
+2026-10-13,Tuesday,breakfast,Plain curd,curd,False,64.3,10.3,-1.061,44,0,True
+2026-10-13,Tuesday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-13,Tuesday,breakfast,Paneer paratha,flatbread,False,98.5,31.1,0.037,25,0,True
+2026-10-13,Tuesday,breakfast,Whole fruit,fruit,False,62.7,26.2,-0.181,27,0,True
+2026-10-13,Tuesday,breakfast,Vermicelli,grain_dish,False,136.4,14.4,-1.779,34,0,True
+2026-10-13,Tuesday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-13,Tuesday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-13,Tuesday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-13,Tuesday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-13,Tuesday,dinner,Dal punjabi,dal_legume,False,116.3,31.0,-1.166,30,0,True
+2026-10-13,Tuesday,dinner,Steam rice,rice,False,137.0,33.9,-1.22,45,0,True
+2026-10-13,Tuesday,dinner,Kadhai paneer,sabzi,False,110.5,16.2,-2.536,26,0,True
+2026-10-13,Tuesday,dinner,Sprout salad,salad,False,34.2,3.0,-1.922,29,0,True
+2026-10-13,Tuesday,dinner,Suji halwa,sweet,False,62.5,14.9,-0.746,21,0,True
+2026-10-13,Tuesday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-13,Tuesday,lunch,OTC raita,curd,False,69.4,7.7,-1.351,44,0,True
+2026-10-13,Tuesday,lunch,Rajma masala,dal_legume,False,123.2,20.1,-1.838,28,0,True
+2026-10-13,Tuesday,lunch,Chapati,flatbread,False,101.8,24.7,-1.061,129,0,True
+2026-10-13,Tuesday,lunch,Jeera rice,rice,False,148.9,20.2,-1.456,32,0,True
+2026-10-13,Tuesday,lunch,Aloo beans,sabzi,False,96.0,34.4,-0.455,51,0,True
+2026-10-13,Tuesday,lunch,Green salad,salad,False,32.7,8.1,-1.061,89,0,True
+2026-10-14,Wednesday,breakfast,Bombay sandwich,bread_slice,False,38.7,22.0,0.869,27,0,True
+2026-10-14,Wednesday,breakfast,Curd,curd,False,61.7,12.5,1.061,60,0,True
+2026-10-14,Wednesday,breakfast,Bhurji,egg_cooked,False,33.4,28.2,1.061,103,0,True
+2026-10-14,Wednesday,breakfast,Aloo paratha,flatbread,False,100.5,24.2,-0.645,26,0,True
+2026-10-14,Wednesday,breakfast,Banana,fruit,False,53.6,34.8,1.582,50,0,True
+2026-10-14,Wednesday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-14,Wednesday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-14,Wednesday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-14,Wednesday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-14,Wednesday,dinner,Dal bukhara,dal_legume,False,102.8,61.3,1.12,31,0,True
+2026-10-14,Wednesday,dinner,Mint and onion pulao,rice,False,99.2,65.9,1.14,26,0,True
+2026-10-14,Wednesday,dinner,Mix veg handi,sabzi,False,89.8,40.1,0.882,21,0,True
+2026-10-14,Wednesday,dinner,Sirka onion,salad,False,32.7,6.0,-0.493,34,0,True
+2026-10-14,Wednesday,dinner,Jalebi,sweet,False,64.7,14.0,-1.073,33,0,True
+2026-10-14,Wednesday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-14,Wednesday,lunch,Mint and cucumber raita,curd,False,64.2,12.2,-0.263,34,0,True
+2026-10-14,Wednesday,lunch,Punjabi kadhi pakoda,dal_legume,False,112.1,25.4,-0.859,36,0,True
+2026-10-14,Wednesday,lunch,Bhature,flatbread,False,100.6,29.0,1.061,26,0,True
+2026-10-14,Wednesday,lunch,Steamed rice,rice,False,127.0,41.7,0.114,43,0,True
+2026-10-14,Wednesday,lunch,Veg soya keema,sabzi,False,68.0,56.0,1.912,24,0,True
+2026-10-14,Wednesday,lunch,Laccha onion,salad,False,22.7,17.7,1.061,65,0,True
+2026-10-15,Thursday,breakfast,Plain curd,curd,False,64.3,10.3,-1.061,44,0,True
+2026-10-15,Thursday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-15,Thursday,breakfast,Dal pyaz paratha,flatbread,False,101.8,24.9,-0.647,27,0,True
+2026-10-15,Thursday,breakfast,Cut fruit,fruit,False,68.3,19.8,-1.401,52,0,True
+2026-10-15,Thursday,breakfast,Veg upma,grain_dish,False,113.9,29.7,0.384,31,0,True
+2026-10-15,Thursday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-15,Thursday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-15,Thursday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-15,Thursday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-15,Thursday,dinner,Chana dal,dal_legume,False,103.3,37.3,-0.349,22,0,True
+2026-10-15,Thursday,dinner,Egg curry,egg_cooked,False,52.3,12.2,0.0,26,0,True
+2026-10-15,Thursday,dinner,Tandoori roti,flatbread,False,86.1,38.9,1.061,26,0,True
+2026-10-15,Thursday,dinner,Veg pulao,rice,False,113.7,53.2,0.213,27,0,True
+2026-10-15,Thursday,dinner,Veg kohlapuri,sabzi,False,89.8,42.6,1.105,26,0,True
+2026-10-15,Thursday,dinner,Tossed salad,salad,False,29.3,11.1,2.212,26,0,True
+2026-10-15,Thursday,dinner,Rice kheer,sweet,False,60.3,17.9,-0.096,34,0,True
+2026-10-15,Thursday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-15,Thursday,lunch,Rajma raseela,dal_legume,False,96.8,42.1,1.435,26,0,True
+2026-10-15,Thursday,lunch,Chapati,flatbread,False,101.8,24.7,-1.061,129,0,True
+2026-10-15,Thursday,lunch,Fryums,fried_snack,False,34.7,19.1,0.0,26,0,True
+2026-10-15,Thursday,lunch,Veg biryani,rice,False,95.1,65.9,2.033,48,0,True
+2026-10-15,Thursday,lunch,Pav bhaji,sabzi,False,79.0,51.0,1.214,23,0,True
+2026-10-16,Friday,breakfast,Bhurji,egg_cooked,False,33.4,28.2,1.061,103,0,True
+2026-10-16,Friday,breakfast,Mix veg paratha,flatbread,False,112.6,15.4,-1.929,26,0,True
+2026-10-16,Friday,breakfast,Whole fruit,fruit,False,62.7,26.2,-0.181,27,0,True
+2026-10-16,Friday,breakfast,Cornflakes,grain_dish,False,126.1,25.5,-0.449,12,0,True
+2026-10-16,Friday,breakfast,Aloo bhaji,sabzi,False,91.5,33.8,0.0,25,0,True
+2026-10-16,Friday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-16,Friday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-16,Friday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-16,Friday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-16,Friday,dinner,Dal makhani,dal_legume,False,119.1,25.3,-1.607,24,0,True
+2026-10-16,Friday,dinner,Jeera rice,rice,False,143.9,20.4,-2.021,29,0,True
+2026-10-16,Friday,dinner,Kadhai soya,sabzi,False,98.4,32.6,-0.323,30,0,True
+2026-10-16,Friday,dinner,Three bean salad,salad,False,32.4,7.6,0.176,29,0,True
+2026-10-16,Friday,dinner,Fruit custard,sweet,False,63.7,14.7,-0.879,39,0,True
+2026-10-16,Friday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-16,Friday,lunch,OTC raita,curd,False,69.4,7.7,-1.351,44,0,True
+2026-10-16,Friday,lunch,Black chana,dal_legume,False,112.6,28.5,-0.574,17,0,True
+2026-10-16,Friday,lunch,Bhature,flatbread,False,100.6,29.0,1.061,26,0,True
+2026-10-16,Friday,lunch,Plain rice,rice,False,138.5,30.8,-0.69,57,0,True
+2026-10-16,Friday,lunch,Aloo mutter,sabzi,False,101.1,25.0,-1.25,31,0,True
+2026-10-16,Friday,lunch,Green salad,salad,False,32.7,8.1,-1.061,89,0,True
+2026-10-17,Saturday,breakfast,Plain curd,curd,False,64.3,10.3,-1.061,44,0,True
+2026-10-17,Saturday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-17,Saturday,breakfast,Uttapam,flatbread,False,102.8,23.0,-0.849,26,0,True
+2026-10-17,Saturday,breakfast,Bread pakoda,fried_snack,False,37.6,13.8,0.0,25,0,True
+2026-10-17,Saturday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-17,Saturday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-17,Saturday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-17,Saturday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-17,Saturday,dinner,Black masoor dal,dal_legume,False,112.1,26.2,-1.32,26,0,True
+2026-10-17,Saturday,dinner,Veg fried rice,rice,False,122.7,49.3,-0.169,23,0,True
+2026-10-17,Saturday,dinner,Malai kofta,sabzi,False,98.3,30.5,-0.504,21,0,True
+2026-10-17,Saturday,dinner,Green salad,salad,False,32.5,7.2,0.026,37,0,True
+2026-10-17,Saturday,dinner,Gulab jamun,sweet,False,63.5,13.3,-1.078,17,0,True
+2026-10-17,Saturday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-17,Saturday,lunch,Mint and cucumber raita,curd,False,64.2,12.2,-0.263,34,0,True
+2026-10-17,Saturday,lunch,Black masoor ki dal,dal_legume,False,107.2,28.9,-0.299,20,0,True
+2026-10-17,Saturday,lunch,Chapati,flatbread,False,101.8,24.7,-1.061,129,0,True
+2026-10-17,Saturday,lunch,Jeera rice,rice,False,148.9,20.2,-1.456,32,0,True
+2026-10-17,Saturday,lunch,Mutter paneer,sabzi,False,101.7,22.7,-1.421,25,0,True
+2026-10-17,Saturday,lunch,Laccha onion,salad,False,22.7,17.7,1.061,65,0,True
+2026-10-18,Sunday,breakfast,Sambhar,dal_legume,False,124.0,21.3,0.0,26,0,True
+2026-10-18,Sunday,breakfast,Bhurji,egg_cooked,False,33.4,28.2,1.061,103,0,True
+2026-10-18,Sunday,breakfast,Paneer paratha,flatbread,False,98.5,31.1,0.037,25,0,True
+2026-10-18,Sunday,breakfast,Vermicelli,grain_dish,False,136.4,14.4,-1.779,34,0,True
+2026-10-18,Sunday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-18,Sunday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-18,Sunday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-18,Sunday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-18,Sunday,dinner,Dal punjabi,dal_legume,False,116.3,31.0,-1.166,30,0,True
+2026-10-18,Sunday,dinner,White sauce pasta,grain_dish,False,124.7,25.2,0.0,26,0,True
+2026-10-18,Sunday,dinner,Steam rice,rice,False,137.0,33.9,-1.22,45,0,True
+2026-10-18,Sunday,dinner,Sprout salad,salad,False,34.2,3.0,-1.922,29,0,True
+2026-10-18,Sunday,dinner,Suji halwa,sweet,False,62.5,14.9,-0.746,21,0,True
+2026-10-18,Sunday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-18,Sunday,lunch,Rajma masala,dal_legume,False,123.2,20.1,-1.838,28,0,True
+2026-10-18,Sunday,lunch,Bhature,flatbread,False,100.6,29.0,1.061,26,0,True
+2026-10-18,Sunday,lunch,Steamed rice,rice,False,127.0,41.7,0.114,43,0,True
+2026-10-18,Sunday,lunch,Green salad,salad,False,32.7,8.1,-1.061,89,0,True
+2026-10-19,Monday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-19,Monday,breakfast,Aloo paratha,flatbread,False,100.5,24.2,-0.645,26,0,True
+2026-10-19,Monday,breakfast,Cut fruit,fruit,False,68.3,19.8,-1.401,52,0,True
+2026-10-19,Monday,breakfast,Macaroni,grain_dish,False,138.0,47.3,0.859,34,0,True
+2026-10-19,Monday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-19,Monday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-19,Monday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-19,Monday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-19,Monday,dinner,Dal bukhara,dal_legume,False,102.8,61.3,1.12,31,0,True
+2026-10-19,Monday,dinner,Fryums,fried_snack,False,35.6,19.3,0.0,25,0,True
+2026-10-19,Monday,dinner,Mint and onion pulao,rice,False,99.2,65.9,1.14,26,0,True
+2026-10-19,Monday,dinner,Kadhai paneer,sabzi,False,110.5,16.2,-2.536,26,0,True
+2026-10-19,Monday,dinner,Jalebi,sweet,False,64.7,14.0,-1.073,33,0,True
+2026-10-19,Monday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-19,Monday,lunch,Pav,bread_slice,False,48.0,18.4,0.0,25,0,True
+2026-10-19,Monday,lunch,Veg biryani,rice,False,95.1,65.9,2.033,48,0,True
+2026-10-19,Monday,lunch,Aloo beans,sabzi,False,96.0,34.4,-0.455,51,0,True
+2026-10-19,Monday,lunch,Laccha onion,salad,False,22.7,17.7,1.061,65,0,True
+2026-10-20,Tuesday,breakfast,Bombay sandwich,bread_slice,False,38.7,22.0,0.869,27,0,True
+2026-10-20,Tuesday,breakfast,Plain curd,curd,False,64.3,10.3,-1.061,44,0,True
+2026-10-20,Tuesday,breakfast,Bhurji,egg_cooked,False,33.4,28.2,1.061,103,0,True
+2026-10-20,Tuesday,breakfast,Dal pyaz paratha,flatbread,False,101.8,24.9,-0.647,27,0,True
+2026-10-20,Tuesday,breakfast,Whole fruit,fruit,False,62.7,26.2,-0.181,27,0,True
+2026-10-20,Tuesday,breakfast,Veg upma,grain_dish,False,113.9,29.7,0.384,31,0,True
+2026-10-20,Tuesday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-20,Tuesday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-20,Tuesday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-20,Tuesday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-20,Tuesday,dinner,Chana dal,dal_legume,False,103.3,37.3,-0.349,22,0,True
+2026-10-20,Tuesday,dinner,Veg pulao,rice,False,113.7,53.2,0.213,27,0,True
+2026-10-20,Tuesday,dinner,Mix veg handi,sabzi,False,89.8,40.1,0.882,21,0,True
+2026-10-20,Tuesday,dinner,Sirka onion,salad,False,32.7,6.0,-0.493,34,0,True
+2026-10-20,Tuesday,dinner,Rice kheer,sweet,False,60.3,17.9,-0.096,34,0,True
+2026-10-20,Tuesday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-20,Tuesday,lunch,Mint and cucumber raita,curd,False,64.2,12.2,-0.263,34,0,True
+2026-10-20,Tuesday,lunch,Punjabi kadhi pakoda,dal_legume,False,112.1,25.4,-0.859,36,0,True
+2026-10-20,Tuesday,lunch,Chapati,flatbread,False,101.8,24.7,-1.061,129,0,True
+2026-10-20,Tuesday,lunch,Plain rice,rice,False,138.5,30.8,-0.69,57,0,True
+2026-10-20,Tuesday,lunch,Pav bhaji,sabzi,False,79.0,51.0,1.214,23,0,True
+2026-10-20,Tuesday,lunch,Green salad,salad,False,32.7,8.1,-1.061,89,0,True
+2026-10-21,Wednesday,breakfast,Atta bread,bread_slice,False,50.1,13.1,-1.726,26,0,True
+2026-10-21,Wednesday,breakfast,Curd,curd,False,61.7,12.5,1.061,60,0,True
+2026-10-21,Wednesday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-21,Wednesday,breakfast,Mix veg paratha,flatbread,False,112.6,15.4,-1.929,26,0,True
+2026-10-21,Wednesday,breakfast,Banana,fruit,False,53.6,34.8,1.582,50,0,True
+2026-10-21,Wednesday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-21,Wednesday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-21,Wednesday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-21,Wednesday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-21,Wednesday,dinner,Dal makhani,dal_legume,False,119.1,25.3,-1.607,24,0,True
+2026-10-21,Wednesday,dinner,Jeera rice,rice,False,143.9,20.4,-2.021,29,0,True
+2026-10-21,Wednesday,dinner,Kadhai soya,sabzi,False,98.4,32.6,-0.323,30,0,True
+2026-10-21,Wednesday,dinner,Three bean salad,salad,False,32.4,7.6,0.176,29,0,True
+2026-10-21,Wednesday,dinner,Fruit custard,sweet,False,63.7,14.7,-0.879,39,0,True
+2026-10-21,Wednesday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-21,Wednesday,lunch,OTC raita,curd,False,69.4,7.7,-1.351,44,0,True
+2026-10-21,Wednesday,lunch,Black chana,dal_legume,False,112.6,28.5,-0.574,17,0,True
+2026-10-21,Wednesday,lunch,Bhature,flatbread,False,100.6,29.0,1.061,26,0,True
+2026-10-21,Wednesday,lunch,Jeera rice,rice,False,148.9,20.2,-1.456,32,0,True
+2026-10-21,Wednesday,lunch,Aloo mutter,sabzi,False,101.1,25.0,-1.25,31,0,True
+2026-10-21,Wednesday,lunch,Laccha onion,salad,False,22.7,17.7,1.061,65,0,True
+2026-10-22,Thursday,breakfast,Plain curd,curd,False,64.3,10.3,-1.061,44,0,True
+2026-10-22,Thursday,breakfast,Bhurji,egg_cooked,False,33.4,28.2,1.061,103,0,True
+2026-10-22,Thursday,breakfast,Uttapam,flatbread,False,102.8,23.0,-0.849,26,0,True
+2026-10-22,Thursday,breakfast,Cut fruit,fruit,False,68.3,19.8,-1.401,52,0,True
+2026-10-22,Thursday,breakfast,Cornflakes,grain_dish,False,126.1,25.5,-0.449,12,0,True
+2026-10-22,Thursday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-22,Thursday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-22,Thursday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-22,Thursday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-22,Thursday,dinner,Black masoor dal,dal_legume,False,112.1,26.2,-1.32,26,0,True
+2026-10-22,Thursday,dinner,Egg curry,egg_cooked,False,52.3,12.2,0.0,26,0,True
+2026-10-22,Thursday,dinner,Tandoori roti,flatbread,False,86.1,38.9,1.061,26,0,True
+2026-10-22,Thursday,dinner,Veg fried rice,rice,False,122.7,49.3,-0.169,23,0,True
+2026-10-22,Thursday,dinner,Veg kohlapuri,sabzi,False,89.8,42.6,1.105,26,0,True
+2026-10-22,Thursday,dinner,Tossed salad,salad,False,29.3,11.1,2.212,26,0,True
+2026-10-22,Thursday,dinner,Gulab jamun,sweet,False,63.5,13.3,-1.078,17,0,True
+2026-10-22,Thursday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-22,Thursday,lunch,Rajma raseela,dal_legume,False,96.8,42.1,1.435,26,0,True
+2026-10-22,Thursday,lunch,Chapati,flatbread,False,101.8,24.7,-1.061,129,0,True
+2026-10-22,Thursday,lunch,Fryums,fried_snack,False,34.7,19.1,0.0,26,0,True
+2026-10-22,Thursday,lunch,Steamed rice,rice,False,127.0,41.7,0.114,43,0,True
+2026-10-22,Thursday,lunch,Veg soya keema,sabzi,False,68.0,56.0,1.912,24,0,True
+2026-10-23,Friday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-23,Friday,breakfast,Paneer paratha,flatbread,False,98.5,31.1,0.037,25,0,True
+2026-10-23,Friday,breakfast,Whole fruit,fruit,False,62.7,26.2,-0.181,27,0,True
+2026-10-23,Friday,breakfast,Vermicelli,grain_dish,False,136.4,14.4,-1.779,34,0,True
+2026-10-23,Friday,breakfast,Aloo bhaji,sabzi,False,91.5,33.8,0.0,25,0,True
+2026-10-23,Friday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-23,Friday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-23,Friday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-23,Friday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-23,Friday,dinner,Dal punjabi,dal_legume,False,116.3,31.0,-1.166,30,0,True
+2026-10-23,Friday,dinner,Steam rice,rice,False,137.0,33.9,-1.22,45,0,True
+2026-10-23,Friday,dinner,Malai kofta,sabzi,False,98.3,30.5,-0.504,21,0,True
+2026-10-23,Friday,dinner,Sprout salad,salad,False,34.2,3.0,-1.922,29,0,True
+2026-10-23,Friday,dinner,Suji halwa,sweet,False,62.5,14.9,-0.746,21,0,True
+2026-10-23,Friday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-23,Friday,lunch,Mint and cucumber raita,curd,False,64.2,12.2,-0.263,34,0,True
+2026-10-23,Friday,lunch,Black masoor ki dal,dal_legume,False,107.2,28.9,-0.299,20,0,True
+2026-10-23,Friday,lunch,Bhature,flatbread,False,100.6,29.0,1.061,26,0,True
+2026-10-23,Friday,lunch,Veg biryani,rice,False,95.1,65.9,2.033,48,0,True
+2026-10-23,Friday,lunch,Mutter paneer,sabzi,False,101.7,22.7,-1.421,25,0,True
+2026-10-23,Friday,lunch,Green salad,salad,False,32.7,8.1,-1.061,89,0,True
+2026-10-24,Saturday,breakfast,Plain curd,curd,False,64.3,10.3,-1.061,44,0,True
+2026-10-24,Saturday,breakfast,Bhurji,egg_cooked,False,33.4,28.2,1.061,103,0,True
+2026-10-24,Saturday,breakfast,Aloo paratha,flatbread,False,100.5,24.2,-0.645,26,0,True
+2026-10-24,Saturday,breakfast,Bread pakoda,fried_snack,False,37.6,13.8,0.0,25,0,True
+2026-10-24,Saturday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-24,Saturday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-24,Saturday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-24,Saturday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-24,Saturday,dinner,Dal bukhara,dal_legume,False,102.8,61.3,1.12,31,0,True
+2026-10-24,Saturday,dinner,Mint and onion pulao,rice,False,99.2,65.9,1.14,26,0,True
+2026-10-24,Saturday,dinner,Kadhai paneer,sabzi,False,110.5,16.2,-2.536,26,0,True
+2026-10-24,Saturday,dinner,Green salad,salad,False,32.5,7.2,0.026,37,0,True
+2026-10-24,Saturday,dinner,Jalebi,sweet,False,64.7,14.0,-1.073,33,0,True
+2026-10-24,Saturday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-24,Saturday,lunch,OTC raita,curd,False,69.4,7.7,-1.351,44,0,True
+2026-10-24,Saturday,lunch,Rajma masala,dal_legume,False,123.2,20.1,-1.838,28,0,True
+2026-10-24,Saturday,lunch,Chapati,flatbread,False,101.8,24.7,-1.061,129,0,True
+2026-10-24,Saturday,lunch,Plain rice,rice,False,138.5,30.8,-0.69,57,0,True
+2026-10-24,Saturday,lunch,Aloo beans,sabzi,False,96.0,34.4,-0.455,51,0,True
+2026-10-24,Saturday,lunch,Laccha onion,salad,False,22.7,17.7,1.061,65,0,True
+2026-10-25,Sunday,breakfast,Sambhar,dal_legume,False,124.0,21.3,0.0,26,0,True
+2026-10-25,Sunday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-25,Sunday,breakfast,Dal pyaz paratha,flatbread,False,101.8,24.9,-0.647,27,0,True
+2026-10-25,Sunday,breakfast,Veg upma,grain_dish,False,113.9,29.7,0.384,31,0,True
+2026-10-25,Sunday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-25,Sunday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-25,Sunday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-25,Sunday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-25,Sunday,dinner,Chana dal,dal_legume,False,103.3,37.3,-0.349,22,0,True
+2026-10-25,Sunday,dinner,White sauce pasta,grain_dish,False,124.7,25.2,0.0,26,0,True
+2026-10-25,Sunday,dinner,Veg pulao,rice,False,113.7,53.2,0.213,27,0,True
+2026-10-25,Sunday,dinner,Sirka onion,salad,False,32.7,6.0,-0.493,34,0,True
+2026-10-25,Sunday,dinner,Rice kheer,sweet,False,60.3,17.9,-0.096,34,0,True
+2026-10-25,Sunday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-25,Sunday,lunch,Punjabi kadhi pakoda,dal_legume,False,112.1,25.4,-0.859,36,0,True
+2026-10-25,Sunday,lunch,Bhature,flatbread,False,100.6,29.0,1.061,26,0,True
+2026-10-25,Sunday,lunch,Jeera rice,rice,False,148.9,20.2,-1.456,32,0,True
+2026-10-25,Sunday,lunch,Green salad,salad,False,32.7,8.1,-1.061,89,0,True
+2026-10-26,Monday,breakfast,Bhurji,egg_cooked,False,33.4,28.2,1.061,103,0,True
+2026-10-26,Monday,breakfast,Mix veg paratha,flatbread,False,112.6,15.4,-1.929,26,0,True
+2026-10-26,Monday,breakfast,Whole fruit,fruit,False,62.7,26.2,-0.181,27,0,True
+2026-10-26,Monday,breakfast,Macaroni,grain_dish,False,138.0,47.3,0.859,34,0,True
+2026-10-26,Monday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-26,Monday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-26,Monday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-26,Monday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-26,Monday,dinner,Dal makhani,dal_legume,False,119.1,25.3,-1.607,24,0,True
+2026-10-26,Monday,dinner,Fryums,fried_snack,False,35.6,19.3,0.0,25,0,True
+2026-10-26,Monday,dinner,Jeera rice,rice,False,143.9,20.4,-2.021,29,0,True
+2026-10-26,Monday,dinner,Kadhai soya,sabzi,False,98.4,32.6,-0.323,30,0,True
+2026-10-26,Monday,dinner,Fruit custard,sweet,False,63.7,14.7,-0.879,39,0,True
+2026-10-26,Monday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-26,Monday,lunch,Pav,bread_slice,False,48.0,18.4,0.0,25,0,True
+2026-10-26,Monday,lunch,Steamed rice,rice,False,127.0,41.7,0.114,43,0,True
+2026-10-26,Monday,lunch,Aloo mutter,sabzi,False,101.1,25.0,-1.25,31,0,True
+2026-10-26,Monday,lunch,Laccha onion,salad,False,22.7,17.7,1.061,65,0,True
+2026-10-27,Tuesday,breakfast,Bombay sandwich,bread_slice,False,38.7,22.0,0.869,27,0,True
+2026-10-27,Tuesday,breakfast,Plain curd,curd,False,64.3,10.3,-1.061,44,0,True
+2026-10-27,Tuesday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-27,Tuesday,breakfast,Uttapam,flatbread,False,102.8,23.0,-0.849,26,0,True
+2026-10-27,Tuesday,breakfast,Cut fruit,fruit,False,68.3,19.8,-1.401,52,0,True
+2026-10-27,Tuesday,breakfast,Cornflakes,grain_dish,False,126.1,25.5,-0.449,12,0,True
+2026-10-27,Tuesday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-27,Tuesday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-27,Tuesday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-27,Tuesday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-27,Tuesday,dinner,Black masoor dal,dal_legume,False,112.1,26.2,-1.32,26,0,True
+2026-10-27,Tuesday,dinner,Veg fried rice,rice,False,122.7,49.3,-0.169,23,0,True
+2026-10-27,Tuesday,dinner,Veg kohlapuri,sabzi,False,89.8,42.6,1.105,26,0,True
+2026-10-27,Tuesday,dinner,Tossed salad,salad,False,29.3,11.1,2.212,26,0,True
+2026-10-27,Tuesday,dinner,Gulab jamun,sweet,False,63.5,13.3,-1.078,17,0,True
+2026-10-27,Tuesday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-27,Tuesday,lunch,OTC raita,curd,False,69.4,7.7,-1.351,44,0,True
+2026-10-27,Tuesday,lunch,Black chana,dal_legume,False,112.6,28.5,-0.574,17,0,True
+2026-10-27,Tuesday,lunch,Chapati,flatbread,False,101.8,24.7,-1.061,129,0,True
+2026-10-27,Tuesday,lunch,Veg biryani,rice,False,95.1,65.9,2.033,48,0,True
+2026-10-27,Tuesday,lunch,Pav bhaji,sabzi,False,79.0,51.0,1.214,23,0,True
+2026-10-27,Tuesday,lunch,Green salad,salad,False,32.7,8.1,-1.061,89,0,True
+2026-10-28,Wednesday,breakfast,Atta bread,bread_slice,False,50.1,13.1,-1.726,26,0,True
+2026-10-28,Wednesday,breakfast,Curd,curd,False,61.7,12.5,1.061,60,0,True
+2026-10-28,Wednesday,breakfast,Bhurji,egg_cooked,False,33.4,28.2,1.061,103,0,True
+2026-10-28,Wednesday,breakfast,Paneer paratha,flatbread,False,98.5,31.1,0.037,25,0,True
+2026-10-28,Wednesday,breakfast,Banana,fruit,False,53.6,34.8,1.582,50,0,True
+2026-10-28,Wednesday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-28,Wednesday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-28,Wednesday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-28,Wednesday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-28,Wednesday,dinner,Dal punjabi,dal_legume,False,116.3,31.0,-1.166,30,0,True
+2026-10-28,Wednesday,dinner,Steam rice,rice,False,137.0,33.9,-1.22,45,0,True
+2026-10-28,Wednesday,dinner,Mix veg handi,sabzi,False,89.8,40.1,0.882,21,0,True
+2026-10-28,Wednesday,dinner,Three bean salad,salad,False,32.4,7.6,0.176,29,0,True
+2026-10-28,Wednesday,dinner,Suji halwa,sweet,False,62.5,14.9,-0.746,21,0,True
+2026-10-28,Wednesday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-28,Wednesday,lunch,Mint and cucumber raita,curd,False,64.2,12.2,-0.263,34,0,True
+2026-10-28,Wednesday,lunch,Rajma raseela,dal_legume,False,96.8,42.1,1.435,26,0,True
+2026-10-28,Wednesday,lunch,Bhature,flatbread,False,100.6,29.0,1.061,26,0,True
+2026-10-28,Wednesday,lunch,Plain rice,rice,False,138.5,30.8,-0.69,57,0,True
+2026-10-28,Wednesday,lunch,Veg soya keema,sabzi,False,68.0,56.0,1.912,24,0,True
+2026-10-28,Wednesday,lunch,Laccha onion,salad,False,22.7,17.7,1.061,65,0,True
+2026-10-29,Thursday,breakfast,Plain curd,curd,False,64.3,10.3,-1.061,44,0,True
+2026-10-29,Thursday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-29,Thursday,breakfast,Aloo paratha,flatbread,False,100.5,24.2,-0.645,26,0,True
+2026-10-29,Thursday,breakfast,Whole fruit,fruit,False,62.7,26.2,-0.181,27,0,True
+2026-10-29,Thursday,breakfast,Vermicelli,grain_dish,False,136.4,14.4,-1.779,34,0,True
+2026-10-29,Thursday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-29,Thursday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-29,Thursday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-29,Thursday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-29,Thursday,dinner,Dal bukhara,dal_legume,False,102.8,61.3,1.12,31,0,True
+2026-10-29,Thursday,dinner,Egg curry,egg_cooked,False,52.3,12.2,0.0,26,0,True
+2026-10-29,Thursday,dinner,Tandoori roti,flatbread,False,86.1,38.9,1.061,26,0,True
+2026-10-29,Thursday,dinner,Mint and onion pulao,rice,False,99.2,65.9,1.14,26,0,True
+2026-10-29,Thursday,dinner,Kadhai paneer,sabzi,False,110.5,16.2,-2.536,26,0,True
+2026-10-29,Thursday,dinner,Sprout salad,salad,False,34.2,3.0,-1.922,29,0,True
+2026-10-29,Thursday,dinner,Jalebi,sweet,False,64.7,14.0,-1.073,33,0,True
+2026-10-29,Thursday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-29,Thursday,lunch,Black masoor ki dal,dal_legume,False,107.2,28.9,-0.299,20,0,True
+2026-10-29,Thursday,lunch,Chapati,flatbread,False,101.8,24.7,-1.061,129,0,True
+2026-10-29,Thursday,lunch,Fryums,fried_snack,False,34.7,19.1,0.0,26,0,True
+2026-10-29,Thursday,lunch,Jeera rice,rice,False,148.9,20.2,-1.456,32,0,True
+2026-10-29,Thursday,lunch,Aloo beans,sabzi,False,96.0,34.4,-0.455,51,0,True
+2026-10-30,Friday,breakfast,Bhurji,egg_cooked,False,33.4,28.2,1.061,103,0,True
+2026-10-30,Friday,breakfast,Dal pyaz paratha,flatbread,False,101.8,24.9,-0.647,27,0,True
+2026-10-30,Friday,breakfast,Cut fruit,fruit,False,68.3,19.8,-1.401,52,0,True
+2026-10-30,Friday,breakfast,Veg upma,grain_dish,False,113.9,29.7,0.384,31,0,True
+2026-10-30,Friday,breakfast,Aloo bhaji,sabzi,False,91.5,33.8,0.0,25,0,True
+2026-10-30,Friday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-30,Friday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-30,Friday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-30,Friday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-30,Friday,dinner,Chana dal,dal_legume,False,103.3,37.3,-0.349,22,0,True
+2026-10-30,Friday,dinner,Veg pulao,rice,False,113.7,53.2,0.213,27,0,True
+2026-10-30,Friday,dinner,Malai kofta,sabzi,False,98.3,30.5,-0.504,21,0,True
+2026-10-30,Friday,dinner,Sirka onion,salad,False,32.7,6.0,-0.493,34,0,True
+2026-10-30,Friday,dinner,Rice kheer,sweet,False,60.3,17.9,-0.096,34,0,True
+2026-10-30,Friday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-30,Friday,lunch,OTC raita,curd,False,69.4,7.7,-1.351,44,0,True
+2026-10-30,Friday,lunch,Rajma masala,dal_legume,False,123.2,20.1,-1.838,28,0,True
+2026-10-30,Friday,lunch,Bhature,flatbread,False,100.6,29.0,1.061,26,0,True
+2026-10-30,Friday,lunch,Steamed rice,rice,False,127.0,41.7,0.114,43,0,True
+2026-10-30,Friday,lunch,Mutter paneer,sabzi,False,101.7,22.7,-1.421,25,0,True
+2026-10-30,Friday,lunch,Laccha onion,salad,False,22.7,17.7,1.061,65,0,True
+2026-10-31,Saturday,breakfast,Plain curd,curd,False,64.3,10.3,-1.061,44,0,True
+2026-10-31,Saturday,breakfast,Omelette,egg_cooked,False,58.8,7.3,-1.061,77,0,True
+2026-10-31,Saturday,breakfast,Mix veg paratha,flatbread,False,112.6,15.4,-1.929,26,0,True
+2026-10-31,Saturday,breakfast,Bread pakoda,fried_snack,False,37.6,13.8,0.0,25,0,True
+2026-10-31,Saturday,breakfast,Bread,bread_slice,True,40.3,22.6,0.857,154,0,True
+2026-10-31,Saturday,breakfast,Hot milk,drink,True,149.0,62.8,-1.061,180,0,True
+2026-10-31,Saturday,breakfast,Tea,drink,True,106.0,106.8,1.061,180,0,True
+2026-10-31,Saturday,breakfast,Boiled egg,egg_boiled,True,46.5,16.4,0.0,180,0,True
+2026-10-31,Saturday,dinner,Dal makhani,dal_legume,False,119.1,25.3,-1.607,24,0,True
+2026-10-31,Saturday,dinner,Jeera rice,rice,False,143.9,20.4,-2.021,29,0,True
+2026-10-31,Saturday,dinner,Kadhai soya,sabzi,False,98.4,32.6,-0.323,30,0,True
+2026-10-31,Saturday,dinner,Green salad,salad,False,32.5,7.2,0.026,37,0,True
+2026-10-31,Saturday,dinner,Fruit custard,sweet,False,63.7,14.7,-0.879,39,0,True
+2026-10-31,Saturday,dinner,Chapati,flatbread,True,102.2,25.6,-1.061,154,0,True
+2026-10-31,Saturday,lunch,Mint and cucumber raita,curd,False,64.2,12.2,-0.263,34,0,True
+2026-10-31,Saturday,lunch,Punjabi kadhi pakoda,dal_legume,False,112.1,25.4,-0.859,36,0,True
+2026-10-31,Saturday,lunch,Chapati,flatbread,False,101.8,24.7,-1.061,129,0,True
+2026-10-31,Saturday,lunch,Veg biryani,rice,False,95.1,65.9,2.033,48,0,True
+2026-10-31,Saturday,lunch,Aloo mutter,sabzi,False,101.1,25.0,-1.25,31,0,True
+2026-10-31,Saturday,lunch,Green salad,salad,False,32.7,8.1,-1.061,89,0,True

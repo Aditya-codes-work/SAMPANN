@@ -1,0 +1,31 @@
+seed,check,value,pass_if
+7,weekday profile corr (plate_waste_kg),0.39 (real Apr-Jun vs real Jul-Sep: 0.50),"> 0.8, unless the real weekday shape is not stable either"
+7,lag-1 autocorr (plate_waste_kg) real vs syn,0.50 vs 0.37,similar sign and size
+7,lag-7 autocorr (plate_waste_kg) real vs syn,0.04 vs 0.14,similar sign and size
+7,weekday profile corr (leftover_kg),0.50 (real Apr-Jun vs real Jul-Sep: 0.35),"> 0.8, unless the real weekday shape is not stable either"
+7,lag-1 autocorr (leftover_kg) real vs syn,0.09 vs 0.03,similar sign and size
+7,lag-7 autocorr (leftover_kg) real vs syn,-0.11 vs 0.21,similar sign and size
+11,weekday profile corr (plate_waste_kg),0.86 (real Apr-Jun vs real Jul-Sep: 0.50),"> 0.8, unless the real weekday shape is not stable either"
+11,lag-1 autocorr (plate_waste_kg) real vs syn,0.50 vs 0.60,similar sign and size
+11,lag-7 autocorr (plate_waste_kg) real vs syn,0.04 vs 0.40,similar sign and size
+11,weekday profile corr (leftover_kg),-0.39 (real Apr-Jun vs real Jul-Sep: 0.35),"> 0.8, unless the real weekday shape is not stable either"
+11,lag-1 autocorr (leftover_kg) real vs syn,0.09 vs -0.06,similar sign and size
+11,lag-7 autocorr (leftover_kg) real vs syn,-0.11 vs 0.23,similar sign and size
+23,weekday profile corr (plate_waste_kg),0.82 (real Apr-Jun vs real Jul-Sep: 0.50),"> 0.8, unless the real weekday shape is not stable either"
+23,lag-1 autocorr (plate_waste_kg) real vs syn,0.50 vs 0.54,similar sign and size
+23,lag-7 autocorr (plate_waste_kg) real vs syn,0.04 vs -0.12,similar sign and size
+23,weekday profile corr (leftover_kg),0.39 (real Apr-Jun vs real Jul-Sep: 0.35),"> 0.8, unless the real weekday shape is not stable either"
+23,lag-1 autocorr (leftover_kg) real vs syn,0.09 vs -0.11,similar sign and size
+23,lag-7 autocorr (leftover_kg) real vs syn,-0.11 vs 0.20,similar sign and size
+42,weekday profile corr (plate_waste_kg),0.41 (real Apr-Jun vs real Jul-Sep: 0.50),"> 0.8, unless the real weekday shape is not stable either"
+42,lag-1 autocorr (plate_waste_kg) real vs syn,0.50 vs 0.58,similar sign and size
+42,lag-7 autocorr (plate_waste_kg) real vs syn,0.04 vs -0.22,similar sign and size
+42,weekday profile corr (leftover_kg),0.43 (real Apr-Jun vs real Jul-Sep: 0.35),"> 0.8, unless the real weekday shape is not stable either"
+42,lag-1 autocorr (leftover_kg) real vs syn,0.09 vs 0.05,similar sign and size
+42,lag-7 autocorr (leftover_kg) real vs syn,-0.11 vs 0.29,similar sign and size
+101,weekday profile corr (plate_waste_kg),0.07 (real Apr-Jun vs real Jul-Sep: 0.50),"> 0.8, unless the real weekday shape is not stable either"
+101,lag-1 autocorr (plate_waste_kg) real vs syn,0.50 vs 0.50,similar sign and size
+101,lag-7 autocorr (plate_waste_kg) real vs syn,0.04 vs -0.18,similar sign and size
+101,weekday profile corr (leftover_kg),0.29 (real Apr-Jun vs real Jul-Sep: 0.35),"> 0.8, unless the real weekday shape is not stable either"
+101,lag-1 autocorr (leftover_kg) real vs syn,0.09 vs -0.07,similar sign and size
+101,lag-7 autocorr (leftover_kg) real vs syn,-0.11 vs 0.47,similar sign and size

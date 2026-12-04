@@ -1,0 +1,50 @@
+caterer_item,menu_category,vision_class,used_for_leftover_share,note
+Sambhar/Various Daal,dal_legume,dal_legume,yes,
+Chana,dal_legume,dal_legume,yes,
+Rajma,dal_legume,dal_legume,yes,
+Kadi Pakoda,dal_legume,dal_legume,yes,kadhi counted with dal
+Processed Beans,dal_legume,dal_legume,yes,
+Veg - Cooked w Gravy,sabzi,sabzi,yes,
+Veg - Cooked Dry,sabzi,sabzi,yes,
+Tofu w Gravy/Veg,sabzi,sabzi,yes,
+Soya Chaamp,sabzi,sabzi,yes,
+Manchurian Balls Veg,sabzi,sabzi,yes,
+Rice,rice,rice,yes,
+Flavored Rice - Veg,rice,rice,yes,
+Fried Rice,rice,rice,yes,
+Chapati/Phulka,flatbread,flatbread,yes,
+Stuffed Paratha,flatbread,flatbread,yes,
+Parantha Stuffings Veg,flatbread,flatbread,yes,filling for stuffed paratha
+All Indian Breads,flatbread,flatbread,yes,
+Fried Indian Bread,flatbread,flatbread,yes,puri / bhatura
+Eggs - Dry,egg_cooked,other,yes,
+Eggs - Gravy/Veg,egg_cooked,other,yes,
+Local Desserts,sweet,other,yes,
+Halwa / Indian Desserts,sweet,other,yes,
+Noodles / Pasta - Plain,grain_dish,other,yes,
+Noodles / Pasta - Veg,grain_dish,other,yes,
+Noodles / Pasta - Meat,grain_dish,other,yes,
+Indian Breakfast,grain_dish,other,yes,poha / upma
+Dosa,grain_dish,other,yes,
+Idli/Dhokla,grain_dish,other,yes,
+Porridge - Plain,grain_dish,other,yes,
+Pancakes/Waffles/Crepes,grain_dish,other,yes,
+Cold Cereal,grain_dish,other,yes,
+Onsite Prep: Sandwich/Wraps,bread_slice,other,yes,
+Bread,bread_slice,other,yes,
+Bhajjis/Pakodas,fried_snack,other,yes,
+Prepared Salad,salad,other,yes,
+Veg - Raw,salad,other,yes,
+Dressing,condiment,other,yes,
+Indian Chutneys,condiment,other,yes,
+Yoghurt,curd,curd,yes,
+Hung Curd,curd,curd,yes,
+Buttermilk/Chaas,drink,,yes,not on the thali
+Tea,drink,,yes,not on the thali
+Milk,drink,,yes,not on the thali
+Lime Juice,drink,,yes,not on the thali
+Soup - Veg,drink,,yes,not on the thali
+Fruit,fruit,other,yes,
+Bananas,fruit,other,yes,
+Food Sample,,,no,kept for food safety; not leftover
+Veg Trimmings,,,no,kitchen trim; not leftover

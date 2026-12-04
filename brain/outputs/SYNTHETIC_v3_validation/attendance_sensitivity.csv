@@ -1,0 +1,10 @@
+attendance_x,meal,diners,plate_waste_g_per_diner,pot_leftover_g_per_diner
+0.8,breakfast,3920,12.4,4.4
+0.8,lunch,5390,14.1,6.3
+0.8,dinner,5880,13.0,7.0
+1.0,breakfast,4900,10.0,3.5
+1.0,lunch,6737,11.2,5.1
+1.0,dinner,7350,10.4,5.6
+1.2,breakfast,5880,8.3,2.9
+1.2,lunch,8085,9.4,4.2
+1.2,dinner,8820,8.7,4.6

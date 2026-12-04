@@ -1,10 +1,18 @@
-# Thresholds under split/trends are first guesses; there isn't enough real data to tune them.
+# Settings for the brain. Values marked "guess" are first guesses, not tuned on real data.
 
-# Must match ../classes.yaml
-emitted_classes: [rice, flatbread, dal_legume, sabzi, curd, other]
+meals: [breakfast, lunch, dinner]
 
-# Menu class -> vision class
-menu_class_to_emitted:
+# other spellings of meal names that registers use
+meal_aliases:
+  bf: breakfast
+  b/f: breakfast
+  break fast: breakfast
+  dessert: dinner
+  desserts: dinner
+  supper: dinner
+
+# menu category -> vision class (must use the classes in ../classes.yaml)
+category_to_vision:
   rice: rice
   flatbread: flatbread
   bread_slice: other
@@ -21,47 +29,132 @@ menu_class_to_emitted:
   condiment: other
   unknown: other
 
-# Not on the thali, so no share of plate waste
-not_on_thali_classes: [drink]
+# not on the thali, so they never get a share of the bin waste
+not_on_thali: [drink]
 
-# Area -> mass factor per class. All 1.0 until we measure it.
-density: {rice: 1.0, flatbread: 1.0, dal_legume: 1.0, sabzi: 1.0, curd: 1.0, other: 1.0}
+cleaning:
+  max_kg_per_dish: 200        # a bigger number is probably grams typed as kg (guess)
+  min_headcount: 20           # fewer plates than this is probably a typo (guess)
+  outlier_z: 5.0              # robust z-score on served kg per head, per dish and meal
+  outlier_min_points: 5
 
-split:
-  min_plates: 10            # fewer ok plates than this -> low_sample
-
-trends:
-  min_appearances: 3        # fewer -> insufficient
-  last_n: 4                 # look at the last n appearances
-  m_above: 3                # above median in >= m of them -> persistent
-  margin: 0.25              # above = index > median * (1 + margin)
-
-# Repeat items: quantity notes only, never swaps
-repeat_items: [Chapati, Curd, Plain curd, Tea, Hot milk, Cold milk]
-
-menu_match_warn_below: 0.5  # warn when fewer than half a meal's dishes are on that day's printed menu
-
-paths:
-  menu: data/real/menu.csv
-  special_meals: data/real/special_meals.csv
-  dish_aliases: mappings/dish_aliases.csv
-  dish_class_overrides: mappings/dish_class_overrides.csv
-
-# SYNTHETIC data generator only. These values are assumptions.
-synthetic:
+forecast:
   seed: 42
-  plates_population: 300        # plates in the whole meal (assumed)
-  plates_sampled: [5, 25]       # photographed pairs per meal, drawn uniformly (assumed)
-  p_failed_pair: 0.05
-  p_low_conf_row: 0.05
-  take_prob: {rice: 0.9, flatbread: 0.9, dal_legume: 0.85, sabzi: 0.85, curd: 0.5, other: 0.8}
-  area_before: [0.05, 0.25]     # fraction of thali per class
-  leftover_mean_default: 0.15
-  leftover_mean_planted: 0.45
-  leftover_concentration: 6     # Beta(a, b) with a + b = this
-  mask_noise_sd: 0.01           # absolute noise on each measured area
-  true_density: {rice: 1.0, flatbread: 0.6, dal_legume: 1.2, sabzi: 1.1, curd: 1.05, other: 0.9}
-  scale_ref: image              # no thali labels yet
-  planted_dishes: [Ghiya kofta, Dal bukhara, Macaroni]
-  weeks: 8
-  start_date: "2026-08-03"      # a Monday; dates are fictional
+  backtest_months: 3          # the last 3 months are each used once as a test month
+  min_train_days: 45
+  models: [lightgbm, xgboost, random_forest, ridge]
+  ship_margin: 0.005          # an ML model must beat the best baseline WAPE by at least this (0.005 = half a point)
+  pop_window: 3               # recent popularity = mean of the dish's last 3 appearances
+
+quantiles: [0.5, 0.8, 0.9]
+
+plan:
+  default_level: 0.8          # cook at P80 unless staff pick something else
+
+bin_split:
+  ridge_lambda: 1.0           # pulls each dish's bin rate towards the overall rate (guess)
+  min_meals: 5                # fewer meals than this -> low_data
+  vision_min_conf: 0.4
+  vision_min_photos: 5
+
+flags:
+  ewma_lambda: 0.3
+  ewma_L: 3.0
+  cusum_k: 0.5
+  cusum_h: 4.0
+  min_points: 6
+  recent_days: 30             # only alarms in the last 30 days of data are reported
+  taken_not_eaten_share: 0.6  # used while leftover_level is blank: leftovers on 60% of plates (guess)
+
+menu:
+  repeat_window_days: 5       # a dish can be served at most max_in_window times in any 5 days
+  max_in_window: 1
+  staple_share: 0.8           # a dish at >= 80% of a meal's past menus is a staple and always stays
+  slot_history_days: 90       # slot pattern is learnt from the last 90 days
+  demand_weight: 0.5          # how much higher demand counts against waste (guess)
+  reject_penalty: 0.5         # extra cost per time staff removed the dish from a draft (guess)
+
+retrain:
+  min_gain: 0.01              # a challenger must beat the champion's WAPE by at least 0.01
+
+# SYNTHETIC generator only. All of these are assumptions.
+synthetic:
+  seed: 7
+  start: "2026-04-01"
+  months: 6
+  base_headcount: {breakfast: 300, lunch: 420, dinner: 400}
+  planted_high_bin: [Ghiya kofta, Dal bukhara, Macaroni]
+  planted_drop_dish: Kadhai soya     # demand falls 35% in the last month
+  photos_per_meal: 15
+  photo_months: 2                     # plate photos only for the last 2 months
+
+# SYNTHETIC generator v3 (synth_generate.py). Calibrated to the real campus export through
+# calibration/calibration_<window>.json; every number below is an ASSUMPTION the export cannot check.
+synthetic_v3:
+  seeds: [7, 11, 23, 42, 101]
+  start: "2024-04-01"
+  end: "2026-11-29"            # a Sunday, so the live plan starts on Monday 30 Nov
+  # hall capacities (students). From Ritvik, 27 Nov: hall M 2500-3000, Tejas 1200-1300, the other
+  # eleven about 700-800 each. Generic names so nothing hall-level from the export is published.
+  halls:
+    Hall_M: 2750
+    Hall_T: 1250
+    Hall_03: 750
+    Hall_04: 750
+    Hall_05: 750
+    Hall_06: 750
+    Hall_07: 750
+    Hall_08: 750
+    Hall_09: 750
+    Hall_10: 750
+    Hall_11: 750
+    Hall_12: 750
+    Hall_13: 750
+  attendance_term: {breakfast: 0.40, lunch: 0.55, dinner: 0.60}   # share of students eating, term days (guess)
+  attendance_sensitivity: 0.20  # validation reruns with attendance x0.8 and x1.2
+  # kg served per head when a category is on the menu (one dish of it)
+  portion_kg: {rice: 0.13, flatbread: 0.10, bread_slice: 0.05, dal_legume: 0.11, sabzi: 0.10, curd: 0.06,
+               grain_dish: 0.12, egg_boiled: 0.05, egg_cooked: 0.06, fried_snack: 0.04, sweet: 0.06,
+               salad: 0.03, fruit: 0.07, drink: 0.18, unknown: 0.08}
+  # share of what is served that ends in the bin, before the calibration scale (relative only)
+  plate_waste_rate: {rice: 0.12, flatbread: 0.08, bread_slice: 0.10, dal_legume: 0.10, sabzi: 0.12,
+                     curd: 0.08, grain_dish: 0.10, egg_boiled: 0.06, egg_cooked: 0.08, fried_snack: 0.15,
+                     sweet: 0.05, salad: 0.25, fruit: 0.05, drink: 0.0, unknown: 0.10}
+  popularity_sd: 0.25          # log-normal spread of hidden dish popularity inside a category
+  waste_sd: 0.30               # log-normal spread of hidden dish waste propensity
+  leftover_pop_power: 1.5      # unpopular dishes leave more in the pot: leftover ~ popularity^-1.5
+  menu_variance_share: 0.5   # at most this share of the real meal-to-meal variance comes from the menu
+  swap_prob: 0.40              # share of non-staple dishes swapped each day in the historical menu
+  special_effects:             # multipliers (guess)
+    exam: {attendance: 1.03, plate_waste: 1.05}
+    festival: {attendance: 1.00, plate_waste: 1.15}
+    holiday: {attendance: 0.60, plate_waste: 1.00}
+  planted_high_waste: [Ghiya kofta, Dal bukhara, Macaroni]
+  planted_popular: [Rajma masala, Chole, Veg biryani]
+  photos_per_meal: 30
+  photos_from: "2026-04-01"    # plate signals only from April 2026 (keeps files small)
+  plates_per_hall_meal: 25     # only with --plates
+  dish_noise_sd: {served: 0.06, leftover: 0.20}
+  headcount_noise_sd: 0.04
+  scenarios:
+    attendance_minus20: {attendance: 0.8}
+    attendance_plus20: {attendance: 1.2}
+    festival_heavy: {extra_festivals: 12}
+  scenario_from: "2026-04-01"
+
+# menu engine (menu_engine.py): forecast -> dish scores -> weekly menu with cook kg -> feedback
+menu_engine:
+  history_days: 120            # dish scores and slot pattern use this much history
+  protein_categories: [dal_legume, egg_cooked, egg_boiled]
+  protein_meals: [lunch, dinner]
+  no_consecutive_days: true    # the same dish not on two days in a row (any meal)
+  repeat_window_days: 5
+  max_in_window: 1
+  demand_weight: 0.3           # kg of extra food eaten counted against kg of waste (guess)
+  reject_penalty_kg: 5.0       # extra cost per time staff removed the dish from a draft
+  slack_penalty: 1000.0        # cost of breaking a slot or rule when no menu can meet them all
+  time_limit_s: 30
+  cost_per_kg: {rice: 45, flatbread: 40, bread_slice: 60, dal_legume: 90, sabzi: 80, curd: 70,
+                grain_dish: 60, egg_boiled: 150, egg_cooked: 150, fried_snack: 120, sweet: 150,
+                salad: 50, fruit: 80, drink: 40, unknown: 70}   # INR per kg, guess; only used with a cost cap
+  weekly_cost_cap_inr: null    # set a number to switch the cost cap on

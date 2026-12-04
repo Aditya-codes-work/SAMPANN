@@ -1,0 +1,15 @@
+feature,mean_abs_effect_g_per_head
+dish,16.75
+category,10.83
+pop_any,3.03
+pop_last,2.63
+cat_pop_last,0.59
+partner_pop,0.38
+n_prev,0.36
+weekday,0.28
+special_day,0.27
+n_same_category,0.16
+ran_out_prev,0.13
+days_since,0.1
+n_dishes,0.1
+meal,0.03

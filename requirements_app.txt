@@ -1,0 +1,6 @@
+# the app plus the brain. For the photo tabs also install vision/requirements.txt
+-r brain/requirements.txt
+streamlit>=1.50
+requests>=2.31            # Gemini comparison (optional)
+opencv-python-headless>=4.8,<5   # face check before a photo goes to Gemini
+pillow>=10

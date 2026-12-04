@@ -1,0 +1,325 @@
+date,meal,weekday,dish,category,vision_class
+2026-10-01,breakfast,Thursday,Macaroni,grain_dish,other
+2026-10-01,breakfast,Thursday,Mix veg paratha,flatbread,flatbread
+2026-10-01,breakfast,Thursday,Bread,bread_slice,other
+2026-10-01,breakfast,Thursday,Mix fruit jam,condiment,other
+2026-10-01,breakfast,Thursday,Pickle,condiment,other
+2026-10-01,breakfast,Thursday,Curd,curd,curd
+2026-10-01,breakfast,Thursday,Butter,condiment,other
+2026-10-01,breakfast,Thursday,Boiled egg,egg_boiled,other
+2026-10-01,breakfast,Thursday,Omelette,egg_cooked,other
+2026-10-01,breakfast,Thursday,Cut fruit,fruit,other
+2026-10-01,lunch,Thursday,Aloo beans,sabzi,sabzi
+2026-10-01,lunch,Thursday,Punjabi kadhi pakoda,dal_legume,dal_legume
+2026-10-01,lunch,Thursday,Plain rice,rice,rice
+2026-10-01,lunch,Thursday,Chapati,flatbread,flatbread
+2026-10-01,lunch,Thursday,Fryums,fried_snack,other
+2026-10-01,dinner,Thursday,Kadhai paneer,sabzi,sabzi
+2026-10-01,dinner,Thursday,Mix dal,dal_legume,dal_legume
+2026-10-01,dinner,Thursday,Steam rice,rice,rice
+2026-10-01,dinner,Thursday,Tandoori roti,flatbread,flatbread
+2026-10-01,dinner,Thursday,Sirka onion,salad,other
+2026-10-01,dinner,Thursday,Egg curry,egg_cooked,other
+2026-10-01,dinner,Thursday,Fruit custard,sweet,other
+2026-10-02,breakfast,Friday,Vermicelli,grain_dish,other
+2026-10-02,breakfast,Friday,Aloo bhaji,sabzi,sabzi
+2026-10-02,breakfast,Friday,Ajwaini paratha,flatbread,flatbread
+2026-10-02,breakfast,Friday,Bread,bread_slice,other
+2026-10-02,breakfast,Friday,Mix fruit jam,condiment,other
+2026-10-02,breakfast,Friday,Pickle,condiment,other
+2026-10-02,breakfast,Friday,Butter,condiment,other
+2026-10-02,breakfast,Friday,Boiled egg,egg_boiled,other
+2026-10-02,breakfast,Friday,Bhurji,egg_cooked,other
+2026-10-02,breakfast,Friday,Banana,fruit,other
+2026-10-02,lunch,Friday,Veg soya keema,sabzi,sabzi
+2026-10-02,lunch,Friday,Black chana,dal_legume,dal_legume
+2026-10-02,lunch,Friday,Mix veg raita,curd,curd
+2026-10-02,lunch,Friday,Green salad,salad,other
+2026-10-02,lunch,Friday,Chapati,flatbread,flatbread
+2026-10-02,lunch,Friday,Steamed rice,rice,rice
+2026-10-02,dinner,Friday,Malai kofta,sabzi,sabzi
+2026-10-02,dinner,Friday,Black masoor dal,dal_legume,dal_legume
+2026-10-02,dinner,Friday,Mint and onion pulao,rice,rice
+2026-10-02,dinner,Friday,Chapati,flatbread,flatbread
+2026-10-02,dinner,Friday,Sprout salad,salad,other
+2026-10-02,dinner,Friday,Ice cream,sweet,other
+2026-10-03,breakfast,Saturday,Bread pakoda,fried_snack,other
+2026-10-03,breakfast,Saturday,Aloo pyaz paratha,flatbread,flatbread
+2026-10-03,breakfast,Saturday,Bread,bread_slice,other
+2026-10-03,breakfast,Saturday,Curd,curd,curd
+2026-10-03,breakfast,Saturday,Mix fruit jam,condiment,other
+2026-10-03,breakfast,Saturday,Pickle,condiment,other
+2026-10-03,breakfast,Saturday,Butter,condiment,other
+2026-10-03,breakfast,Saturday,Boiled egg,egg_boiled,other
+2026-10-03,breakfast,Saturday,Omelette,egg_cooked,other
+2026-10-03,lunch,Saturday,Rajma masala,dal_legume,dal_legume
+2026-10-03,lunch,Saturday,Aloo beans,sabzi,sabzi
+2026-10-03,lunch,Saturday,Plain rice,rice,rice
+2026-10-03,lunch,Saturday,Chapati,flatbread,flatbread
+2026-10-03,lunch,Saturday,Green salad,salad,other
+2026-10-03,lunch,Saturday,OTC raita,curd,curd
+2026-10-03,dinner,Saturday,Mix veg handi,sabzi,sabzi
+2026-10-03,dinner,Saturday,Dal panchratan mix,dal_legume,dal_legume
+2026-10-03,dinner,Saturday,Jeera rice,rice,rice
+2026-10-03,dinner,Saturday,Chapati,flatbread,flatbread
+2026-10-03,dinner,Saturday,Three bean salad,salad,other
+2026-10-03,dinner,Saturday,Rice kheer,sweet,other
+2026-10-04,breakfast,Sunday,Veg upma,grain_dish,other
+2026-10-04,breakfast,Sunday,Sambhar,dal_legume,dal_legume
+2026-10-04,breakfast,Sunday,Uttapam,flatbread,flatbread
+2026-10-04,breakfast,Sunday,Coconut chutney,condiment,other
+2026-10-04,breakfast,Sunday,Bread,bread_slice,other
+2026-10-04,breakfast,Sunday,Mix fruit jam,condiment,other
+2026-10-04,breakfast,Sunday,Pickle,condiment,other
+2026-10-04,breakfast,Sunday,Butter,condiment,other
+2026-10-04,breakfast,Sunday,Boiled egg,egg_boiled,other
+2026-10-04,breakfast,Sunday,Bhurji,egg_cooked,other
+2026-10-04,lunch,Sunday,Bhature,flatbread,flatbread
+2026-10-04,lunch,Sunday,Chole,dal_legume,dal_legume
+2026-10-04,lunch,Sunday,Steamed rice,rice,rice
+2026-10-04,lunch,Sunday,Laccha onion,salad,other
+2026-10-04,lunch,Sunday,Green chutney,condiment,other
+2026-10-04,dinner,Sunday,White sauce pasta,grain_dish,other
+2026-10-04,dinner,Sunday,Dal makhani,dal_legume,dal_legume
+2026-10-04,dinner,Sunday,Veg fried rice,rice,rice
+2026-10-04,dinner,Sunday,Chapati,flatbread,flatbread
+2026-10-04,dinner,Sunday,Green salad,salad,other
+2026-10-04,dinner,Sunday,Gulab jamun,sweet,other
+2026-10-05,breakfast,Monday,Cornflakes,grain_dish,other
+2026-10-05,breakfast,Monday,Paneer paratha,flatbread,flatbread
+2026-10-05,breakfast,Monday,Green chutney,condiment,other
+2026-10-05,breakfast,Monday,Bread,bread_slice,other
+2026-10-05,breakfast,Monday,Mix fruit jam,condiment,other
+2026-10-05,breakfast,Monday,Pickle,condiment,other
+2026-10-05,breakfast,Monday,Butter,condiment,other
+2026-10-05,breakfast,Monday,Boiled egg,egg_boiled,other
+2026-10-05,breakfast,Monday,Bhurji,egg_cooked,other
+2026-10-05,breakfast,Monday,Banana,fruit,other
+2026-10-05,lunch,Monday,Pav bhaji,sabzi,sabzi
+2026-10-05,lunch,Monday,Pav,bread_slice,other
+2026-10-05,lunch,Monday,Veg biryani,rice,rice
+2026-10-05,lunch,Monday,Green chutney,condiment,other
+2026-10-05,lunch,Monday,Laccha onion,salad,other
+2026-10-05,dinner,Monday,Ghiya kofta,sabzi,sabzi
+2026-10-05,dinner,Monday,Dal punjabi,dal_legume,dal_legume
+2026-10-05,dinner,Monday,Steam rice,rice,rice
+2026-10-05,dinner,Monday,Fryums,fried_snack,other
+2026-10-05,dinner,Monday,Chapati,flatbread,flatbread
+2026-10-05,dinner,Monday,Jalebi,sweet,other
+2026-10-06,breakfast,Tuesday,Peanut poha,grain_dish,other
+2026-10-06,breakfast,Tuesday,Aloo paratha,flatbread,flatbread
+2026-10-06,breakfast,Tuesday,Atta bread,bread_slice,other
+2026-10-06,breakfast,Tuesday,Mix fruit jam,condiment,other
+2026-10-06,breakfast,Tuesday,Pickle,condiment,other
+2026-10-06,breakfast,Tuesday,Butter,condiment,other
+2026-10-06,breakfast,Tuesday,Plain curd,curd,curd
+2026-10-06,breakfast,Tuesday,Boiled egg,egg_boiled,other
+2026-10-06,breakfast,Tuesday,Omelette,egg_cooked,other
+2026-10-06,breakfast,Tuesday,Cut fruit,fruit,other
+2026-10-06,lunch,Tuesday,Mutter paneer,sabzi,sabzi
+2026-10-06,lunch,Tuesday,Black masoor ki dal,dal_legume,dal_legume
+2026-10-06,lunch,Tuesday,Jeera rice,rice,rice
+2026-10-06,lunch,Tuesday,Chapati,flatbread,flatbread
+2026-10-06,lunch,Tuesday,OTC raita,curd,curd
+2026-10-06,lunch,Tuesday,Green salad,salad,other
+2026-10-06,dinner,Tuesday,Kadhai soya,sabzi,sabzi
+2026-10-06,dinner,Tuesday,Dal bukhara,dal_legume,dal_legume
+2026-10-06,dinner,Tuesday,Veg pulao,rice,rice
+2026-10-06,dinner,Tuesday,Chapati,flatbread,flatbread
+2026-10-06,dinner,Tuesday,Tossed salad,salad,other
+2026-10-06,dinner,Tuesday,Suji halwa,sweet,other
+2026-10-07,breakfast,Wednesday,Bombay sandwich,bread_slice,other
+2026-10-07,breakfast,Wednesday,Dal pyaz paratha,flatbread,flatbread
+2026-10-07,breakfast,Wednesday,Bread,bread_slice,other
+2026-10-07,breakfast,Wednesday,Mix fruit jam,condiment,other
+2026-10-07,breakfast,Wednesday,Pickle,condiment,other
+2026-10-07,breakfast,Wednesday,Curd,curd,curd
+2026-10-07,breakfast,Wednesday,Butter,condiment,other
+2026-10-07,breakfast,Wednesday,Boiled egg,egg_boiled,other
+2026-10-07,breakfast,Wednesday,Bhurji,egg_cooked,other
+2026-10-07,breakfast,Wednesday,Whole fruit,fruit,other
+2026-10-07,lunch,Wednesday,Rajma raseela,dal_legume,dal_legume
+2026-10-07,lunch,Wednesday,Aloo mutter,sabzi,sabzi
+2026-10-07,lunch,Wednesday,Plain rice,rice,rice
+2026-10-07,lunch,Wednesday,Chapati,flatbread,flatbread
+2026-10-07,lunch,Wednesday,Green salad,salad,other
+2026-10-07,lunch,Wednesday,Mint and cucumber raita,curd,curd
+2026-10-07,dinner,Wednesday,Veg kohlapuri,sabzi,sabzi
+2026-10-07,dinner,Wednesday,Chana dal,dal_legume,dal_legume
+2026-10-07,dinner,Wednesday,Masala pulao,rice,rice
+2026-10-07,dinner,Wednesday,Chapati,flatbread,flatbread
+2026-10-07,dinner,Wednesday,Green salad,salad,other
+2026-10-07,dinner,Wednesday,Besan barfi,sweet,other
+2026-10-08,breakfast,Thursday,Macaroni,grain_dish,other
+2026-10-08,breakfast,Thursday,Mix veg paratha,flatbread,flatbread
+2026-10-08,breakfast,Thursday,Bread,bread_slice,other
+2026-10-08,breakfast,Thursday,Mix fruit jam,condiment,other
+2026-10-08,breakfast,Thursday,Pickle,condiment,other
+2026-10-08,breakfast,Thursday,Curd,curd,curd
+2026-10-08,breakfast,Thursday,Butter,condiment,other
+2026-10-08,breakfast,Thursday,Boiled egg,egg_boiled,other
+2026-10-08,breakfast,Thursday,Omelette,egg_cooked,other
+2026-10-08,breakfast,Thursday,Cut fruit,fruit,other
+2026-10-08,lunch,Thursday,Aloo beans,sabzi,sabzi
+2026-10-08,lunch,Thursday,Punjabi kadhi pakoda,dal_legume,dal_legume
+2026-10-08,lunch,Thursday,Plain rice,rice,rice
+2026-10-08,lunch,Thursday,Chapati,flatbread,flatbread
+2026-10-08,lunch,Thursday,Fryums,fried_snack,other
+2026-10-08,dinner,Thursday,Kadhai paneer,sabzi,sabzi
+2026-10-08,dinner,Thursday,Mix dal,dal_legume,dal_legume
+2026-10-08,dinner,Thursday,Steam rice,rice,rice
+2026-10-08,dinner,Thursday,Tandoori roti,flatbread,flatbread
+2026-10-08,dinner,Thursday,Sirka onion,salad,other
+2026-10-08,dinner,Thursday,Egg curry,egg_cooked,other
+2026-10-08,dinner,Thursday,Fruit custard,sweet,other
+2026-10-09,breakfast,Friday,Vermicelli,grain_dish,other
+2026-10-09,breakfast,Friday,Aloo bhaji,sabzi,sabzi
+2026-10-09,breakfast,Friday,Ajwaini paratha,flatbread,flatbread
+2026-10-09,breakfast,Friday,Bread,bread_slice,other
+2026-10-09,breakfast,Friday,Mix fruit jam,condiment,other
+2026-10-09,breakfast,Friday,Pickle,condiment,other
+2026-10-09,breakfast,Friday,Butter,condiment,other
+2026-10-09,breakfast,Friday,Boiled egg,egg_boiled,other
+2026-10-09,breakfast,Friday,Bhurji,egg_cooked,other
+2026-10-09,breakfast,Friday,Banana,fruit,other
+2026-10-09,lunch,Friday,Veg soya keema,sabzi,sabzi
+2026-10-09,lunch,Friday,Black chana,dal_legume,dal_legume
+2026-10-09,lunch,Friday,Mix veg raita,curd,curd
+2026-10-09,lunch,Friday,Green salad,salad,other
+2026-10-09,lunch,Friday,Chapati,flatbread,flatbread
+2026-10-09,lunch,Friday,Steamed rice,rice,rice
+2026-10-09,dinner,Friday,Malai kofta,sabzi,sabzi
+2026-10-09,dinner,Friday,Black masoor dal,dal_legume,dal_legume
+2026-10-09,dinner,Friday,Mint and onion pulao,rice,rice
+2026-10-09,dinner,Friday,Chapati,flatbread,flatbread
+2026-10-09,dinner,Friday,Sprout salad,salad,other
+2026-10-09,dinner,Friday,Ice cream,sweet,other
+2026-10-10,breakfast,Saturday,Bread pakoda,fried_snack,other
+2026-10-10,breakfast,Saturday,Aloo pyaz paratha,flatbread,flatbread
+2026-10-10,breakfast,Saturday,Bread,bread_slice,other
+2026-10-10,breakfast,Saturday,Curd,curd,curd
+2026-10-10,breakfast,Saturday,Mix fruit jam,condiment,other
+2026-10-10,breakfast,Saturday,Pickle,condiment,other
+2026-10-10,breakfast,Saturday,Butter,condiment,other
+2026-10-10,breakfast,Saturday,Boiled egg,egg_boiled,other
+2026-10-10,breakfast,Saturday,Omelette,egg_cooked,other
+2026-10-10,lunch,Saturday,Rajma masala,dal_legume,dal_legume
+2026-10-10,lunch,Saturday,Aloo beans,sabzi,sabzi
+2026-10-10,lunch,Saturday,Plain rice,rice,rice
+2026-10-10,lunch,Saturday,Chapati,flatbread,flatbread
+2026-10-10,lunch,Saturday,Green salad,salad,other
+2026-10-10,lunch,Saturday,OTC raita,curd,curd
+2026-10-10,dinner,Saturday,Mix veg handi,sabzi,sabzi
+2026-10-10,dinner,Saturday,Dal panchratan mix,dal_legume,dal_legume
+2026-10-10,dinner,Saturday,Jeera rice,rice,rice
+2026-10-10,dinner,Saturday,Chapati,flatbread,flatbread
+2026-10-10,dinner,Saturday,Three bean salad,salad,other
+2026-10-10,dinner,Saturday,Rice kheer,sweet,other
+2026-10-11,breakfast,Sunday,Veg upma,grain_dish,other
+2026-10-11,breakfast,Sunday,Sambhar,dal_legume,dal_legume
+2026-10-11,breakfast,Sunday,Uttapam,flatbread,flatbread
+2026-10-11,breakfast,Sunday,Coconut chutney,condiment,other
+2026-10-11,breakfast,Sunday,Bread,bread_slice,other
+2026-10-11,breakfast,Sunday,Mix fruit jam,condiment,other
+2026-10-11,breakfast,Sunday,Pickle,condiment,other
+2026-10-11,breakfast,Sunday,Butter,condiment,other
+2026-10-11,breakfast,Sunday,Boiled egg,egg_boiled,other
+2026-10-11,breakfast,Sunday,Bhurji,egg_cooked,other
+2026-10-11,lunch,Sunday,Bhature,flatbread,flatbread
+2026-10-11,lunch,Sunday,Chole,dal_legume,dal_legume
+2026-10-11,lunch,Sunday,Steamed rice,rice,rice
+2026-10-11,lunch,Sunday,Laccha onion,salad,other
+2026-10-11,lunch,Sunday,Green chutney,condiment,other
+2026-10-11,dinner,Sunday,White sauce pasta,grain_dish,other
+2026-10-11,dinner,Sunday,Dal makhani,dal_legume,dal_legume
+2026-10-11,dinner,Sunday,Veg fried rice,rice,rice
+2026-10-11,dinner,Sunday,Chapati,flatbread,flatbread
+2026-10-11,dinner,Sunday,Green salad,salad,other
+2026-10-11,dinner,Sunday,Gulab jamun,sweet,other
+2026-10-12,breakfast,Monday,Cornflakes,grain_dish,other
+2026-10-12,breakfast,Monday,Paneer paratha,flatbread,flatbread
+2026-10-12,breakfast,Monday,Green chutney,condiment,other
+2026-10-12,breakfast,Monday,Bread,bread_slice,other
+2026-10-12,breakfast,Monday,Mix fruit jam,condiment,other
+2026-10-12,breakfast,Monday,Pickle,condiment,other
+2026-10-12,breakfast,Monday,Butter,condiment,other
+2026-10-12,breakfast,Monday,Boiled egg,egg_boiled,other
+2026-10-12,breakfast,Monday,Bhurji,egg_cooked,other
+2026-10-12,breakfast,Monday,Banana,fruit,other
+2026-10-12,lunch,Monday,Pav bhaji,sabzi,sabzi
+2026-10-12,lunch,Monday,Pav,bread_slice,other
+2026-10-12,lunch,Monday,Veg biryani,rice,rice
+2026-10-12,lunch,Monday,Green chutney,condiment,other
+2026-10-12,lunch,Monday,Laccha onion,salad,other
+2026-10-12,dinner,Monday,Ghiya kofta,sabzi,sabzi
+2026-10-12,dinner,Monday,Dal punjabi,dal_legume,dal_legume
+2026-10-12,dinner,Monday,Steam rice,rice,rice
+2026-10-12,dinner,Monday,Fryums,fried_snack,other
+2026-10-12,dinner,Monday,Chapati,flatbread,flatbread
+2026-10-12,dinner,Monday,Jalebi,sweet,other
+2026-10-13,breakfast,Tuesday,Peanut poha,grain_dish,other
+2026-10-13,breakfast,Tuesday,Aloo paratha,flatbread,flatbread
+2026-10-13,breakfast,Tuesday,Atta bread,bread_slice,other
+2026-10-13,breakfast,Tuesday,Mix fruit jam,condiment,other
+2026-10-13,breakfast,Tuesday,Pickle,condiment,other
+2026-10-13,breakfast,Tuesday,Butter,condiment,other
+2026-10-13,breakfast,Tuesday,Plain curd,curd,curd
+2026-10-13,breakfast,Tuesday,Boiled egg,egg_boiled,other
+2026-10-13,breakfast,Tuesday,Omelette,egg_cooked,other
+2026-10-13,breakfast,Tuesday,Cut fruit,fruit,other
+2026-10-13,lunch,Tuesday,Mutter paneer,sabzi,sabzi
+2026-10-13,lunch,Tuesday,Black masoor ki dal,dal_legume,dal_legume
+2026-10-13,lunch,Tuesday,Jeera rice,rice,rice
+2026-10-13,lunch,Tuesday,Chapati,flatbread,flatbread
+2026-10-13,lunch,Tuesday,OTC raita,curd,curd
+2026-10-13,lunch,Tuesday,Green salad,salad,other
+2026-10-13,dinner,Tuesday,Kadhai soya,sabzi,sabzi
+2026-10-13,dinner,Tuesday,Dal bukhara,dal_legume,dal_legume
+2026-10-13,dinner,Tuesday,Veg pulao,rice,rice
+2026-10-13,dinner,Tuesday,Chapati,flatbread,flatbread
+2026-10-13,dinner,Tuesday,Tossed salad,salad,other
+2026-10-13,dinner,Tuesday,Suji halwa,sweet,other
+2026-10-14,breakfast,Wednesday,Bombay sandwich,bread_slice,other
+2026-10-14,breakfast,Wednesday,Dal pyaz paratha,flatbread,flatbread
+2026-10-14,breakfast,Wednesday,Bread,bread_slice,other
+2026-10-14,breakfast,Wednesday,Mix fruit jam,condiment,other
+2026-10-14,breakfast,Wednesday,Pickle,condiment,other
+2026-10-14,breakfast,Wednesday,Curd,curd,curd
+2026-10-14,breakfast,Wednesday,Butter,condiment,other
+2026-10-14,breakfast,Wednesday,Boiled egg,egg_boiled,other
+2026-10-14,breakfast,Wednesday,Bhurji,egg_cooked,other
+2026-10-14,breakfast,Wednesday,Whole fruit,fruit,other
+2026-10-14,lunch,Wednesday,Rajma raseela,dal_legume,dal_legume
+2026-10-14,lunch,Wednesday,Aloo mutter,sabzi,sabzi
+2026-10-14,lunch,Wednesday,Plain rice,rice,rice
+2026-10-14,lunch,Wednesday,Chapati,flatbread,flatbread
+2026-10-14,lunch,Wednesday,Green salad,salad,other
+2026-10-14,lunch,Wednesday,Mint and cucumber raita,curd,curd
+2026-10-14,dinner,Wednesday,Veg kohlapuri,sabzi,sabzi
+2026-10-14,dinner,Wednesday,Chana dal,dal_legume,dal_legume
+2026-10-14,dinner,Wednesday,Masala pulao,rice,rice
+2026-10-14,dinner,Wednesday,Chapati,flatbread,flatbread
+2026-10-14,dinner,Wednesday,Green salad,salad,other
+2026-10-14,dinner,Wednesday,Besan barfi,sweet,other
+2026-10-15,breakfast,Thursday,Macaroni,grain_dish,other
+2026-10-15,breakfast,Thursday,Mix veg paratha,flatbread,flatbread
+2026-10-15,breakfast,Thursday,Bread,bread_slice,other
+2026-10-15,breakfast,Thursday,Mix fruit jam,condiment,other
+2026-10-15,breakfast,Thursday,Pickle,condiment,other
+2026-10-15,breakfast,Thursday,Curd,curd,curd
+2026-10-15,breakfast,Thursday,Butter,condiment,other
+2026-10-15,breakfast,Thursday,Boiled egg,egg_boiled,other
+2026-10-15,breakfast,Thursday,Omelette,egg_cooked,other
+2026-10-15,breakfast,Thursday,Cut fruit,fruit,other
+2026-10-15,lunch,Thursday,Aloo beans,sabzi,sabzi
+2026-10-15,lunch,Thursday,Punjabi kadhi pakoda,dal_legume,dal_legume
+2026-10-15,lunch,Thursday,Plain rice,rice,rice
+2026-10-15,lunch,Thursday,Chapati,flatbread,flatbread
+2026-10-15,lunch,Thursday,Fryums,fried_snack,other
+2026-10-15,dinner,Thursday,Kadhai paneer,sabzi,sabzi
+2026-10-15,dinner,Thursday,Mix dal,dal_legume,dal_legume
+2026-10-15,dinner,Thursday,Steam rice,rice,rice
+2026-10-15,dinner,Thursday,Tandoori roti,flatbread,flatbread
+2026-10-15,dinner,Thursday,Sirka onion,salad,other
+2026-10-15,dinner,Thursday,Egg curry,egg_cooked,other
+2026-10-15,dinner,Thursday,Fruit custard,sweet,other

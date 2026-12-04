@@ -1,0 +1,3603 @@
+date,meal,dish,cooked_kg,leftover_kg,leftover_group,is_synthetic
+2026-04-01,breakfast,Bombay sandwich,18.2,6.5,,True
+2026-04-01,breakfast,Dal pyaz paratha,37.7,3.1,,True
+2026-04-01,breakfast,Bread,17.9,6.4,,True
+2026-04-01,breakfast,Plain curd,19.5,2.9,,True
+2026-04-01,breakfast,Boiled egg,17.2,2.7,,True
+2026-04-01,breakfast,Bhurji,16.8,7.5,,True
+2026-04-01,breakfast,Whole fruit,25.6,10.2,,True
+2026-04-01,breakfast,Tea,61.4,25.1,,True
+2026-04-01,breakfast,Hot milk,66.8,26.1,,True
+2026-04-01,lunch,Punjabi kadhi pakoda,46.1,0.6,,True
+2026-04-01,lunch,Aloo mutter,38.0,Nil,,True
+2026-04-01,lunch,Plain rice,67.4,3.0,,True
+2026-04-01,lunch,Chapati,47.0,8.9,,True
+2026-04-01,lunch,Laccha onion,14.8,6.3,,True
+2026-04-01,lunch,Mint and cucumber raita,28.8,5.4,,True
+2026-04-01,dinner,Veg kohlapuri,46.9,8.5,,True
+2026-04-01,dinner,Black masoor dal,59.7,12.3,,True
+2026-04-01,dinner,Steam rice,59.7,1.8,,True
+2026-04-01,dinner,Chapati,52.6,13.1,,True
+2026-04-01,dinner,Green salad,13.7,Nil,,True
+2026-04-01,dinner,Fruit custard,31.2,6.1,,True
+2026-04-02,breakfast,Macaroni,45.4,6.6,,True
+2026-04-02,breakfast,Mix veg paratha,32.2,Nil,,True
+2026-04-02,breakfast,Bread,15.9,5.4,,True
+2026-04-02,breakfast,Curd,18.1,0.8,,True
+2026-04-02,breakfast,Boiled egg,18.1,4.8,,True
+2026-04-02,breakfast,Omelette,16.3,Nil,,True
+2026-04-02,breakfast,Cut fruit,24.0,6.9,,True
+2026-04-02,breakfast,Tea,60.5,34.3,,True
+2026-04-02,breakfast,Hot milk,56.0,19.1,,True
+2026-04-02,lunch,Aloo beans,44.7,3.9,,True
+2026-04-02,lunch,Punjabi kadhi pakoda,51.2,Nil,,True
+2026-04-02,lunch,Plain rice,54.4,Nil,,True
+2026-04-02,lunch,Chapati,45.7,7.2,,True
+2026-04-02,lunch,Fryums,19.1,6.3,,True
+2026-04-02,dinner,Kadhai paneer,42.6,Nil,,True
+2026-04-02,dinner,Mix dal,44.8,13.2,,True
+2026-04-02,dinner,Veg pulao,63.3,12.6,,True
+2026-04-02,dinner,Tandoori roti,42.0,7.3,,True
+2026-04-02,dinner,Sirka onion,12.3,Nil,,True
+2026-04-02,dinner,Egg curry,18.5,Nil,,True
+2026-04-02,dinner,Fruit custard,27.5,2.0,,True
+2026-04-03,breakfast,Vermicelli,48.2,4000 g,,True
+2026-04-03,breakfast,Aloo bhaji,33.2,7.2,,True
+2026-04-03,breakfast,Ajwaini paratha,35.2,10.6,,True
+2026-04-03,breakfast,Bread,15.3,3.8,,True
+2026-04-03,breakfast,Boiled egg,17.8,4.6,,True
+2026-04-03,breakfast,Bhurji,17.3,7.3,,True
+2026-04-03,breakfast,Banana,28.4,11.6,,True
+2026-04-03,breakfast,Tea,60.6,29.0,,True
+2026-04-03,breakfast,Hot milk,68.7,29.9,,True
+2026-04-03,lunch,Veg soya keema,45.6,19.0,,True
+2026-04-03,lunch,Black chana,44.7,0.8,,True
+2026-04-03,lunch,Mix veg raita,33.4,10.3,,True
+2026-04-03,lunch,Laccha onion,15.5,7.0,,True
+2026-04-03,lunch,Chapati,46.9,1.1,,True
+2026-04-03,lunch,Veg biryani,57.0,19.4,,True
+2026-04-03,dinner,Malai kofta,41.9,2.5,,True
+2026-04-03,dinner,Black masoor dal,47.0,2.6,,True
+2026-04-03,dinner,Jeera rice,53.1,Nil,,True
+2026-04-03,dinner,Chapati,50.7,10.0,,True
+2026-04-03,dinner,Sprout salad,13.2,Nil,,True
+2026-04-03,dinner,Fruit custard,29.6,0.1,,True
+2026-04-04,breakfast,Bread pakoda,13.4,12.7,g1,True
+2026-04-04,breakfast,  aloo pyaz paratha ,35.1,12.7,g1,True
+2026-04-04,breakfast,Bread,20.0,8.3,,True
+2026-04-04,breakfast,Plain curd,21.4,0.6,,True
+2026-04-04,breakfast,Boiled egg,19.6,5.4,,True
+2026-04-04,breakfast,Omelette,19.2,Nil,,True
+2026-04-04,breakfast,Tea,60.3,25.4,,True
+2026-04-04,breakfast,Hot milk,64.5,17.8,,True
+2026-04-04,lunch,Rajma masala,52.0,Nil,,True
+2026-04-04,lunch,Aloo beans,52.2,12.3,,True
+2026-04-04,lunch,Plain rice,68.7,13.3,,True
+2026-04-04,lunch,Chapati,47.4,7.0,,True
+2026-04-04,lunch,Green salad,11.9,Nil,,True
+2026-04-04,lunch,Mint and cucumber raita,24.1,Nil,,True
+2026-04-04,dinner,Kadhai paneer,39.4,Nil,,True
+2026-04-04,dinner,Dal panchratan mix,42.2,17.6,,True
+2026-04-04,dinner,Steam rice,48.1,Nil,,True
+2026-04-04,dinner,Chapati,38.7,2.6,,True
+2026-04-04,dinner,Three bean salad,10.4,Nil,,True
+2026-04-04,dinner,Rice kheer,23.6,4.1,,True
+2026-04-05,breakfast,Cornflakes,34.3,0.2,,True
+2026-04-05,breakfast,Sambhar,32.3,Nil,,True
+2026-04-05,breakfast,Uttapam,27.5,Nil,,True
+2026-04-05,breakfast,Bread,13.5,3.9,,True
+2026-04-05,breakfast,Boiled egg,17.2,5.4,,True
+2026-04-05,breakfast,Bhurji,15.0,6.3,,True
+2026-04-05,breakfast,Tea,47.4,22.0,,True
+2026-04-05,breakfast,Hot milk,54.0,20.1,,True
+2026-04-05,lunch,Bhature,43.2,Nil,,True
+2026-04-05,lunch,Rajma raseela,52.4,10.4,,True
+2026-04-05,lunch,Veg biryani,63.7,20.2,,True
+2026-04-05,lunch,Laccha onion,12.6,0.9,,True
+2026-04-05,dinner,White sauce pasta,51.5,5.3,,True
+2026-04-05,dinner,Dal makhani,45.8,Nil,,True
+2026-04-05,dinner,Jeera rice,49.1,Nil,,True
+2026-04-05,dinner,Chapati,44.6,6.5,,True
+2026-04-05,dinner,Green salad,11.9,Nil,,True
+2026-04-05,dinner,Jalebi,22.3,Nil,,True
+2026-04-06,breakfast,Cornflakes,41.8,5.9,,True
+2026-04-06,breakfast,Paneer paratha,33.3,5.4,,True
+2026-04-06,breakfast,Bread,17.5,4.4,,True
+2026-04-06,breakfast,Boiled egg,20.1,5.9,,True
+2026-04-06,breakfast,Bhurji,19.3,8.2,,True
+2026-04-06,breakfast,Banana,22.6,7.2,,True
+2026-04-06,breakfast,Tea,66.0,34.8,,True
+2026-04-06,breakfast,Hot milk,62.6,22.3,,True
+2026-04-06,lunch,Pav bhaji,50.0,17.3,,True
+2026-04-06,lunch,Pav,24.0,2.2,,True
+2026-04-06,lunch,Veg biryani,72.6,32.0,,True
+2026-04-06,lunch,Laccha onion,16.4,8.1,,True
+2026-04-06,dinner,Ghiya kofta,40.6,3.4,,True
+2026-04-06,dinner,Dal punjabi,42.6,Nil,,True
+2026-04-06,dinner,Steam rice,67.4,13.0,,True
+2026-04-06,dinner,Fryums,19.2,5.6,,True
+2026-04-06,dinner,Chapati,51.6,5.6,,True
+2026-04-06,dinner,Jalebi,26.7,2.5,,True
+2026-04-07,breakfast,Veg upma,40.0,7.6,,True
+2026-04-07,breakfast,Aloo paratha,34.8,6.4,,True
+2026-04-07,breakfast,Atta bread,19.0,4.7,,True
+2026-04-07,breakfast,Curd,16.3,0.5,,True
+2026-04-07,breakfast,Boiled egg,16.0,1.3,,True
+2026-04-07,breakfast,Omelette,15.8,Nil,,True
+2026-04-07,breakfast,Cut fruit,27.3,7.2,,True
+2026-04-07,breakfast,Tea,74.2,41.2,,True
+2026-04-07,breakfast,Hot milk,60.4,17.5,,True
+2026-04-07,lunch,Mutter paneer,51.9,4.0,,True
+2026-04-07,lunch,Black masoor ki dal,46.5,Nil,,True
+2026-04-07,lunch,Jeera rice,58.5,Nil,,True
+2026-04-07,lunch,Chapati,47.7,8.1,,True
+2026-04-07,lunch,OTC raita,29.8,Nil,,True
+2026-04-07,lunch,Green salad,12.2,Nil,,True
+2026-04-07,dinner,Kadhai soya,50.1,8.1,,True
+2026-04-07,dinner,Dal bukhara,51.9,8.0,,True
+2026-04-07,dinner,Masala pulao,68.6,35.8,,True
+2026-04-07,dinner,Chapati,44.1,6.1,,True
+2026-04-07,dinner,Tossed salad,15.4,3.4,,True
+2026-04-07,dinner,Suji halwa,25.3,3.0,,True
+2026-04-08,breakfast,  bombay sandwich ,22.8,10.5,,True
+2026-04-08,breakfast,Dal pyaz paratha,39.1,6.6,,True
+2026-04-08,breakfast,Bread,18.4,8.1,,True
+2026-04-08,breakfast,Plain curd,22.8,3.7,,True
+2026-04-08,breakfast,Boiled egg,17.8,2.4,,True
+2026-04-08,breakfast,Bhurji,15.3,4.4,,True
+2026-04-08,breakfast,Whole fruit,30.7,10.8,,True
+2026-04-08,breakfast,Tea,71.7,42.5,,True
+2026-04-08,breakfast,Hot milk,63.9,17.4,,True
+2026-04-08,lunch,Punjabi kadhi pakoda,56.1,4.3,,True
+2026-04-08,lunch,Aloo mutter,54.1,8.7,,True
+2026-04-08,lunch,Plain rice,55.9,Nil,,True
+2026-04-08,lunch,Chapati,46.4,4.0,,True
+2026-04-08,lunch,Laccha onion,13.7,5.3,,True
+2026-04-08,lunch,Mint and cucumber raita,34.5,5.0,,True
+2026-04-08,dinner,Veg kohlapuri,52.9,18.6,,True
+2026-04-08,dinner,Black masoor dal,52.6,12.1,,True
+2026-04-08,dinner,Steam rice,59.8,8.2,,True
+2026-04-08,dinner,Chapati,46.5,4.0,,True
+2026-04-08,dinner,Green salad,12.5,Nil,,True
+2026-04-08,dinner,Fruit custard,28.3,1.0,,True
+2026-04-09,breakfast,Macaroni,44.8,Nil,,True
+2026-04-09,breakfast,Mix veg paratha,29.9,Nil,,True
+2026-04-09,breakfast,Bread,19.8,6.3,,True
+2026-04-09,breakfast,Curd,21.6,Nil,,True
+2026-04-09,breakfast,Boiled egg,15.7,1.6,,True
+2026-04-09,breakfast,Omelette,17.8,Nil,,True
+2026-04-09,breakfast,Cut fruit,26.0,2.5,,True
+2026-04-09,breakfast,Tea,60.8,29.4,,True
+2026-04-09,breakfast,Hot milk,76.9,34.9,,True
+2026-04-09,lunch,Aloo beans,46.4,11.2,,True
+2026-04-09,lunch,Punjabi kadhi pakoda,48.3,1.0,,True
+2026-04-09,lunch,Plain rice,69.7,8900 g,,True
+2026-04-09,lunch,Chapati,44.0,4.6,,True
+2026-04-09,lunch,Fryums,17.1,4.4,,True
+2026-04-09,dinner,Kadhai paneer,48.3,5.1,,True
+2026-04-09,dinner,Mix dal,48.5,17.7,,True
+2026-04-09,dinner,Veg pulao,52.6,3.8,,True
+2026-04-09,dinner,Tandoori roti,40.7,5.7,,True
+2026-04-09,dinner,Sirka onion,11.7,Nil,,True
+2026-04-09,dinner,Egg curry,23.5,3.2,,True
+2026-04-09,dinner,Fruit custard,22.3,Nil,,True
+2026-04-10,breakfast,Vermicelli,40.0,Nil,,True
+2026-04-10,breakfast,Aloo bhaji,37.5,12.6,,True
+2026-04-10,breakfast,Ajwaini paratha,33.8,11.0,,True
+2026-04-10,breakfast,Bread,17.9,5.0,,True
+2026-04-10,breakfast,Boiled egg,15.1,2.0,,True
+2026-04-10,breakfast,Bhurji,16.9,7.7,,True
+2026-04-10,breakfast,Banana,22.6,7.4,,True
+2026-04-10,breakfast,Tea,68.8,34.2,,True
+2026-04-10,breakfast,Hot milk,60.9,15.0,,True
+2026-04-10,lunch,Veg soya keema,46.3,17.4,,True
+2026-04-10,lunch,Black chana,50.9,6.3,,True
+2026-04-10,lunch,Mix veg raita,30.7,6.6,,True
+2026-04-10,lunch,Laccha onion,16.6,6.3,,True
+2026-04-10,lunch,Chapati,49.8,4.3,,True
+2026-04-10,lunch,Veg biryani,61.5,11.3,,True
+2026-04-10,dinner,Malai kofta,49.8,12.5,,True
+2026-04-10,dinner,Black masoor dal,59.0,12.7,,True
+2026-04-10,dinner,Jeera rice,65.5,1.0,,True
+2026-04-10,dinner,Chapati,46.1,3.4,,True
+2026-04-10,dinner,Sprout salad,14.6,Nil,,True
+2026-04-10,dinner,Fruit custard,35.1,4.3,,True
+2026-04-11,breakfast,Bread pakoda,15.6,3.1,,True
+2026-04-11,breakfast,Aloo pyaz paratha,36.5,13.9,,True
+2026-04-11,breakfast,Bread,16.0,1.7,,True
+2026-04-11,breakfast,Plain curd,19.7,Nil,,True
+2026-04-11,breakfast,Boiled egg,18.1,6.1,,True
+2026-04-11,breakfast,Omelette,20.3,Nil,,True
+2026-04-11,breakfast,Tea,67.2,30.2,,True
+2026-04-11,breakfast,Hot milk,57.6,11.2,,True
+2026-04-11,lunch,Rajma masala,51.1,Nil,,True
+2026-04-11,lunch,Aloo beans,41.8,2.2,,True
+2026-04-11,lunch,Plain rice,62.5,9.4,,True
+2026-04-11,lunch,Chapati,51.0,10.3,,True
+2026-04-11,lunch,Green salad,14.4,Nil,,True
+2026-04-11,lunch,Mint and cucumber raita,27.0,2.2,,True
+2026-04-11,dinner,Kadhai paneer,37.2,Nil,,True
+2026-04-11,dinner,Dal panchratan mix,38.9,11.4,,True
+2026-04-11,dinner,Steam rice,55.1,8.5,,True
+2026-04-11,dinner,Chapati,37.7,5.4,,True
+2026-04-11,dinner,Three bean salad,10.7,Nil,,True
+2026-04-11,dinner,Rice kheer,24.2,0.3,,True
+2026-04-12,breakfast,Cornflakes,37.9,8.4,,True
+2026-04-12,breakfast,Sambhar,25.6,Nil,,True
+2026-04-12,breakfast,Uttapam,22.5,Nil,,True
+2026-04-12,breakfast,Bread,12.1,2.9,,True
+2026-04-12,breakfast,Boiled egg,11.2,0.2,,True
+2026-04-12,breakfast,Bhurji,13.9,6.2,,True
+2026-04-12,breakfast,Tea,49.0,25.1,,True
+2026-04-12,breakfast,Hot milk,49.6,12.5,,True
+2026-04-12,lunch,Bhature,42.6,4.1,,True
+2026-04-12,lunch,Rajma raseela,45.9,12.4,,True
+2026-04-12,lunch,Veg biryani,51.9,14.1,,True
+2026-04-12,lunch,Laccha onion,16.0,6.7,,True
+2026-04-12,dinner,White sauce pasta,42.4,Nil,,True
+2026-04-12,dinner,Dal makhani,45.7,5.7,,True
+2026-04-12,dinner,Jeera rice,51.7,Nil,,True
+2026-04-12,dinner,chapathi,47.7,12.6,,True
+2026-04-12,dinner,Green salad,11.8,0.8,,True
+2026-04-12,dinner,Jalebi,27.7,3.3,,True
+2026-04-13,breakfast,Cornflakes,35.0,Nil,,True
+2026-04-13,breakfast,Paneer paratha,36.8,8.2,,True
+2026-04-13,breakfast,Bread,19.6,7.2,,True
+2026-04-13,breakfast,Boiled egg,18.3,1.4,,True
+2026-04-13,breakfast,Bhurji,21.6,12.2,,True
+2026-04-13,breakfast,Banana,30.8,16.4,,True
+2026-04-13,breakfast,Tea,59.7,24.6,,True
+2026-04-13,breakfast,Hot milk,72.7,31.4,,True
+2026-04-13,lunch,Pav bhaji,57.5,23.6,,True
+2026-04-13,lunch,Pav,26.1,6.0,,True
+2026-04-13,lunch,Veg biryani,56.8,15.7,,True
+2026-04-13,lunch,Laccha onion,14.3,5.8,,True
+2026-04-13,dinner,Ghiya kofta,45.5,8.7,,True
+2026-04-13,dinner,Dal punjabi,51.5,8.2,,True
+2026-04-13,dinner,Steam rice,62.2,17.8,,True
+2026-04-13,dinner,Fryums,14.8,3.0,,True
+2026-04-13,dinner,Chapati,39.9,0.6,,True
+2026-04-13,dinner,Jalebi,29.8,6.8,,True
+2026-04-14,breakfast,Veg upma,42.6,9.4,,True
+2026-04-14,breakfast,Aloo paratha,36.9,5.5,,True
+2026-04-14,breakfast,Atta bread,18.5,4.2,,True
+2026-04-14,breakfast,Curd,20.1,Nil,,True
+2026-04-14,breakfast,Boiled egg,17.2,5.1,,True
+2026-04-14,breakfast,Omelette,18.4,Nil,,True
+2026-04-14,breakfast,Cut fruit,21.1,0.4,,True
+2026-04-14,breakfast,Tea,63.6,34.2,,True
+2026-04-14,breakfast,Hot milk,53.6,10.7,,True
+2026-04-14,lunch,Mutter paneer,48.2,5.3,,True
+2026-04-14,lunch,Black masoor ki dal,49.5,7.5,,True
+2026-04-14,lunch,Jeera rice,66.8,Nil,,True
+2026-04-14,lunch,Chapati,47.2,3.6,,True
+2026-04-14,lunch,OTC raita,32.0,Nil,,True
+2026-04-14,lunch,Green salad,16.2,2.5,,True
+2026-04-14,dinner,Kadhai soya,45.0,22.2,g1,True
+2026-04-14,dinner,Dal bukhara,55.1,22.2,g1,True
+2026-04-14,dinner,Masala pulao,57.6,24.9,,True
+2026-04-14,dinner,Chapati,42.1,0.9,,True
+2026-04-14,dinner,Tossed salad,14.1,4.4,,True
+2026-04-14,dinner,Suji halwa,32.4,9.5,,True
+2026-04-15,breakfast,Bombay sandwich,18.4,6.8,,True
+2026-04-15,breakfast,  dal pyaz paratha ,35.8,4.9,,True
+2026-04-15,breakfast,Bread,18.3,8.8,,True
+2026-04-15,breakfast,Plain curd,19.2,0.1,,True
+2026-04-15,breakfast,Boiled egg,19.9,4.0,,True
+2026-04-15,breakfast,Bhurji,18.6,7.0,,True
+2026-04-15,breakfast,Whole fruit,25.1,6.4,,True
+2026-04-15,breakfast,Tea,57.6,29.2,,True
+2026-04-15,breakfast,Hot milk,64.5,21.5,,True
+2026-04-15,lunch,Punjabi kadhi pakoda,58.1,16.5,,True
+2026-04-15,lunch,Aloo mutter,46.2,5.1,,True
+2026-04-15,lunch,Plain rice,60.3,Nil,,True
+2026-04-15,lunch,Chapati,43.4,Nil,,True
+2026-04-15,lunch,Laccha onion,13.1,3.5,,True
+2026-04-15,lunch,Mint and cucumber raita,29.3,3.0,,True
+2026-04-15,dinner,Veg kohlapuri,41.9,1.2,,True
+2026-04-15,dinner,Black masoor dal,49.4,Nil,,True
+2026-04-15,dinner,Steam rice,56.6,0.3,,True
+2026-04-15,dinner,Chapati,50.8,12.3,,True
+2026-04-15,dinner,  green salad ,14.6,Nil,,True
+2026-04-15,dinner,Fruit custard,35.2,10.0,,True
+2026-04-16,breakfast,Macaroni,46.2,Nil,,True
+2026-04-16,breakfast,Mix veg paratha,36.3,Nil,,True
+2026-04-16,breakfast,Bread,15.7,Nil,,True
+2026-04-16,breakfast,Curd,19.1,Nil,,True
+2026-04-16,breakfast,Boiled egg,19.0,4.4,,True
+2026-04-16,breakfast,Omelette,15.4,Nil,,True
+2026-04-16,breakfast,Cut fruit,24.7,2.5,,True
+2026-04-16,breakfast,Tea,65.6,34.5,,True
+2026-04-16,breakfast,Hot milk,56.6,6.0,,True
+2026-04-16,lunch,Aloo beans,57.4,13.6,,True
+2026-04-16,lunch,Punjabi kadhi pakoda,56.0,5.5,,True
+2026-04-16,lunch,Plain rice,57.3,Nil,,True
+2026-04-16,lunch,Chapati,50.0,6.6,,True
+2026-04-16,lunch,Fryums,22.0,6.8,,True
+2026-04-16,dinner,Kadhai paneer,49.3,5.2,,True
+2026-04-16,dinner,Mix dal,55.4,22.0,,True
+2026-04-16,dinner,Veg pulao,57.5,11.8,,True
+2026-04-16,dinner,Tandoori roti,43.8,14.8,,True
+2026-04-16,dinner,Sirka onion,12.9,Nil,,True
+2026-04-16,dinner,Egg curry,20.4,0.7,,True
+2026-04-16,dinner,Fruit custard,24.7,3.1,,True
+2026-04-17,breakfast,Vermicelli,40.8,Nil,,True
+2026-04-17,breakfast,Aloo bhaji,32.9,8.3,,True
+2026-04-17,breakfast,Ajwaini paratha,31.0,9.3,,True
+2026-04-17,breakfast,Bread,17.4,3.7,,True
+2026-04-17,breakfast,Boiled egg,14.3,Nil,,True
+2026-04-17,breakfast,Bhurji,18.4,9.2,,True
+2026-04-17,breakfast,Banana,26.1,10.2,,True
+2026-04-17,breakfast,Tea,62.4,31.8,,True
+2026-04-17,breakfast,Hot milk,57.1,17.6,,True
+2026-04-17,lunch,Veg soya keema,53.2,28.2,,True
+2026-04-17,lunch,Black chana,50.9,3.0,,True
+2026-04-17,lunch,Mix veg raita,28.5,8.0,,True
+2026-04-17,lunch,Laccha onion,13.8,3.7,,True
+2026-04-17,lunch,Chapati,53.1,15.2,,True
+2026-04-17,lunch,Veg biryani,62.3,23.4,,True
+2026-04-17,dinner,Malai kofta,47.0,4.7,,True
+2026-04-17,dinner,Black masoor dal,46.0,Nil,,True
+2026-04-17,dinner,Jeera rice,63.0,0.2,,True
+2026-04-17,dinner,Chapati,44.3,3.2,,True
+2026-04-17,dinner,Sprout salad,13.7,Nil,,True
+2026-04-17,dinner,Fruit custard,25.5,4.1,,True
+2026-04-18,breakfast,Bread pakoda,14.3,4.1,,True
+2026-04-18,breakfast,Aloo pyaz paratha,32.4,8.7,,True
+2026-04-18,breakfast,Bread,16.2,5.5,,True
+2026-04-18,breakfast,Plain curd,19.8,1.9,,True
+2026-04-18,breakfast,Boiled egg,19.2,6.3,,True
+2026-04-18,breakfast,Omelette,13.3,Nil,,True
+2026-04-18,breakfast,Tea,51.2,24.1,,True
+2026-04-18,breakfast,Hot milk,56.9,10.2,,True
+2026-04-18,lunch,Rajma masala,49.6,0.2,,True
+2026-04-18,lunch,Aloo beans,44.9,Nil,,True
+2026-04-18,lunch,Plain rice,57.3,5.4,,True
+2026-04-18,lunch,Chapati,40.0,Nil,,True
+2026-04-18,lunch,Green salad,14.6,1.5,,True
+2026-04-18,lunch,Mint and cucumber raita,25.5,Nil,,True
+2026-04-18,dinner,Kadhai paneer,41.1,Nil,,True
+2026-04-18,dinner,Dal panchratan mix,50.4,25.6,,True
+2026-04-18,dinner,Steam rice,56.1,9.7,,True
+2026-04-18,dinner,Chapati,47.1,11.9,,True
+2026-04-18,dinner,Three bean salad,16.0,4.4,,True
+2026-04-18,dinner,Rice kheer,27.6,7.1,,True
+2026-04-19,breakfast,Cornflakes,39.6,9.5,,True
+2026-04-19,breakfast,Sambhar,31.4,3.5,,True
+2026-04-19,breakfast,  uttapam ,24.1,Nil,,True
+2026-04-19,breakfast,Bread,15.9,6.8,,True
+2026-04-19,breakfast,Boiled egg,14.0,2.0,,True
+2026-04-19,breakfast,Bhurji,12.2,5.0,,True
+2026-04-19,breakfast,Tea,55.2,32.5,,True
+2026-04-19,breakfast,Hot milk,52.7,17.0,,True
+2026-04-19,lunch,Bhature,57.0,13.2,,True
+2026-04-19,lunch,Rajma raseela,48.8,8.8,,True
+2026-04-19,lunch,Veg biryani,69.2,30.3,,True
+2026-04-19,lunch,Laccha onion,15.9,5.2,,True
+2026-04-19,dinner,White sauce pasta,45.1,Nil,,True
+2026-04-19,dinner,Dal makhani,45.7,Nil,,True
+2026-04-19,dinner,Jeera rice,49.5,3.4,,True
+2026-04-19,dinner,Chapati,40.5,Nil,,True
+2026-04-19,dinner,Green salad,11.4,Nil,,True
+2026-04-19,dinner,Jalebi,26.5,Nil,,True
+2026-04-20,breakfast,Cornflakes,46.0,7.1,,True
+2026-04-20,breakfast,Paneer paratha,40.6,13.2,,True
+2026-04-20,breakfast,Bread,20.7,6.9,,True
+2026-04-20,breakfast,Boiled egg,17.9,1.4,,True
+2026-04-20,breakfast,Bhurji,15.0,6.2,,True
+2026-04-20,breakfast,Banana,19.8,4.2,,True
+2026-04-20,breakfast,Tea,69.2,41.7,,True
+2026-04-20,breakfast,Hot milk,63.1,15.1,,True
+2026-04-20,lunch,Pav bhaji,55.9,24.5,,True
+2026-04-20,lunch,Pav,28.8,8.9,,True
+2026-04-20,lunch,Veg biryani,62.3,25.7,,True
+2026-04-20,lunch,Laccha onion,13.0,3.4,,True
+2026-04-20,dinner,Ghiya kofta,47.1,7.8,,True
+2026-04-20,dinner,Dal punjabi,50.6,3.8,,True
+2026-04-20,dinner,Steam rice,55.5,0.8,,True
+2026-04-20,dinner,Fryums,17.0,2.0,,True
+2026-04-20,dinner,Chapati,46.1,10.7,,True
+2026-04-20,dinner,Jalebi,29.7,5.6,,True
+2026-04-21,breakfast,Veg upma,42.9,10.8,,True
+2026-04-21,breakfast,Aloo paratha,36.9,7.6,,True
+2026-04-21,breakfast,Atta bread,17.6,2.5,,True
+2026-04-21,breakfast,Curd,21.4,3.1,,True
+2026-04-21,breakfast,Boiled egg,18.0,3.9,,True
+2026-04-21,breakfast,Omelette,16.2,Nil,,True
+2026-04-21,breakfast,Cut fruit,25.1,4.5,,True
+2026-04-21,breakfast,Tea,65.4,28.5,,True
+2026-04-21,breakfast,Hot milk,73.5,24.0,,True
+2026-04-21,lunch,Mutter paneer,49.4,3.7,,True
+2026-04-21,lunch,Black masoor ki dal,48.0,5.3,,True
+2026-04-21,lunch,Jeera rice,62.5,1.7,,True
+2026-04-21,lunch,Chapati,54.5,5.3,,True
+2026-04-21,lunch,OTC raita,31.5,Nil,,True
+2026-04-21,lunch,Green salad,13.1,Nil,,True
+2026-04-21,dinner,Kadhai soya,41.9,Nil,,True
+2026-04-21,dinner,Dal bukhara,52.4,16.2,,True
+2026-04-21,dinner,Masala pulao,60.0,27.7,,True
+2026-04-21,dinner,Chapati,46.8,5.5,,True
+2026-04-21,dinner,Tossed salad,14.9,3.4,,True
+2026-04-21,dinner,Suji halwa,28.8,2.2,,True
+2026-04-22,breakfast,Bombay sandwich,18.7,9.3,,True
+2026-04-22,breakfast,Dal pyaz paratha,38.2,7.2,,True
+2026-04-22,breakfast,Bread,16.4,6.4,,True
+2026-04-22,breakfast,Plain curd,18.3,Nil,,True
+2026-04-22,breakfast,Boiled egg,16.3,2.9,,True
+2026-04-22,breakfast,Bhurji,15.7,4.4,,True
+2026-04-22,breakfast,Whole fruit,24.8,2.3,,True
+2026-04-22,breakfast,Tea,62.6,30.1,,True
+2026-04-22,breakfast,Hot milk,69.4,30.4,,True
+2026-04-22,lunch,Punjabi kadhi pakoda,47.1,7.3,,True
+2026-04-22,lunch,Aloo mutter,42.3,Nil,,True
+2026-04-22,lunch,Plain rice,57.5,6.7,,True
+2026-04-22,lunch,Chapati,45.6,4.0,,True
+2026-04-22,lunch,Laccha onion,15.7,7.6,,True
+2026-04-22,lunch,Mint and cucumber raita,25.3,Nil,,True
+2026-04-22,dinner,Veg kohlapuri,48.0,28.0,g1,True
+2026-04-22,dinner,Black masoor dal,59.3,28.0,g1,True
+2026-04-22,dinner,Steam rice,55.4,Nil,,True
+2026-04-22,dinner,Chapati,52.4,11.2,,True
+2026-04-22,dinner,Green salad,12.7,Nil,,True
+2026-04-22,dinner,Fruit custard,30.1,2.4,,True
+2026-04-23,breakfast,Macaroni,39.4,Nil,,True
+2026-04-23,breakfast,Mix veg paratha,31.7,Nil,,True
+2026-04-23,breakfast,Bread,17.5,6.0,,True
+2026-04-23,breakfast,Curd,21.3,4.4,,True
+2026-04-23,breakfast,Boiled egg,15.3,0.9,,True
+2026-04-23,breakfast,Omelette,18.0,Nil,,True
+2026-04-23,breakfast,Cut fruit,25.9,3.9,,True
+2026-04-23,breakfast,Tea,65.7,33.7,,True
+2026-04-23,breakfast,Hot milk,63.2,17.9,,True
+2026-04-23,lunch,Aloo beans,49.4,8.7,,True
+2026-04-23,lunch,Punjabi kadhi pakoda,48.6,1.1,,True
+2026-04-23,lunch,Plain rice,65.6,6.4,,True
+2026-04-23,lunch,Chapati,44.0,4.8,,True
+2026-04-23,lunch,Fryums,21.3,3.4,,True
+2026-04-23,dinner,Kadhai paneer,39.4,Nil,,True
+2026-04-23,dinner,Mix dal,51.5,16.7,,True
+2026-04-23,dinner,Veg pulao,68.0,24.0,,True
+2026-04-23,dinner,Tandoori roti,50.7,16.5,,True
+2026-04-23,dinner,Sirka onion,16.8,4.4,,True
+2026-04-23,dinner,Egg curry,27.9,6.7,,True
+2026-04-23,dinner,Fruit custard,24.9,1.8,,True
+2026-04-24,breakfast,Vermicelli,49.2,3.9,,True
+2026-04-24,breakfast,Aloo bhaji,30.4,5.7,,True
+2026-04-24,breakfast,Ajwaini paratha,35.6,13.2,,True
+2026-04-24,breakfast,Bread,14.8,3.9,,True
+2026-04-24,breakfast,Boiled egg,17.2,2.4,,True
+2026-04-24,breakfast,Bhurji,18.4,9.7,,True
+2026-04-24,breakfast,Banana,21.1,6.7,,True
+2026-04-24,breakfast,Tea,59.1,26.5,,True
+2026-04-24,breakfast,Hot milk,66.4,25.5,,True
+2026-04-24,lunch,Veg soya keema,53.0,23.1,,True
+2026-04-24,lunch,Black chana,44.7,Nil,,True
+2026-04-24,lunch,Mix veg raita,25.8,2.1,,True
+2026-04-24,lunch,Laccha onion,16.1,7.2,,True
+2026-04-24,lunch,Chapati,44.9,Nil,,True
+2026-04-24,lunch,Veg biryani,52.9,20.3,,True
+2026-04-24,dinner,Malai kofta,48.3,5.2,,True
+2026-04-24,dinner,Black masoor dal,50.1,4.0,,True
+2026-04-24,dinner,Jeera rice,56.5,Nil,,True
+2026-04-24,dinner,Chapati,44.5,2.8,,True
+2026-04-24,dinner,Sprout salad,13.4,1.1,,True
+2026-04-24,dinner,Fruit custard,26.5,1.7,,True
+2026-04-25,breakfast,Bread pakoda,13.2,1.7,,True
+2026-04-25,breakfast,Aloo pyaz paratha,33.0,7.2,,True
+2026-04-25,breakfast,Bread,17.2,3.7,,True
+2026-04-25,breakfast,Plain curd,20.4,1.7,,True
+2026-04-25,breakfast,Boiled egg,18.1,4.9,,True
+2026-04-25,breakfast,Omelette,20.5,Nil,,True
+2026-04-25,breakfast,Tea,68.1,35.1,,True
+2026-04-25,breakfast,Hot milk,50.8,6.2,,True
+2026-04-25,lunch,Rajma masala,62.8,10.6,,True
+2026-04-25,lunch,Aloo beans,51.4,14.5,,True
+2026-04-25,lunch,  plain rice ,66.1,11.5,,True
+2026-04-25,lunch,Chapati,40.5,6.4,,True
+2026-04-25,lunch,Green salad,13.2,Nil,,True
+2026-04-25,lunch,Mint and cucumber raita,27.1,2.4,,True
+2026-04-25,dinner,Kadhai paneer,37.4,Nil,,True
+2026-04-25,dinner,Dal panchratan mix,47.7,25.0,,True
+2026-04-25,dinner,Steam rice,52.8,7.7,,True
+2026-04-25,dinner,Chapati,40.1,2.2,,True
+2026-04-25,dinner,Three bean salad,9.9,Nil,,True
+2026-04-25,dinner,Rice kheer,26.8,4.2,,True
+2026-04-26,breakfast,Cornflakes,30.5,0.7,,True
+2026-04-26,breakfast,Sambhar,29.5,0.3,,True
+2026-04-26,breakfast,Uttapam,29.6,5.8,,True
+2026-04-26,breakfast,Bread,12.7,3.8,,True
+2026-04-26,breakfast,Boiled egg,11.7,3.3,,True
+2026-04-26,breakfast,Bhurji,12.3,5.5,,True
+2026-04-26,breakfast,Tea,56.0,32.1,,True
+2026-04-26,breakfast,Hot milk,51.7,20.4,,True
+2026-04-26,lunch,Bhature,49.3,6.8,,True
+2026-04-26,lunch,Rajma raseela,43.9,Nil,,True
+2026-04-26,lunch,Veg biryani,67.1,34.0,,True
+2026-04-26,lunch,Laccha onion,13.7,1.7,,True
+2026-04-26,dinner,White sauce pasta,50.0,2.4,,True
+2026-04-26,dinner,Dal makhani,49.6,6.7,,True
+2026-04-26,dinner,Jeera rice,54.2,Nil,,True
+2026-04-26,dinner,Chapati,41.7,9.5,,True
+2026-04-26,dinner,Green salad,13.8,1.6,,True
+2026-04-26,dinner,Jalebi,26.7,0.9,,True
+2026-04-27,breakfast,Cornflakes,46.6,8.9,,True
+2026-04-27,breakfast,Paneer paratha,34.8,6.2,,True
+2026-04-27,breakfast,Bread,18.0,4.8,,True
+2026-04-27,breakfast,Boiled egg,15.9,1.2,,True
+2026-04-27,breakfast,Bhurji,17.7,8.5,,True
+2026-04-27,breakfast,Banana,21.9,5.5,,True
+2026-04-27,breakfast,  tea ,66.4,35.0,,True
+2026-04-27,breakfast,Hot milk,54.5,11.9,,True
+2026-04-27,lunch,Pav bhaji,55.5,18.7,,True
+2026-04-27,lunch,Pav,27.4,4.0,,True
+2026-04-27,lunch,Veg biryani,67.9,24.1,,True
+2026-04-27,lunch,Laccha onion,16.2,7.1,,True
+2026-04-27,dinner,Ghiya kofta,34.0,1.7,,True
+2026-04-27,dinner,Dal punjabi,52.9,5.6,,True
+2026-04-27,dinner,Steam rice,61.0,14.1,,True
+2026-04-27,dinner,Fryums,18.5,5.3,,True
+2026-04-27,dinner,Chapati,53.3,14.7,,True
+2026-04-27,dinner,Jalebi,28.3,1.4,,True
+2026-04-28,breakfast,Veg upma,43.0,13.2,,True
+2026-04-28,breakfast,Aloo paratha,36.7,6.1,,True
+2026-04-28,breakfast,Atta bread,13.6,Nil,,True
+2026-04-28,breakfast,Curd,20.4,4.3,,True
+2026-04-28,breakfast,Boiled egg,16.7,3.8,,True
+2026-04-28,breakfast,Omelette,18.3,Nil,,True
+2026-04-28,breakfast,Cut fruit,24.6,1.7,,True
+2026-04-28,breakfast,Tea,70.0,38.4,,True
+2026-04-28,breakfast,Hot milk,62.3,18.5,,True
+2026-04-28,lunch,Mutter paneer,43.1,Nil,,True
+2026-04-28,lunch,Black masoor ki dal,54.0,13.8,,True
+2026-04-28,lunch,Jeera rice,57.7,Nil,,True
+2026-04-28,lunch,Chapati,43.6,9.5,,True
+2026-04-28,lunch,OTC raita,33.8,3.3,,True
+2026-04-28,lunch,Green salad,13.1,Nil,,True
+2026-04-28,dinner,Kadhai soya,54.0,10.9,,True
+2026-04-28,dinner,Dal bukhara,50.8,13.0,,True
+2026-04-28,dinner,Masala pulao,57.7,26.8,,True
+2026-04-28,dinner,Chapati,57.1,12.2,,True
+2026-04-28,dinner,Tossed salad,16.0,0.4,,True
+2026-04-28,dinner,Suji halwa,30.2,9.3,,True
+2026-04-29,breakfast,Bombay sandwich,18.6,6.8,,True
+2026-04-29,breakfast,Dal pyaz paratha,37.9,4.9,,True
+2026-04-29,breakfast,Bread,19.0,7.5,,True
+2026-04-29,breakfast,Plain curd,20.0,Nil,,True
+2026-04-29,breakfast,Boiled egg,19.4,2.9,,True
+2026-04-29,breakfast,Bhurji,17.5,6.8,,True
+2026-04-29,breakfast,Whole fruit,28.5,4.7,,True
+2026-04-29,breakfast,Tea,75.8,44.2,,True
+2026-04-29,breakfast,Hot milk,67.7,19.0,,True
+2026-04-29,lunch,Punjabi kadhi pakoda,58.9,10.0,,True
+2026-04-29,lunch,Aloo mutter,55.3,12.0,,True
+2026-04-29,lunch,Plain rice,76.7,12.2,,True
+2026-04-29,lunch,Chapati,60.5,13.3,,True
+2026-04-29,lunch,Laccha onion,17.5,7.3,,True
+2026-04-29,lunch,Mint and cucumber raita,35.4,7.8,,True
+2026-04-29,dinner,Veg kohlapuri,44.4,3.6,,True
+2026-04-29,dinner,Black masoor dal,49.2,1.8,,True
+2026-04-29,dinner,Steam rice,70.6,14.5,,True
+2026-04-29,dinner,Chapati,42.8,1.4,,True
+2026-04-29,dinner,Green salad,15.5,Nil,,True
+2026-04-29,dinner,Fruit custard,30.5,6.5,,True
+2026-04-30,breakfast,Macaroni,49.0,Nil,,True
+2026-04-30,breakfast,Mix veg paratha,35.3,Nil,,True
+2026-04-30,breakfast,Bread,17.2,1.0,,True
+2026-04-30,breakfast,Curd,25.4,7.8,,True
+2026-04-30,breakfast,Boiled egg,21.6,4.6,,True
+2026-04-30,breakfast,Omelette,17.6,Nil,,True
+2026-04-30,breakfast,Cut fruit,27.5,2.8,,True
+2026-04-30,breakfast,Tea,68.1,32.4,,True
+2026-04-30,breakfast,Hot milk,63.1,13.1,,True
+2026-04-30,lunch,Aloo beans,44.9,3.8,,True
+2026-04-30,lunch,Punjabi kadhi pakoda,53.0,4.9,,True
+2026-04-30,lunch,Plain rice,60.8,7.0,,True
+2026-04-30,lunch,Chapati,51.9,4.7,,True
+2026-04-30,lunch,Fryums,17.5,3.7,,True
+2026-04-30,dinner,Kadhai paneer,40.6,Nil,,True
+2026-04-30,dinner,Mix dal,50.7,17.3,,True
+2026-04-30,dinner,Veg pulao,71.9,27.4,,True
+2026-04-30,dinner,Tandoori roti,44.9,10.2,,True
+2026-04-30,dinner,Sirka onion,15.3,1.6,,True
+2026-04-30,dinner,Egg curry,20.5,Nil,,True
+2026-04-30,dinner,Fruit custard,23.9,Nil,,True
+2026-05-01,breakfast,Vermicelli,44.4,Nil,,True
+2026-05-01,breakfast,Aloo bhaji,33.3,3.4,,True
+2026-05-01,breakfast,Ajwaini paratha,30.4,8.2,,True
+2026-05-01,breakfast,Bread,19.8,6.2,,True
+2026-05-01,breakfast,Boiled egg,19.0,5.4,,True
+2026-05-01,breakfast,Bhurji,16.9,6.6,,True
+2026-05-01,breakfast,Banana,26.5,11.8,,True
+2026-05-01,breakfast,Tea,63.3,33.1,,True
+2026-05-01,breakfast,Hot milk,64.2,20.0,,True
+2026-05-01,lunch,Aloo beans,41.1,4.0,,True
+2026-05-01,lunch,Black chana,56.0,13.5,,True
+2026-05-01,lunch,Mix veg raita,25.0,3.3,,True
+2026-05-01,lunch,Green salad,14.9,1.6,,True
+2026-05-01,lunch,Chapati,44.2,7.0,,True
+2026-05-01,lunch,Steamed rice,67.9,24.1,,True
+2026-05-01,dinner,Malai kofta,46.6,8.0,,True
+2026-05-01,dinner,Black masoor dal,44.3,Nil,,True
+2026-05-01,dinner,Steam rice,65.4,13.6,,True
+2026-05-01,dinner,Chapati,52.5,14.5,,True
+2026-05-01,dinner,Sprout salad,13.7,0.2,,True
+2026-05-01,dinner,Ice cream,31.8,13.6,,True
+2026-05-02,breakfast,Bread pakoda,14.0,3.4,,True
+2026-05-02,breakfast,Aloo pyaz paratha,38.6,15.3,,True
+2026-05-02,breakfast,Bread,19.7,7.6,,True
+2026-05-02,breakfast,Plain curd,20.8,0.2,,True
+2026-05-02,breakfast,Boiled egg,19.4,6.5,,True
+2026-05-02,breakfast,Omelette,17.5,Nil,,True
+2026-05-02,breakfast,Tea,69.2,39.9,,True
+2026-05-02,breakfast,Hot milk,61.2,15.3,,True
+2026-05-02,lunch,Rajma masala,46.9,Nil,,True
+2026-05-02,lunch,Aloo beans,49.7,7.1,,True
+2026-05-02,lunch,Jeera rice,63.2,0.6,,True
+2026-05-02,lunch,Chapati,51.2,2.9,,True
+2026-05-02,lunch,Green salad,16.5,1.1,,True
+2026-05-02,lunch,OTC raita,31.0,Nil,,True
+2026-05-02,dinner,Mix veg handi,39.2,9.3,,True
+2026-05-02,dinner,  mix dal ,40.7,9.2,,True
+2026-05-02,dinner,Jeera rice,51.8,Nil,,True
+2026-05-02,dinner,Chapati,33.9,Nil,,True
+2026-05-02,dinner,Three bean salad,14.2,2.6,,True
+2026-05-02,dinner,Rice kheer,31.4,11.3,,True
+2026-05-03,breakfast,Veg upma,30.1,3.8,,True
+2026-05-03,breakfast,Sambhar,26.9,Nil,,True
+2026-05-03,breakfast,Uttapam,24.0,Nil,,True
+2026-05-03,breakfast,Bread,14.0,3.0,,True
+2026-05-03,breakfast,Boiled egg,14.8,3.4,,True
+2026-05-03,breakfast,Bhurji,13.3,4.4,,True
+2026-05-03,breakfast,Tea,45.5,19.4,,True
+2026-05-03,breakfast,Hot milk,51.8,14.6,,True
+2026-05-03,lunch,Bhature,45.4,3.0,,True
+2026-05-03,lunch,Rajma raseela,50.4,15.6,,True
+2026-05-03,lunch,Steamed rice,73.6,20.1,,True
+2026-05-03,lunch,Laccha onion,15.3,5.5,,True
+2026-05-03,dinner,White sauce pasta,57.7,10.9,,True
+2026-05-03,dinner,Dal makhani,39.6,Nil,,True
+2026-05-03,dinner,Veg fried rice,52.8,10.8,,True
+2026-05-03,dinner,Chapati,39.9,5.3,,True
+2026-05-03,dinner,Green salad,13.4,2.5,,True
+2026-05-03,dinner,Ice cream,25.6,9.0,,True
+2026-05-04,breakfast,Cornflakes,48.9,7.9,,True
+2026-05-04,breakfast,Paneer paratha,34.8,6.1,,True
+2026-05-04,breakfast,Bread,15.6,1.8,,True
+2026-05-04,breakfast,Boiled egg,16.3,1.6,,True
+2026-05-04,breakfast,Bhurji,15.3,4.6,,True
+2026-05-04,breakfast,Banana,24.4,7.2,,True
+2026-05-04,breakfast,Tea,63.9,29.1,,True
+2026-05-04,breakfast,Hot milk,67.2,21.9,,True
+2026-05-04,lunch,Pav bhaji,55.0,16.7,,True
+2026-05-04,lunch,Pav,30.0,9.3,,True
+2026-05-04,lunch,Jeera rice,67.3,Nil,,True
+2026-05-04,lunch,Laccha onion,17.8,7.0,,True
+2026-05-04,dinner,Ghiya kofta,46.3,6.6,,True
+2026-05-04,dinner,Dal panchratan mix,57.1,24.0,,True
+2026-05-04,dinner,Steam rice,64.4,4.3,,True
+2026-05-04,dinner,Fryums,21.8,6.7,,True
+2026-05-04,dinner,Chapati,49.0,7.3,,True
+2026-05-04,dinner,Jalebi,28.6,Nil,,True
+2026-05-05,breakfast,Macaroni,44.3,2.3,,True
+2026-05-05,breakfast,Aloo paratha,33.6,4.6,,True
+2026-05-05,breakfast,Atta bread,16.8,1.1,,True
+2026-05-05,breakfast,Curd,19.4,Nil,,True
+2026-05-05,breakfast,Boiled egg,16.2,1.9,,True
+2026-05-05,breakfast,Omelette,19.7,Nil,,True
+2026-05-05,breakfast,Cut fruit,22.8,Nil,,True
+2026-05-05,breakfast,Tea,65.4,34.8,,True
+2026-05-05,breakfast,Hot milk,62.5,16.1,,True
+2026-05-05,lunch,Mutter paneer,47.2,Nil,,True
+2026-05-05,lunch,Black masoor ki dal,53.5,3.5,,True
+2026-05-05,lunch,Jeera rice,80.4,4.9,,True
+2026-05-05,lunch,Chapati,54.5,9.0,,True
+2026-05-05,lunch,OTC raita,32.2,Nil,,True
+2026-05-05,lunch,Green salad,17.9,3.3,,True
+2026-05-05,dinner,Kadhai soya,54.4,9.3,,True
+2026-05-05,dinner,Dal bukhara,45.5,1.4,,True
+2026-05-05,dinner,Veg pulao,49.2,6.9,,True
+2026-05-05,dinner,Chapati,53.5,11.5,,True
+2026-05-05,dinner,Tossed salad,11.9,Nil,,True
+2026-05-05,dinner,Besan barfi,26.9,2.3,,True
+2026-05-06,breakfast,Bombay sandwich,9.9,3.5,,True
+2026-05-06,breakfast,Dal pyaz paratha,16.9,Nil,,True
+2026-05-06,breakfast,Bread,10.9,5.8,,True
+2026-05-06,breakfast,Curd,11.9,Nil,,True
+2026-05-06,breakfast,Boiled egg,10.3,3.0,,True
+2026-05-06,breakfast,Bhurji,10.1,3.4,,True
+2026-05-06,breakfast,Whole fruit,12.7,2.3,,True
+2026-05-06,breakfast,Tea,32.9,16.9,,True
+2026-05-06,breakfast,Hot milk,36.8,13.6,,True
+2026-05-06,lunch,Rajma raseela,30.5,9.1,,True
+2026-05-06,lunch,Mutter paneer,27.0,0.8,,True
+2026-05-06,lunch,Plain rice,34.6,2.6,,True
+2026-05-06,lunch,Chapati,25.7,Nil,,True
+2026-05-06,lunch,Green salad,8.6,1.6,,True
+2026-05-06,lunch,Mint and cucumber raita,18.9,2.8,,True
+2026-05-06,dinner,Veg kohlapuri,27.4,9.1,,True
+2026-05-06,dinner,Chana dal,34.6,9.5,,True
+2026-05-06,dinner,  masala pulao ,35.3,18.5,,True
+2026-05-06,dinner,Chapati,27.2,3.8,,True
+2026-05-06,dinner,Green salad,7.0,Nil,,True
+2026-05-06,dinner,Besan barfi,15.4,3.7,,True
+2026-05-07,breakfast,Macaroni,42.5,Nil,,True
+2026-05-07,breakfast,Mix veg paratha,34.5,Nil,,True
+2026-05-07,breakfast,Bread,20.1,6.9,,True
+2026-05-07,breakfast,Plain curd,23.6,Nil,,True
+2026-05-07,breakfast,Boiled egg,19.8,2.0,,True
+2026-05-07,breakfast,  omelette ,19.5,Nil,,True
+2026-05-07,breakfast,Cut fruit,26.3,3.1,,True
+2026-05-07,breakfast,Tea,64.5,26.1,,True
+2026-05-07,breakfast,Hot milk,61.1,6.3,,True
+2026-05-07,lunch,Aloo beans,50.4,10.5,,True
+2026-05-07,lunch,Rajma masala,63.0,Nil,,True
+2026-05-07,lunch,Veg biryani,66.1,21.4,,True
+2026-05-07,lunch,Chapati,47.4,Nil,,True
+2026-05-07,lunch,Fryums,21.2,7.1,,True
+2026-05-07,dinner,Kadhai paneer,47.4,Nil,,True
+2026-05-07,dinner,Mix dal,61.3,28.8,,True
+2026-05-07,dinner,Veg pulao,51.6,3.6,,True
+2026-05-07,dinner,Tandoori roti,49.7,13.2,,True
+2026-05-07,dinner,Sirka onion,16.6,1.9,,True
+2026-05-07,dinner,Egg curry,23.3,Nil,,True
+2026-05-07,dinner,Fruit custard,28.8,Nil,,True
+2026-05-08,breakfast,Vermicelli,48.0,Nil,,True
+2026-05-08,breakfast,Aloo bhaji,41.5,11.6,,True
+2026-05-08,breakfast,Ajwaini paratha,46.3,20.2,,True
+2026-05-08,breakfast,Bread,17.1,1.6,,True
+2026-05-08,breakfast,Boiled egg,19.1,3.6,,True
+2026-05-08,breakfast,Bhurji,18.4,8.0,,True
+2026-05-08,breakfast,Banana,24.1,5.4,,True
+2026-05-08,breakfast,Tea,75.3,31.8,,True
+2026-05-08,breakfast,Hot milk,62.5,13.2,,True
+2026-05-08,lunch,Aloo beans,48.2,6.9,,True
+2026-05-08,lunch,Black chana,55.8,3.7,,True
+2026-05-08,lunch,Mix veg raita,30.4,6.9,,True
+2026-05-08,lunch,Green salad,15.3,Nil,,True
+2026-05-08,lunch,Chapati,46.7,0.1,,True
+2026-05-08,lunch,Steamed rice,53.7,4.2,,True
+2026-05-08,dinner,Malai kofta,49.5,8.5,,True
+2026-05-08,dinner,Black masoor dal,54.4,Nil,,True
+2026-05-08,dinner,Steam rice,62.7,4.0,,True
+2026-05-08,dinner,Chapati,53.7,7.0,,True
+2026-05-08,dinner,Sprout salad,15.2,Nil,,True
+2026-05-08,dinner,Ice cream,30.3,9.4,,True
+2026-05-09,breakfast,Bread pakoda,16.3,4.3,,True
+2026-05-09,breakfast,Aloo pyaz paratha,37.2,11.1,,True
+2026-05-09,breakfast,Bread,20.3,5.8,,True
+2026-05-09,breakfast,Plain curd,23.7,3.6,,True
+2026-05-09,breakfast,Boiled egg,20.0,3.1,,True
+2026-05-09,breakfast,Omelette,19.9,Nil,,True
+2026-05-09,breakfast,Tea,71.3,39.0,,True
+2026-05-09,breakfast,Hot milk,69.1,20.8,,True
+2026-05-09,lunch,Rajma masala,52.3,Nil,,True
+2026-05-09,lunch,Aloo beans,59.6,14.7,,True
+2026-05-09,lunch,Jeera rice,56.1,Nil,,True
+2026-05-09,lunch,Chapati,54.3,12.3,,True
+2026-05-09,lunch,Green salad,14.5,Nil,,True
+2026-05-09,lunch,OTC raita,26.2,Nil,,True
+2026-05-09,dinner,Mix veg handi,37.9,9.7,,True
+2026-05-09,dinner,Mix dal,51.3,18.3,,True
+2026-05-09,dinner,Jeera rice,49.3,Nil,,True
+2026-05-09,dinner,Chapati,36.4,Nil,,True
+2026-05-09,dinner,Three bean salad,12.7,0.3,,True
+2026-05-09,dinner,Rice kheer,26.1,6.3,,True
+2026-05-10,breakfast,Veg upma,33.6,6.9,,True
+2026-05-10,breakfast,Sambhar,26.3,Nil,,True
+2026-05-10,breakfast,Uttapam,28.5,0.3,,True
+2026-05-10,breakfast,Bread,12.0,1.1,,True
+2026-05-10,breakfast,Boiled egg,15.5,3.4,,True
+2026-05-10,breakfast,Bhurji,15.6,6.7,,True
+2026-05-10,breakfast,Tea,48.5,24.7,,True
+2026-05-10,breakfast,Hot milk,58.0,22.6,,True
+2026-05-10,lunch,Bhature,45.2,5.0,,True
+2026-05-10,lunch,Rajma raseela,60.5,20.7,,True
+2026-05-10,lunch,Steamed rice,60.6,Nil,,True
+2026-05-10,lunch,Laccha onion,17.9,7.1,,True
+2026-05-10,dinner,White sauce pasta,51.8,2.7,,True
+2026-05-10,dinner,Dal makhani,53.7,Nil,,True
+2026-05-10,dinner,Veg fried rice,58.0,3.7,,True
+2026-05-10,dinner,Chapati,44.8,5.3,,True
+2026-05-10,dinner,Green salad,13.3,Nil,,True
+2026-05-10,dinner,Ice cream,26.3,8.8,,True
+2026-05-11,breakfast,Cornflakes,39.8,1.0,,True
+2026-05-11,breakfast,Paneer paratha,36.3,2.2,,True
+2026-05-11,breakfast,Bread,19.8,6.6,,True
+2026-05-11,breakfast,Boiled egg,19.8,5.7,,True
+2026-05-11,breakfast,Bhurji,17.5,5.7,,True
+2026-05-11,breakfast,Banana,25.4,7.1,,True
+2026-05-11,breakfast,Tea,60.8,26.7,,True
+2026-05-11,breakfast,Hot milk,76.5,34.7,,True
+2026-05-11,lunch,Pav bhaji,40.0,14.2,,True
+2026-05-11,lunch,Pav,22.3,4.1,,True
+2026-05-11,lunch,Jeera rice,62.3,5.1,,True
+2026-05-11,lunch,Laccha onion,15.0,6.7,,True
+2026-05-11,dinner,Ghiya kofta,44.8,1.5,,True
+2026-05-11,dinner,Dal panchratan mix,51.7,16.0,,True
+2026-05-11,dinner,Steam rice,77.2,17.1,,True
+2026-05-11,dinner,Fryums,18.9,1.3,,True
+2026-05-11,dinner,Chapati,54.8,12.5,,True
+2026-05-11,dinner,Jalebi,27.2,0.7,,True
+2026-05-12,breakfast,Macaroni,41.9,1.5,,True
+2026-05-12,breakfast,Aloo paratha,30.3,0.4,,True
+2026-05-12,breakfast,Atta bread,15.4,0.7,,True
+2026-05-12,breakfast,Curd,21.1,6.2,,True
+2026-05-12,breakfast,Boiled egg,16.8,3.7,,True
+2026-05-12,breakfast,Omelette,16.5,Nil,,True
+2026-05-12,breakfast,Cut fruit,24.4,2.6,,True
+2026-05-12,breakfast,Tea,67.5,38.9,,True
+2026-05-12,breakfast,Hot milk,55.9,22.3,,True
+2026-05-12,lunch,Mutter paneer,49.3,10.2,,True
+2026-05-12,lunch,Black masoor ki dal,52.0,3.2,,True
+2026-05-12,lunch,Jeera rice,63.4,Nil,,True
+2026-05-12,lunch,Chapati,49.0,8.2,,True
+2026-05-12,lunch,OTC raita,24.8,Nil,,True
+2026-05-12,lunch,Green salad,17.9,4.2,,True
+2026-05-12,dinner,Kadhai soya,48.7,6.8,,True
+2026-05-12,dinner,Dal bukhara,58.1,14.0,,True
+2026-05-12,dinner,Veg pulao,55.0,5.7,,True
+2026-05-12,dinner,Chapati,46.5,1.2,,True
+2026-05-12,dinner,Tossed salad,14.8,4.0,,True
+2026-05-12,dinner,Besan barfi,29.4,8.9,,True
+2026-05-13,breakfast,Bombay sandwich,15.0,3.7,,True
+2026-05-13,breakfast,Dal pyaz paratha,36.7,7.1,,True
+2026-05-13,breakfast,Bread,16.3,6.8,,True
+2026-05-13,breakfast,Curd,18.2,Nil,,True
+2026-05-13,breakfast,Boiled egg,18.7,5.7,,True
+2026-05-13,breakfast,Bhurji,14.6,5.2,,True
+2026-05-13,breakfast,Whole fruit,25.5,5.6,,True
+2026-05-13,breakfast,Tea,62.9,33.6,,True
+2026-05-13,breakfast,Hot milk,53.8,7.6,,True
+2026-05-13,lunch,Rajma raseela,51.2,13.1,,True
+2026-05-13,lunch,Mutter paneer,46.8,Nil,,True
+2026-05-13,lunch,Plain rice,57.9,5.6,,True
+2026-05-13,lunch,Chapati,52.6,11.7,,True
+2026-05-13,lunch,Green salad,15.5,2.7,,True
+2026-05-13,lunch,Mint and cucumber raita,30.6,0.5,,True
+2026-05-13,dinner,Veg kohlapuri,53.8,16.6,,True
+2026-05-13,dinner,Chana dal,49.8,9.6,,True
+2026-05-13,dinner,Masala pulao,59.8,31.3,,True
+2026-05-13,dinner,Chapati,38.4,Nil,,True
+2026-05-13,dinner,Green salad,11.3,Nil,,True
+2026-05-13,dinner,Besan barfi,30.7,9.8,,True
+2026-05-14,breakfast,Macaroni,40.1,Nil,,True
+2026-05-14,breakfast,Mix veg paratha,40.3,Nil,,True
+2026-05-14,breakfast,Bread,15.7,2.3,,True
+2026-05-14,breakfast,Plain curd,18.4,Nil,,True
+2026-05-14,breakfast,Boiled egg,18.1,2.5,,True
+2026-05-14,breakfast,Omelette,19.9,0.9,,True
+2026-05-14,breakfast,Cut fruit,23.3,5.5,,True
+2026-05-14,breakfast,Tea,67.4,32.7,,True
+2026-05-14,breakfast,Hot milk,68.7,22.3,,True
+2026-05-14,lunch,Aloo beans,50.2,16.4,,True
+2026-05-14,lunch,Rajma masala,53.1,3.3,,True
+2026-05-14,lunch,Veg biryani,52.4,13.2,,True
+2026-05-14,lunch,Chapati,44.3,2.6,,True
+2026-05-14,lunch,Fryums,17.0,1.3,,True
+2026-05-14,dinner,Kadhai paneer,51.7,Nil,,True
+2026-05-14,dinner,Mix dal,62.3,29.2,,True
+2026-05-14,dinner,Veg pulao,68.8,21.1,,True
+2026-05-14,dinner,Tandoori roti,44.5,3.8,,True
+2026-05-14,dinner,Sirka onion,13.4,0.5,,True
+2026-05-14,dinner,Egg curry,25.1,4.0,,True
+2026-05-14,dinner,Fruit custard,34.4,7.1,,True
+2026-05-15,breakfast,Vermicelli,41.9,3.0,,True
+2026-05-15,breakfast,Aloo bhaji,31.5,5.0,,True
+2026-05-15,breakfast,Ajwaini paratha,35.2,13.2,,True
+2026-05-15,breakfast,Bread,16.7,4.2,,True
+2026-05-15,breakfast,Boiled egg,16.1,2.4,,True
+2026-05-15,breakfast,Bhurji,17.8,8.7,,True
+2026-05-15,breakfast,Banana,23.0,6.3,,True
+2026-05-15,breakfast,Tea,76.0,39.9,,True
+2026-05-15,breakfast,Hot milk,59.6,19.8,,True
+2026-05-15,lunch,Aloo beans,47.9,11.8,g1,True
+2026-05-15,lunch,Black chana,59.2,11.8,g1,True
+2026-05-15,lunch,Mix veg raita,25.9,4.3,,True
+2026-05-15,lunch,Green salad,14.1,Nil,,True
+2026-05-15,lunch,Chapati,50.6,3.2,,True
+2026-05-15,lunch,Steamed rice,69.3,14900 g,,True
+2026-05-15,dinner,Malai kofta,55.3,14.9,,True
+2026-05-15,dinner,Black masoor dal,46.3,1.3,,True
+2026-05-15,dinner,Steam rice,58.1,Nil,,True
+2026-05-15,dinner,Chapati,47.8,6.8,,True
+2026-05-15,dinner,  sprout salad ,15.3,Nil,,True
+2026-05-15,dinner,Ice cream,24.8,8.7,,True
+2026-05-16,breakfast,Bread pakoda,16.0,5.2,,True
+2026-05-16,breakfast,Aloo pyaz paratha,33.7,14.3,,True
+2026-05-16,breakfast,Bread,17.3,5.2,,True
+2026-05-16,breakfast,Plain curd,18.7,2.3,,True
+2026-05-16,breakfast,Boiled egg,17.4,3.7,,True
+2026-05-16,breakfast,Omelette,17.1,Nil,,True
+2026-05-16,breakfast,Tea,71.7,40.0,,True
+2026-05-16,breakfast,Hot milk,49.8,5.2,,True
+2026-05-16,lunch,Rajma masala,41.4,Nil,,True
+2026-05-16,lunch,Aloo beans,48.7,5.2,,True
+2026-05-16,lunch,Jeera rice,63.2,Nil,,True
+2026-05-16,lunch,Chapati,53.8,8.0,,True
+2026-05-16,lunch,Green salad,14.9,1.2,,True
+2026-05-16,lunch,OTC raita,25.5,Nil,,True
+2026-05-16,dinner,Mix veg handi,41.3,5.5,,True
+2026-05-16,dinner,Mix dal,40.0,11.3,,True
+2026-05-16,dinner,Jeera rice,58.0,5.8,,True
+2026-05-16,dinner,Chapati,34.1,Nil,,True
+2026-05-16,dinner,Three bean salad,13.2,2.3,,True
+2026-05-16,dinner,Rice kheer,20.1,0.1,,True
+2026-05-17,breakfast,Veg upma,35.1,10.5,,True
+2026-05-17,breakfast,Sambhar,29.5,1.0,,True
+2026-05-17,breakfast,Uttapam,26.8,1.6,,True
+2026-05-17,breakfast,Bread,13.9,0.7,,True
+2026-05-17,breakfast,Boiled egg,13.0,1.4,,True
+2026-05-17,breakfast,Bhurji,14.5,7.6,,True
+2026-05-17,breakfast,Tea,43.4,17.3,,True
+2026-05-17,breakfast,Hot milk,55.8,24.8,,True
+2026-05-17,lunch,Bhature,42.8,0.8,,True
+2026-05-17,lunch,Rajma raseela,53.1,7.7,,True
+2026-05-17,lunch,Steamed rice,59.6,Nil,,True
+2026-05-17,lunch,Laccha onion,13.5,3.0,,True
+2026-05-17,dinner,White sauce pasta,55.2,8.5,,True
+2026-05-17,dinner,Dal makhani,48.3,7.2,,True
+2026-05-17,dinner,Veg fried rice,48.8,9.1,,True
+2026-05-17,dinner,Chapati,48.5,9.7,,True
+2026-05-17,dinner,Green salad,11.4,Nil,,True
+2026-05-17,dinner,Ice cream,28.7,11.7,,True
+2026-05-18,breakfast,  cornflakes ,40.5,4.4,,True
+2026-05-18,breakfast,Paneer paratha,32.1,0.1,,True
+2026-05-18,breakfast,Bread,18.3,6.3,,True
+2026-05-18,breakfast,Boiled egg,18.4,6.6,,True
+2026-05-18,breakfast,Bhurji,19.5,10.3,,True
+2026-05-18,breakfast,Banana,26.3,10.7,,True
+2026-05-18,breakfast,Tea,55.7,22.0,,True
+2026-05-18,breakfast,Hot milk,64.2,23.2,,True
+2026-05-18,lunch,Pav bhaji,57.1,24.6,,True
+2026-05-18,lunch,Pav,21.9,2.4,,True
+2026-05-18,lunch,Jeera rice,66.3,Nil,,True
+2026-05-18,lunch,Laccha onion,16.3,7.0,,True
+2026-05-18,dinner,Ghiya kofta,44.8,8.5,,True
+2026-05-18,dinner,Dal panchratan mix,47.7,13.1,,True
+2026-05-18,dinner,Steam rice,64.3,Nil,,True
+2026-05-18,dinner,Fryums,19.0,3.5,,True
+2026-05-18,dinner,Chapati,42.9,Nil,,True
+2026-05-18,dinner,Jalebi,24.9,Nil,,True
+2026-05-19,breakfast,Macaroni,41.1,Nil,,True
+2026-05-19,breakfast,Aloo paratha,33.8,4.1,,True
+2026-05-19,breakfast,Atta bread,16.1,2.1,,True
+2026-05-19,breakfast,Curd,17.6,0.3,,True
+2026-05-19,breakfast,Boiled egg,16.1,2.4,,True
+2026-05-19,breakfast,Omelette,19.0,0.2,,True
+2026-05-19,breakfast,Cut fruit,19.0,Nil,,True
+2026-05-19,breakfast,Tea,66.6,37.5,,True
+2026-05-19,breakfast,Hot milk,57.7,6.2,,True
+2026-05-19,lunch,Mutter paneer,45.2,Nil,,True
+2026-05-19,lunch,Black masoor ki dal,51.6,11.6,,True
+2026-05-19,lunch,  jeera rice ,57.6,Nil,,True
+2026-05-19,lunch,Chapati,50.8,4.3,,True
+2026-05-19,lunch,OTC raita,35.3,Nil,,True
+2026-05-19,lunch,Green salad,11.3,Nil,,True
+2026-05-19,dinner,Kadhai soya,51.9,10.9,,True
+2026-05-19,dinner,Dal bukhara,61.7,15.4,,True
+2026-05-19,dinner,Veg pulao,62.7,12.3,,True
+2026-05-19,dinner,chapathi,54.1,14.1,,True
+2026-05-19,dinner,Tossed salad,12.4,Nil,,True
+2026-05-19,dinner,Besan barfi,35.1,14.1,,True
+2026-05-20,breakfast,Bombay sandwich,19.9,8.5,,True
+2026-05-20,breakfast,Dal pyaz paratha,35.2,0.7,,True
+2026-05-20,breakfast,Bread,14.6,3.8,,True
+2026-05-20,breakfast,Curd,24.2,5.5,,True
+2026-05-20,breakfast,Boiled egg,20.6,6.6,,True
+2026-05-20,breakfast,Bhurji,21.3,10.8,,True
+2026-05-20,breakfast,  whole fruit ,26.7,6.9,,True
+2026-05-20,breakfast,Tea,61.7,28.4,,True
+2026-05-20,breakfast,Hot milk,69.4,22.6,,True
+2026-05-20,lunch,Rajma raseela,58.6,21.9,,True
+2026-05-20,lunch,Mutter paneer,45.2,0.9,,True
+2026-05-20,lunch,Plain rice,68.9,9.5,,True
+2026-05-20,lunch,Chapati,38.3,Nil,,True
+2026-05-20,lunch,Green salad,15.2,1.1,,True
+2026-05-20,lunch,Mint and cucumber raita,24.6,Nil,,True
+2026-05-20,dinner,Veg kohlapuri,56.1,21.8,,True
+2026-05-20,dinner,Chana dal,59.3,25.6,,True
+2026-05-20,dinner,Masala pulao,58.9,28.4,,True
+2026-05-20,dinner,Chapati,38.7,Nil,,True
+2026-05-20,dinner,Green salad,14.1,0.4,,True
+2026-05-20,dinner,Besan barfi,28.8,4.7,,True
+2026-05-21,breakfast,Macaroni,43.0,0.7,,True
+2026-05-21,breakfast,Mix veg paratha,36.9,Nil,,True
+2026-05-21,breakfast,Bread,18.2,5.8,,True
+2026-05-21,breakfast,Plain curd,22.4,1.7,,True
+2026-05-21,breakfast,Boiled egg,16.7,3.7,,True
+2026-05-21,breakfast,Omelette,16.6,Nil,,True
+2026-05-21,breakfast,Cut fruit,25.9,3.3,,True
+2026-05-21,breakfast,Tea,56.0,23.1,,True
+2026-05-21,breakfast,Hot milk,64.8,18.6,,True
+2026-05-21,lunch,Aloo beans,48.1,12.3,,True
+2026-05-21,lunch,Rajma masala,49.9,Nil,,True
+2026-05-21,lunch,Veg biryani,64.2,23.7,,True
+2026-05-21,lunch,Chapati,49.5,Nil,,True
+2026-05-21,lunch,Fryums,21.7,6.9,,True
+2026-05-21,dinner,Kadhai paneer,54.3,6.9,,True
+2026-05-21,dinner,  mix dal ,59.6,29.8,,True
+2026-05-21,dinner,Veg pulao,66.9,9.2,,True
+2026-05-21,dinner,Tandoori roti,50.5,13.7,,True
+2026-05-21,dinner,Sirka onion,14.9,Nil,,True
+2026-05-21,dinner,Egg curry,26.3,4.0,,True
+2026-05-21,dinner,Fruit custard,27.0,0.5,,True
+2026-05-22,breakfast,Vermicelli,40.9,Nil,,True
+2026-05-22,breakfast,Aloo bhaji,31.5,8.0,,True
+2026-05-22,breakfast,Ajwaini paratha,40.6,17300 g,,True
+2026-05-22,breakfast,Bread,16.5,5.6,,True
+2026-05-22,breakfast,Boiled egg,17.0,2.5,,True
+2026-05-22,breakfast,Bhurji,15.6,7.0,,True
+2026-05-22,breakfast,Banana,20.0,5.6,,True
+2026-05-22,breakfast,Tea,53.8,21.3,,True
+2026-05-22,breakfast,Hot milk,58.5,21.1,,True
+2026-05-22,lunch,Aloo beans,53.2,13.2,,True
+2026-05-22,lunch,Black chana,63.2,16.4,,True
+2026-05-22,lunch,Mix veg raita,25.8,2.9,,True
+2026-05-22,lunch,Green salad,14.6,0.8,,True
+2026-05-22,lunch,Chapati,47.7,5.7,,True
+2026-05-22,lunch,Steamed rice,56.7,1.8,,True
+2026-05-22,dinner,Malai kofta,49.0,12.0,,True
+2026-05-22,dinner,Black masoor dal,50.1,1.6,,True
+2026-05-22,dinner,Steam rice,63.8,10.4,,True
+2026-05-22,dinner,Chapati,41.8,3.7,,True
+2026-05-22,dinner,Sprout salad,12.2,Nil,,True
+2026-05-22,dinner,Ice cream,30.5,14.2,,True
+2026-05-23,breakfast,Bread pakoda,15.3,2.7,,True
+2026-05-23,breakfast,Aloo pyaz paratha,32.5,5.3,,True
+2026-05-23,breakfast,Bread,17.3,5.3,,True
+2026-05-23,breakfast,Plain curd,21.1,1.2,,True
+2026-05-23,breakfast,Boiled egg,21.5,4.4,,True
+2026-05-23,breakfast,Omelette,21.7,Nil,,True
+2026-05-23,breakfast,  tea ,62.8,32.9,,True
+2026-05-23,breakfast,Hot milk,74.0,31.5,,True
+2026-05-23,lunch,Rajma masala,52.2,Nil,,True
+2026-05-23,lunch,Aloo beans,54.3,13.1,,True
+2026-05-23,lunch,Jeera rice,75.7,1.8,,True
+2026-05-23,lunch,Chapati,56.8,9.6,,True
+2026-05-23,lunch,Green salad,16.0,1.1,,True
+2026-05-23,lunch,OTC raita,31.6,Nil,,True
+2026-05-23,dinner,Mix veg handi,46.3,15.0,,True
+2026-05-23,dinner,Mix dal,54.4,24.2,,True
+2026-05-23,dinner,Jeera rice,63.6,0.0,,True
+2026-05-23,dinner,Chapati,42.5,6.5,,True
+2026-05-23,dinner,Three bean salad,12.8,0.3,,True
+2026-05-23,dinner,Rice kheer,21.4,4.9,,True
+2026-05-24,breakfast,Veg upma,26.3,0.0,,True
+2026-05-24,breakfast,Sambhar,28.9,4.2,,True
+2026-05-24,breakfast,  uttapam ,31.7,9.0,,True
+2026-05-24,breakfast,Bread,12.1,3.5,,True
+2026-05-24,breakfast,Boiled egg,12.8,3.3,,True
+2026-05-24,breakfast,Bhurji,13.7,6.7,,True
+2026-05-24,breakfast,Tea,53.2,30.4,,True
+2026-05-24,breakfast,Hot milk,52.9,20.6,,True
+2026-05-24,lunch,Bhature,50.8,10.1,,True
+2026-05-24,lunch,Rajma raseela,56.0,14.4,,True
+2026-05-24,lunch,Steamed rice,70.5,14.7,,True
+2026-05-24,lunch,Laccha onion,16.5,6.5,,True
+2026-05-24,dinner,White sauce pasta,51.0,6.0,,True
+2026-05-24,dinner,Dal makhani,58.6,8.1,,True
+2026-05-24,dinner,Veg fried rice,56.6,7.6,,True
+2026-05-24,dinner,Chapati,45.8,12.2,,True
+2026-05-24,dinner,Green salad,13.4,2.0,,True
+2026-05-24,dinner,Ice cream,21.3,3.8,,True
+2026-05-25,breakfast,Cornflakes,33.2,0.0,,True
+2026-05-25,breakfast,Paneer paratha,30.9,1.6,,True
+2026-05-25,breakfast,Bread,14.5,1.4,,True
+2026-05-25,breakfast,Boiled egg,17.3,5.3,,True
+2026-05-25,breakfast,Bhurji,15.2,7.5,,True
+2026-05-25,breakfast,Banana,24.0,8.8,,True
+2026-05-25,breakfast,Tea,66.9,37.7,,True
+2026-05-25,breakfast,Hot milk,64.3,20.7,,True
+2026-05-25,lunch,Pav bhaji,49.4,17.2,,True
+2026-05-25,lunch,Pav,25.8,4100 g,,True
+2026-05-25,lunch,Jeera rice,71.9,6.6,,True
+2026-05-25,lunch,Laccha onion,13.5,4.7,,True
+2026-05-25,dinner,Ghiya kofta,39.2,8.3,,True
+2026-05-25,dinner,Dal panchratan mix,53.8,22.2,,True
+2026-05-25,dinner,Steam rice,65.9,19.8,,True
+2026-05-25,dinner,Fryums,19.9,5.4,,True
+2026-05-25,dinner,Chapati,41.5,6.2,,True
+2026-05-25,dinner,Jalebi,28.0,2.3,,True
+2026-05-26,breakfast,  macaroni ,38.7,0.0,,True
+2026-05-26,breakfast,Aloo paratha,28.4,0.0,,True
+2026-05-26,breakfast,Atta bread,18.9,4.8,,True
+2026-05-26,breakfast,Curd,22.2,4.7,,True
+2026-05-26,breakfast,Boiled egg,17.7,5.2,,True
+2026-05-26,breakfast,Omelette,20.7,3.6,,True
+2026-05-26,breakfast,Cut fruit,21.1,1.2,,True
+2026-05-26,breakfast,Tea,58.4,30.3,,True
+2026-05-26,breakfast,Hot milk,57.2,9.4,,True
+2026-05-26,lunch,Mutter paneer,50.0,9.3,,True
+2026-05-26,lunch,Black masoor ki dal,56.4,9.5,,True
+2026-05-26,lunch,Jeera rice,57.1,0.0,,True
+2026-05-26,lunch,Chapati,48.5,6.1,,True
+2026-05-26,lunch,OTC raita,25.5,0.0,,True
+2026-05-26,lunch,Green salad,14.4,0.5,,True
+2026-05-26,dinner,Kadhai soya,48.6,11.4,,True
+2026-05-26,dinner,Dal bukhara,48.8,9.1,,True
+2026-05-26,dinner,Veg pulao,63.4,27.3,,True
+2026-05-26,dinner,Chapati,40.1,0.0,,True
+2026-05-26,dinner,Tossed salad,13.0,1.6,,True
+2026-05-26,dinner,Besan barfi,24.9,0.0,,True
+2026-05-27,breakfast,Bombay sandwich,17.4,3.9,,True
+2026-05-27,breakfast,Dal pyaz paratha,34.6,1.5,,True
+2026-05-27,breakfast,Bread,15.7,3.7,,True
+2026-05-27,breakfast,Curd,21.9,1.5,,True
+2026-05-27,breakfast,Boiled egg,18.1,2.6,,True
+2026-05-27,breakfast,Bhurji,15.7,4.1,,True
+2026-05-27,breakfast,Whole fruit,25.3,5.1,,True
+2026-05-27,breakfast,Tea,69.9,37.8,,True
+2026-05-27,breakfast,Hot milk,61.8,15.7,,True
+2026-05-27,lunch,Rajma raseela,61.0,20.1,,True
+2026-05-27,lunch,Mutter paneer,57.8,17.0,,True
+2026-05-27,lunch,Plain rice,71.0,12.4,,True
+2026-05-27,lunch,Chapati,49.7,5.2,,True
+2026-05-27,lunch,Green salad,16.3,1.7,,True
+2026-05-27,lunch,Mint and cucumber raita,30.7,3.8,,True
+2026-05-27,dinner,Veg kohlapuri,49.6,10.9,,True
+2026-05-27,dinner,Chana dal,53.4,8.5,,True
+2026-05-27,dinner,Masala pulao,63.2,28.5,,True
+2026-05-27,dinner,Chapati,52.5,3.4,,True
+2026-05-27,dinner,Green salad,16.0,0.0,,True
+2026-05-27,dinner,Besan barfi,30.1,6.8,,True
+2026-05-28,breakfast,Macaroni,44.7,4.8,,True
+2026-05-28,breakfast,Mix veg paratha,37.2,0.0,,True
+2026-05-28,breakfast,Bread,18.6,7.0,,True
+2026-05-28,breakfast,Plain curd,21.5,0.6,,True
+2026-05-28,breakfast,Boiled egg,18.7,4.0,,True
+2026-05-28,breakfast,Omelette,17.8,0.0,,True
+2026-05-28,breakfast,Cut fruit,23.2,3.6,,True
+2026-05-28,breakfast,Tea,52.8,23.2,,True
+2026-05-28,breakfast,Hot milk,51.2,7.9,,True
+2026-05-28,lunch,Aloo beans,49.9,16.8,,True
+2026-05-28,lunch,Rajma masala,53.3,1.5,,True
+2026-05-28,lunch,Veg biryani,67.5,30.8,,True
+2026-05-28,lunch,Chapati,54.3,14.9,,True
+2026-05-28,lunch,Fryums,19.6,4.4,,True
+2026-05-28,dinner,Kadhai paneer,57.2,27.2,g1,True
+2026-05-28,dinner,Mix dal,49.4,27.2,g1,True
+2026-05-28,dinner,Veg pulao,51.4,12.1,,True
+2026-05-28,dinner,Tandoori roti,55.1,21.9,,True
+2026-05-28,dinner,Sirka onion,13.8,0.9,,True
+2026-05-28,dinner,Egg curry,22.2,4.2,,True
+2026-05-28,dinner,Fruit custard,28.2,2.9,,True
+2026-05-29,breakfast,Vermicelli,43.4,0.0,,True
+2026-05-29,breakfast,Aloo bhaji,31.7,1.5,,True
+2026-05-29,breakfast,Ajwaini paratha,37.3,14.2,,True
+2026-05-29,breakfast,Bread,17.9,5.1,,True
+2026-05-29,breakfast,Boiled egg,17.5,4.1,,True
+2026-05-29,breakfast,Bhurji,17.5,8.1,,True
+2026-05-29,breakfast,Banana,22.6,8.5,,True
+2026-05-29,breakfast,Tea,50.2,20.2,,True
+2026-05-29,breakfast,Hot milk,62.2,16.7,,True
+2026-05-29,lunch,Aloo beans,46.6,2.3,,True
+2026-05-29,lunch,Black chana,56.8,10.7,,True
+2026-05-29,lunch,Mix veg raita,27.6,3.2,,True
+2026-05-29,lunch,Green salad,14.6,0.0,,True
+2026-05-29,lunch,Chapati,45.2,3.4,,True
+2026-05-29,lunch,Steamed rice,75.4,22.2,,True
+2026-05-29,dinner,Malai kofta,48.2,4.1,,True
+2026-05-29,dinner,Black masoor dal,48.1,8.9,,True
+2026-05-29,dinner,Steam rice,60.1,3.0,,True
+2026-05-29,dinner,Chapati,47.0,5.0,,True
+2026-05-29,dinner,Sprout salad,13.8,0.0,,True
+2026-05-29,dinner,Ice cream,30.2,12.2,,True
+2026-05-30,breakfast,Bread pakoda,14.7,1.5,,True
+2026-05-30,breakfast,Aloo pyaz paratha,36.3,12.6,,True
+2026-05-30,breakfast,Bread,19.4,7.7,,True
+2026-05-30,breakfast,Plain curd,22.9,1.8,,True
+2026-05-30,breakfast,Boiled egg,15.4,2.7,,True
+2026-05-30,breakfast,Omelette,21.0,2.3,,True
+2026-05-30,breakfast,Tea,77.6,40.5,,True
+2026-05-30,breakfast,Hot milk,59.1,9.6,,True
+2026-05-30,lunch,Rajma masala,52.3,0.0,,True
+2026-05-30,lunch,Aloo beans,41.1,2.6,,True
+2026-05-30,lunch,Jeera rice,59.4,0.8,,True
+2026-05-30,lunch,Chapati,51.2,6.9,,True
+2026-05-30,lunch,Green salad,13.6,1.4,,True
+2026-05-30,lunch,OTC raita,29.6,0.0,,True
+2026-05-30,dinner,Mix veg handi,49.2,19.6,,True
+2026-05-30,dinner,Mix dal,42.2,13.6,,True
+2026-05-30,dinner,Jeera rice,53.1,0.0,,True
+2026-05-30,dinner,Chapati,39.9,4.9,,True
+2026-05-30,dinner,Three bean salad,11.9,0.5,,True
+2026-05-30,dinner,Rice kheer,27.8,9.9,,True
+2026-05-31,breakfast,Veg upma,30.4,4.1,,True
+2026-05-31,breakfast,Sambhar,29.7,0.4,,True
+2026-05-31,breakfast,Uttapam,23.9,3.7,,True
+2026-05-31,breakfast,  bread ,13.8,5.9,,True
+2026-05-31,breakfast,Boiled egg,12.1,2.2,,True
+2026-05-31,breakfast,Bhurji,13.0,6.1,,True
+2026-05-31,breakfast,Tea,50.5,27.5,,True
+2026-05-31,breakfast,Hot milk,47.6,15.5,,True
+2026-05-31,lunch,Bhature,48.8,3.7,,True
+2026-05-31,lunch,Rajma raseela,69.4,19.2,,True
+2026-05-31,lunch,Steamed rice,86.4,26.7,,True
+2026-05-31,lunch,Laccha onion,16.2,6.0,,True
+2026-05-31,dinner,White sauce pasta,54.0,4.3,,True
+2026-05-31,dinner,Dal makhani,39.3,0.0,,True
+2026-05-31,dinner,Veg fried rice,59.4,12.0,,True
+2026-05-31,dinner,chapathi,39.9,4.1,,True
+2026-05-31,dinner,Green salad,11.6,0.0,,True
+2026-05-31,dinner,Ice cream,27.1,9.4,,True
+2026-06-01,breakfast,Veg upma,26.5,6.6,,True
+2026-06-01,breakfast,Paneer paratha,21.3,3.4,,True
+2026-06-01,breakfast,Bread,10.5,3.3,,True
+2026-06-01,breakfast,Boiled egg,11.6,4.3,,True
+2026-06-01,breakfast,Bhurji,9.4,3.6,,True
+2026-06-01,breakfast,Banana,15.6,6.1,,True
+2026-06-01,breakfast,Tea,35.0,16.3,,True
+2026-06-01,breakfast,Hot milk,38.5,7.9,,True
+2026-06-01,lunch,Mutter paneer,26.9,0.0,,True
+2026-06-01,lunch,Pav,13.4,1.6,,True
+2026-06-01,lunch,Veg biryani,36.2,13.9,,True
+2026-06-01,lunch,Laccha onion,8.2,3.5,,True
+2026-06-01,dinner,Ghiya kofta,27.0,4.1,,True
+2026-06-01,dinner,Dal punjabi,33.2,1.3,,True
+2026-06-01,dinner,Steam rice,40.2,8.4,,True
+2026-06-01,dinner,Fryums,11.4,1.8,,True
+2026-06-01,dinner,Chapati,27.3,3.0,,True
+2026-06-01,dinner,Jalebi,18.0,3.4,,True
+2026-06-02,breakfast,Peanut poha,24.5,3.6,,True
+2026-06-02,breakfast,Aloo paratha,19.8,0.7,,True
+2026-06-02,breakfast,Atta bread,9.8,0.0,,True
+2026-06-02,breakfast,Curd,11.5,0.9,,True
+2026-06-02,breakfast,Boiled egg,10.3,1.9,,True
+2026-06-02,breakfast,Omelette,10.8,0.0,,True
+2026-06-02,breakfast,Cut fruit,16.3,3.4,,True
+2026-06-02,breakfast,Tea,35.4,14.0,,True
+2026-06-02,breakfast,Hot milk,35.6,9.1,,True
+2026-06-02,lunch,Pav bhaji,33.6,15.7,,True
+2026-06-02,lunch,Chole,30.8,8.1,,True
+2026-06-02,lunch,Plain rice,46.5,10.1,,True
+2026-06-02,lunch,Chapati,29.2,1.8,,True
+2026-06-02,lunch,OTC raita,20.8,0.0,,True
+2026-06-02,lunch,Laccha onion,10.1,4.3,,True
+2026-06-02,dinner,Kadhai soya,24.7,0.0,,True
+2026-06-02,dinner,Dal bukhara,35.9,11.9,,True
+2026-06-02,dinner,Veg pulao,33.8,7.4,,True
+2026-06-02,dinner,Chapati,24.9,0.0,,True
+2026-06-02,dinner,Tossed salad,7.6,0.0,,True
+2026-06-02,dinner,Suji halwa,15.6,0.8,,True
+2026-06-03,breakfast,Bombay sandwich,10.6,3.1,,True
+2026-06-03,breakfast,Dal pyaz paratha,20.9,4.1,,True
+2026-06-03,breakfast,Bread,9.6,3.4,,True
+2026-06-03,breakfast,Curd,13.8,4.1,,True
+2026-06-03,breakfast,Boiled egg,9.3,2.1,,True
+2026-06-03,breakfast,Bhurji,10.0,4.3,,True
+2026-06-03,breakfast,Whole fruit,14.6,4.0,,True
+2026-06-03,breakfast,Tea,40.3,22.6,,True
+2026-06-03,breakfast,Hot milk,32.8,10.4,,True
+2026-06-03,lunch,Rajma raseela,32.4,8.6,,True
+2026-06-03,lunch,Aloo mutter,24.8,1.4,,True
+2026-06-03,lunch,Steamed rice,38.8,8.8,,True
+2026-06-03,lunch,Chapati,28.2,2.6,,True
+2026-06-03,lunch,Green salad,7.4,0.0,,True
+2026-06-03,lunch,Mint and cucumber raita,13.4,0.0,,True
+2026-06-03,dinner,Veg kohlapuri,30.7,7.1,,True
+2026-06-03,dinner,Dal panchratan mix,32.4,12.2,,True
+2026-06-03,dinner,Masala pulao,33.1,15.4,,True
+2026-06-03,dinner,Chapati,29.8,6.3,,True
+2026-06-03,dinner,Green salad,7.6,0.0,,True
+2026-06-03,dinner,Jalebi,16.9,1.2,,True
+2026-06-04,breakfast,Macaroni,21.1,0.0,,True
+2026-06-04,breakfast,Mix veg paratha,21.5,0.0,,True
+2026-06-04,breakfast,Bread,8.9,2.0,,True
+2026-06-04,breakfast,Curd,11.9,1.0,,True
+2026-06-04,breakfast,Boiled egg,9.2,0.7,,True
+2026-06-04,breakfast,Omelette,9.6,0.0,,True
+2026-06-04,breakfast,Cut fruit,16.1,3.3,,True
+2026-06-04,breakfast,Tea,39.4,21.3,,True
+2026-06-04,breakfast,Hot milk,36.2,5.2,,True
+2026-06-04,lunch,Aloo beans,27.7,4.9,,True
+2026-06-04,lunch,Punjabi kadhi pakoda,34.6,8.2,,True
+2026-06-04,lunch,Veg biryani,33.7,10.5,,True
+2026-06-04,lunch,Chapati,28.7,3.6,,True
+2026-06-04,lunch,Fryums,12.9,4.3,,True
+2026-06-04,dinner,Ghiya kofta,23.6,5.8,,True
+2026-06-04,dinner,Dal panchratan mix,31.2,15.9,,True
+2026-06-04,dinner,Mint and onion pulao,35.3,9.3,,True
+2026-06-04,dinner,Tandoori roti,26.0,8.8,,True
+2026-06-04,dinner,Sirka onion,8.3,0.8,,True
+2026-06-04,dinner,Egg curry,12.5,1.3,,True
+2026-06-04,dinner,Fruit custard,18.2,3.3,,True
+2026-06-05,breakfast,Veg upma,22.3,2.8,,True
+2026-06-05,breakfast,Aloo bhaji,20.9,5.7,,True
+2026-06-05,breakfast,Ajwaini paratha,25.2,7.9,,True
+2026-06-05,breakfast,Bread,10.0,3.0,,True
+2026-06-05,breakfast,Boiled egg,9.4,1.7,,True
+2026-06-05,breakfast,Bhurji,10.2,5.1,,True
+2026-06-05,breakfast,Banana,15.8,6.6,,True
+2026-06-05,breakfast,Tea,37.3,22.1,,True
+2026-06-05,breakfast,Hot milk,38.4,14.4,,True
+2026-06-05,lunch,Veg soya keema,25.4,9.1,,True
+2026-06-05,lunch,Black masoor ki dal,28.5,1.5,,True
+2026-06-05,lunch,Mint and cucumber raita,16.5,1.6,,True
+2026-06-05,lunch,Green salad,9.3,1.3,,True
+2026-06-05,lunch,Chapati,32.2,6.9,,True
+2026-06-05,lunch,Steamed rice,40.2,12.1,,True
+2026-06-05,dinner,Malai kofta,24.6,1.0,,True
+2026-06-05,dinner,Black masoor dal,28.8,0.1,,True
+2026-06-05,dinner,Mint and onion pulao,36.6,17.4,,True
+2026-06-05,dinner,Chapati,25.4,0.0,,True
+2026-06-05,dinner,Sprout salad,9.1,0.9,,True
+2026-06-05,dinner,Rice kheer,16.4,2.8,,True
+2026-06-06,breakfast,Bread pakoda,7.6,0.7,,True
+2026-06-06,breakfast,Aloo pyaz paratha,24.4,10.8,,True
+2026-06-06,breakfast,Bread,10.1,3.0,,True
+2026-06-06,breakfast,Curd,12.0,0.0,,True
+2026-06-06,breakfast,Boiled egg,11.3,2.0,,True
+2026-06-06,breakfast,Omelette,11.2,0.0,,True
+2026-06-06,breakfast,Tea,38.0,20.0,,True
+2026-06-06,breakfast,Hot milk,37.2,7.5,,True
+2026-06-06,lunch,Rajma masala,32.4,4.0,,True
+2026-06-06,lunch,Aloo mutter,29.5,7.2,,True
+2026-06-06,lunch,Plain rice,34.1,1.4,,True
+2026-06-06,lunch,Chapati,26.0,0.0,,True
+2026-06-06,lunch,Green salad,8.1,0.0,,True
+2026-06-06,lunch,OTC raita,13.2,0.0,,True
+2026-06-06,dinner,Mix veg handi,23.5,4.2,,True
+2026-06-06,dinner,Dal punjabi,29.2,4.8,,True
+2026-06-06,dinner,Jeera rice,30.3,0.0,,True
+2026-06-06,dinner,Chapati,25.5,2.8,,True
+2026-06-06,dinner,Three bean salad,8.7,1.6,,True
+2026-06-06,dinner,Rice kheer,17.7,3.5,,True
+2026-06-07,breakfast,Veg upma,17.2,1.3,,True
+2026-06-07,breakfast,Sambhar,18.8,0.7,,True
+2026-06-07,breakfast,Uttapam,16.3,0.3,,True
+2026-06-07,breakfast,Bread,8.6,2.5,,True
+2026-06-07,breakfast,Boiled egg,8.5,2.4,,True
+2026-06-07,breakfast,Bhurji,8.1,3.4,,True
+2026-06-07,breakfast,Tea,28.7,15.6,,True
+2026-06-07,breakfast,Hot milk,28.1,8.3,,True
+2026-06-07,lunch,Bhature,28.7,0.8,,True
+2026-06-07,lunch,Black masoor ki dal,35.1,4.5,,True
+2026-06-07,lunch,Steamed rice,41.4,3.3,,True
+2026-06-07,lunch,Green salad,9.0,0.0,,True
+2026-06-07,dinner,White sauce pasta,29.5,4.3,,True
+2026-06-07,dinner,Dal makhani,29.2,1.8,,True
+2026-06-07,dinner,Jeera rice,33.0,0.0,,True
+2026-06-07,dinner,Chapati,24.5,0.4,,True
+2026-06-07,dinner,Sirka onion,7.8,0.5,,True
+2026-06-07,dinner,Rice kheer,17.3,4.3,,True
+2026-06-08,breakfast,Veg upma,26.6,7.3,,True
+2026-06-08,breakfast,Paneer paratha,19.3,0.0,,True
+2026-06-08,breakfast,Bread,10.7,2.8,,True
+2026-06-08,breakfast,Boiled egg,10.3,1.3,,True
+2026-06-08,breakfast,Bhurji,12.0,5.8,,True
+2026-06-08,breakfast,Banana,15.7,6.0,,True
+2026-06-08,breakfast,Tea,41.8,24.7,,True
+2026-06-08,breakfast,Hot milk,38.1,8.2,,True
+2026-06-08,lunch,  mutter paneer ,29.4,4.2,,True
+2026-06-08,lunch,Pav,13.5,2.0,,True
+2026-06-08,lunch,Veg biryani,38.5,17.2,,True
+2026-06-08,lunch,Laccha onion,8.1,2.2,,True
+2026-06-08,dinner,Ghiya kofta,29.7,8.6,,True
+2026-06-08,dinner,Dal punjabi,31.2,5.6,,True
+2026-06-08,dinner,Steam rice,30.1,0.0,,True
+2026-06-08,dinner,Fryums,13.4,5.9,,True
+2026-06-08,dinner,Chapati,27.1,1.4,,True
+2026-06-08,dinner,Jalebi,16.9,0.3,,True
+2026-06-09,breakfast,Peanut poha,14.4,2.1,,True
+2026-06-09,breakfast,Aloo paratha,10.6,1.4,,True
+2026-06-09,breakfast,Atta bread,6.6,1.2,,True
+2026-06-09,breakfast,Curd,7.2,1.0,,True
+2026-06-09,breakfast,Boiled egg,5.8,1.1,,True
+2026-06-09,breakfast,Omelette,6.0,0.0,,True
+2026-06-09,breakfast,Cut fruit,8.7,3.4,,True
+2026-06-09,breakfast,Tea,22.7,11.4,,True
+2026-06-09,breakfast,Hot milk,20.4,6.8,,True
+2026-06-09,lunch,Pav bhaji,13.7,4.3,,True
+2026-06-09,lunch,Chole,17.2,5.5,,True
+2026-06-09,lunch,Plain rice,21.9,1.0,,True
+2026-06-09,lunch,Chapati,16.5,2.7,,True
+2026-06-09,lunch,OTC raita,9.9,0.0,,True
+2026-06-09,lunch,Laccha onion,5.1,2.2,,True
+2026-06-09,dinner,Kadhai soya,14.6,0.6,,True
+2026-06-09,dinner,Dal bukhara,20.5,5.4,,True
+2026-06-09,dinner,Veg pulao,19.7,5.8,,True
+2026-06-09,dinner,Chapati,18.4,3.4,,True
+2026-06-09,dinner,Tossed salad,4.3,0.1,,True
+2026-06-09,dinner,Suji halwa,8.7,0.0,,True
+2026-06-10,breakfast,Bombay sandwich,11.4,4.4,,True
+2026-06-10,breakfast,Dal pyaz paratha,18.4,2.9,,True
+2026-06-10,breakfast,Bread,12.8,7.1,,True
+2026-06-10,breakfast,Curd,11.4,0.0,,True
+2026-06-10,breakfast,Boiled egg,11.8,3.6,,True
+2026-06-10,breakfast,Bhurji,10.3,4.9,,True
+2026-06-10,breakfast,Whole fruit,14.1,3.5,,True
+2026-06-10,breakfast,Tea,35.5,17.1,,True
+2026-06-10,breakfast,Hot milk,35.0,7.9,,True
+2026-06-10,lunch,Rajma raseela,32.5,9.5,,True
+2026-06-10,lunch,Aloo mutter,25.8,0.0,,True
+2026-06-10,lunch,Steamed rice,32.0,0.0,,True
+2026-06-10,lunch,Chapati,25.7,1.6,,True
+2026-06-10,lunch,Green salad,9.9,1.5,,True
+2026-06-10,lunch,Mint and cucumber raita,16.1,0.0,,True
+2026-06-10,dinner,Veg kohlapuri,30.7,10.2,,True
+2026-06-10,dinner,Dal panchratan mix,30.7,9.6,,True
+2026-06-10,dinner,Masala pulao,37.9,17.7,,True
+2026-06-10,dinner,Chapati,28.8,7.2,,True
+2026-06-10,dinner,Green salad,7.8,0.6,,True
+2026-06-10,dinner,Jalebi,17.3,1.9,,True
+2026-06-11,breakfast,Macaroni,25.0,1.3,,True
+2026-06-11,breakfast,Mix veg paratha,19.5,0.0,,True
+2026-06-11,breakfast,Bread,8.8,1.5,,True
+2026-06-11,breakfast,Curd,11.4,0.9,,True
+2026-06-11,breakfast,Boiled egg,10.1,2.0,,True
+2026-06-11,breakfast,Omelette,10.9,0.0,,True
+2026-06-11,breakfast,Cut fruit,13.9,1.8,,True
+2026-06-11,breakfast,Tea,39.3,19.1,,True
+2026-06-11,breakfast,Hot milk,39.3,14.0,,True
+2026-06-11,lunch,Aloo beans,29.1,6.2,,True
+2026-06-11,lunch,Punjabi kadhi pakoda,27.7,0.0,,True
+2026-06-11,lunch,Veg biryani,35.1,12.3,,True
+2026-06-11,lunch,Chapati,24.7,0.0,,True
+2026-06-11,lunch,Fryums,11.7,2.6,,True
+2026-06-11,dinner,Ghiya kofta,29.8,7.2,,True
+2026-06-11,dinner,Dal panchratan mix,34.8,17.8,,True
+2026-06-11,dinner,Mint and onion pulao,33.7,10.0,,True
+2026-06-11,dinner,Tandoori roti,29.8,11.4,,True
+2026-06-11,dinner,Sirka onion,8.4,0.1,,True
+2026-06-11,dinner,Egg curry,14.1,2.4,,True
+2026-06-11,dinner,Fruit custard,16.3,1.5,,True
+2026-06-12,breakfast,Veg upma,21.9,3.5,,True
+2026-06-12,breakfast,Aloo bhaji,21.4,5.9,,True
+2026-06-12,breakfast,Ajwaini paratha,19.4,6.1,,True
+2026-06-12,breakfast,Bread,11.0,3.8,,True
+2026-06-12,breakfast,Boiled egg,10.6,3.3,,True
+2026-06-12,breakfast,Bhurji,9.1,3.4,,True
+2026-06-12,breakfast,Banana,15.2,6.6,,True
+2026-06-12,breakfast,Tea,33.7,14.6,,True
+2026-06-12,breakfast,Hot milk,37.5,9.8,,True
+2026-06-12,lunch,Veg soya keema,26.3,12.1,,True
+2026-06-12,lunch,Black masoor ki dal,34.3,8.8,,True
+2026-06-12,lunch,  mint and cucumber raita ,18.6,1.7,,True
+2026-06-12,lunch,Green salad,8.9,0.9,,True
+2026-06-12,lunch,Chapati,32.7,7.5,,True
+2026-06-12,lunch,Steamed rice,44.4,15.4,,True
+2026-06-12,dinner,Malai kofta,27.6,5.3,,True
+2026-06-12,dinner,Black masoor dal,32.0,7.2,,True
+2026-06-12,dinner,Mint and onion pulao,37.6,15.0,,True
+2026-06-12,dinner,Chapati,28.1,7.0,,True
+2026-06-12,dinner,Sprout salad,9.0,0.6,,True
+2026-06-12,dinner,Rice kheer,17.6,3.3,,True
+2026-06-13,breakfast,Bread pakoda,8.2,1.3,,True
+2026-06-13,breakfast,Aloo pyaz paratha,20.1,7.4,,True
+2026-06-13,breakfast,Bread,9.6,2.5,,True
+2026-06-13,breakfast,Curd,13.2,0.0,,True
+2026-06-13,breakfast,Boiled egg,10.1,2.3,,True
+2026-06-13,breakfast,Omelette,10.7,0.0,,True
+2026-06-13,breakfast,Tea,34.3,14.9,,True
+2026-06-13,breakfast,Hot milk,38.8,11.5,,True
+2026-06-13,lunch,Rajma masala,34.3,0.0,,True
+2026-06-13,lunch,Aloo mutter,30.9,8.4,,True
+2026-06-13,lunch,Plain rice,41.7,7.9,,True
+2026-06-13,lunch,Chapati,28.9,1.9,,True
+2026-06-13,lunch,Green salad,6.8,0.0,,True
+2026-06-13,lunch,OTC raita,18.7,0.0,,True
+2026-06-13,dinner,Mix veg handi,24.9,13.3,g1,True
+2026-06-13,dinner,Dal punjabi,28.1,13.3,g1,True
+2026-06-13,dinner,Jeera rice,32.4,0.5,,True
+2026-06-13,dinner,Chapati,23.5,0.0,,True
+2026-06-13,dinner,Three bean salad,7.5,1.4,,True
+2026-06-13,dinner,Rice kheer,14.3,0.7,,True
+2026-06-14,breakfast,Veg upma,20.2,4.2,,True
+2026-06-14,breakfast,Sambhar,19.3,0.0,,True
+2026-06-14,breakfast,Uttapam,15.3,1.1,,True
+2026-06-14,breakfast,Bread,8.2,2.6,,True
+2026-06-14,breakfast,Boiled egg,8.9,2.3,,True
+2026-06-14,breakfast,Bhurji,9.1,3.8,,True
+2026-06-14,breakfast,Tea,30.4,13.8,,True
+2026-06-14,breakfast,Hot milk,33.0,12.8,,True
+2026-06-14,lunch,Bhature,34.2,7.4,,True
+2026-06-14,lunch,Black masoor ki dal,33.6,3.3,,True
+2026-06-14,lunch,Steamed rice,33.8,2.3,,True
+2026-06-14,lunch,Green salad,10.5,1.9,,True
+2026-06-14,dinner,White sauce pasta,30.7,0.0,,True
+2026-06-14,dinner,Dal makhani,33.6,1.5,,True
+2026-06-14,dinner,  jeera rice ,32.5,0.0,,True
+2026-06-14,dinner,Chapati,26.8,0.7,,True
+2026-06-14,dinner,Sirka onion,9.0,1.7,,True
+2026-06-14,dinner,Rice kheer,16.8,0.0,,True
+2026-06-15,breakfast,Veg upma,22.7,2.7,,True
+2026-06-15,breakfast,Paneer paratha,27.0,10.1,,True
+2026-06-15,breakfast,Bread,11.7,5.1,,True
+2026-06-15,breakfast,Boiled egg,11.7,3.1,,True
+2026-06-15,breakfast,Bhurji,11.6,5.1,,True
+2026-06-15,breakfast,  banana ,17.1,6.2,,True
+2026-06-15,breakfast,Tea,41.3,19.5,,True
+2026-06-15,breakfast,Hot milk,45.7,14.9,,True
+2026-06-15,lunch,Mutter paneer,26.6,3.1,,True
+2026-06-15,lunch,Pav,14.0,2.1,,True
+2026-06-15,lunch,Veg biryani,32.2,5.0,,True
+2026-06-15,lunch,Laccha onion,8.1,3.2,,True
+2026-06-15,dinner,Ghiya kofta,28.5,2.2,,True
+2026-06-15,dinner,Dal punjabi,28.9,2.9,,True
+2026-06-15,dinner,Steam rice,36.4,0.0,,True
+2026-06-15,dinner,Fryums,12.5,4.3,,True
+2026-06-15,dinner,Chapati,25.2,0.0,,True
+2026-06-15,dinner,Jalebi,16.5,0.5,,True
+2026-06-16,breakfast,Peanut poha,26.2,5.4,,True
+2026-06-16,breakfast,Aloo paratha,18.6,0.0,,True
+2026-06-16,breakfast,Atta bread,10.4,2.0,,True
+2026-06-16,breakfast,Curd,11.3,0.9,,True
+2026-06-16,breakfast,Boiled egg,10.1,1.1,,True
+2026-06-16,breakfast,Omelette,10.1,0.0,,True
+2026-06-16,breakfast,Cut fruit,16.0,3.8,,True
+2026-06-16,breakfast,Tea,41.6,22.9,,True
+2026-06-16,breakfast,Hot milk,38.7,10.3,,True
+2026-06-16,lunch,Pav bhaji,26.2,7.3,,True
+2026-06-16,lunch,Chole,31.2,10.1,,True
+2026-06-16,lunch,Plain rice,39.2,3.5,,True
+2026-06-16,lunch,Chapati,31.7,9.2,,True
+2026-06-16,lunch,OTC raita,16.9,0.0,,True
+2026-06-16,lunch,Laccha onion,8.3,3.1,,True
+2026-06-16,dinner,Kadhai soya,25.0,1.9,,True
+2026-06-16,dinner,Dal bukhara,21.6,0.0,,True
+2026-06-16,dinner,Veg pulao,31.8,3.9,,True
+2026-06-16,dinner,Chapati,29.4,4.3,,True
+2026-06-16,dinner,Tossed salad,7.9,0.9,,True
+2026-06-16,dinner,Suji halwa,15.4,0.0,,True
+2026-06-17,breakfast,Bombay sandwich,10.0,4.5,,True
+2026-06-17,breakfast,Dal pyaz paratha,22.5,3.3,,True
+2026-06-17,breakfast,Bread,11.6,5.7,,True
+2026-06-17,breakfast,Curd,10.8,0.0,,True
+2026-06-17,breakfast,Boiled egg,11.2,2.5,,True
+2026-06-17,breakfast,Bhurji,8.5,2.2,,True
+2026-06-17,breakfast,Whole fruit,17.1,6.1,,True
+2026-06-17,breakfast,Tea,37.5,18.4,,True
+2026-06-17,breakfast,Hot milk,39.5,15.3,,True
+2026-06-17,lunch,Rajma raseela,35.3,11.5,,True
+2026-06-17,lunch,Aloo mutter,28.2,0.0,,True
+2026-06-17,lunch,Steamed rice,42.6,11.9,,True
+2026-06-17,lunch,Chapati,27.7,2.1,,True
+2026-06-17,lunch,Green salad,8.3,0.0,,True
+2026-06-17,lunch,Mint and cucumber raita,16.4,1.0,,True
+2026-06-17,dinner,Veg kohlapuri,26.9,5.9,,True
+2026-06-17,dinner,Dal panchratan mix,31.3,15.5,,True
+2026-06-17,dinner,Masala pulao,35.8,19.6,,True
+2026-06-17,dinner,Chapati,31.0,9.9,,True
+2026-06-17,dinner,Green salad,8.4,0.7,,True
+2026-06-17,dinner,Jalebi,14.1,0.0,,True
+2026-06-18,breakfast,Macaroni,21.9,0.0,,True
+2026-06-18,breakfast,Mix veg paratha,19.0,0.0,,True
+2026-06-18,breakfast,Bread,10.8,3.4,,True
+2026-06-18,breakfast,Curd,13.5,3.8,,True
+2026-06-18,breakfast,Boiled egg,10.5,2.2,,True
+2026-06-18,breakfast,Omelette,10.1,0.0,,True
+2026-06-18,breakfast,Cut fruit,12.5,0.1,,True
+2026-06-18,breakfast,Tea,45.4,30.2,,True
+2026-06-18,breakfast,Hot milk,34.5,9.6,,True
+2026-06-18,lunch,Aloo beans,29.4,4.2,,True
+2026-06-18,lunch,Punjabi kadhi pakoda,30.3,2.1,,True
+2026-06-18,lunch,Veg biryani,40.7,14.3,,True
+2026-06-18,lunch,Chapati,31.4,5.7,,True
+2026-06-18,lunch,Fryums,12.1,3.6,,True
+2026-06-18,dinner,Ghiya kofta,30.0,5.1,,True
+2026-06-18,dinner,Dal panchratan mix,30.5,12.6,,True
+2026-06-18,dinner,Mint and onion pulao,36.5,12.7,,True
+2026-06-18,dinner,Tandoori roti,27.1,8.1,,True
+2026-06-18,dinner,Sirka onion,8.8,1.6,,True
+2026-06-18,dinner,Egg curry,14.4,2.5,,True
+2026-06-18,dinner,Fruit custard,16.7,2.3,,True
+2026-06-19,breakfast,Veg upma,27.6,7.8,,True
+2026-06-19,breakfast,Aloo bhaji,19.5,2.7,,True
+2026-06-19,breakfast,Ajwaini paratha,20.8,7.8,,True
+2026-06-19,breakfast,Bread,10.7,3.1,,True
+2026-06-19,breakfast,Boiled egg,11.5,2.7,,True
+2026-06-19,breakfast,Bhurji,11.1,5.5,,True
+2026-06-19,breakfast,Banana,16.8,6.9,,True
+2026-06-19,breakfast,Tea,35.9,17.6,,True
+2026-06-19,breakfast,Hot milk,46.9,18.7,,True
+2026-06-19,lunch,Veg soya keema,27.3,11.3,,True
+2026-06-19,lunch,Black masoor ki dal,36.0,11.1,,True
+2026-06-19,lunch,Mint and cucumber raita,18.0,2.0,,True
+2026-06-19,lunch,Green salad,7.9,0.0,,True
+2026-06-19,lunch,Chapati,27.3,1.1,,True
+2026-06-19,lunch,Steamed rice,37.9,11.3,,True
+2026-06-19,dinner,Malai kofta,29.1,5.3,,True
+2026-06-19,dinner,Black masoor dal,27.4,4.0,,True
+2026-06-19,dinner,Mint and onion pulao,36.9,12.4,,True
+2026-06-19,dinner,Chapati,28.7,5.5,,True
+2026-06-19,dinner,Sprout salad,7.3,0.0,,True
+2026-06-19,dinner,Rice kheer,14.4,0.5,,True
+2026-06-20,breakfast,Bread pakoda,9.5,3.0,,True
+2026-06-20,breakfast,Aloo pyaz paratha,18.3,3.2,,True
+2026-06-20,breakfast,Bread,13.1,6.1,,True
+2026-06-20,breakfast,Curd,12.5,0.9,,True
+2026-06-20,breakfast,Boiled egg,9.8,1.6,,True
+2026-06-20,breakfast,Omelette,11.3,0.0,,True
+2026-06-20,breakfast,Tea,37.8,18.9,,True
+2026-06-20,breakfast,Hot milk,36.8,12.0,,True
+2026-06-20,lunch,Rajma masala,32.8,0.0,,True
+2026-06-20,lunch,Aloo mutter,33.6,7.7,,True
+2026-06-20,lunch,Plain rice,37.3,0.0,,True
+2026-06-20,lunch,Chapati,31.7,4.7,,True
+2026-06-20,lunch,Green salad,9.6,0.8,,True
+2026-06-20,lunch,OTC raita,16.3,0.0,,True
+2026-06-20,dinner,Mix veg handi,26.2,10.0,,True
+2026-06-20,dinner,Dal punjabi,27.0,0.0,,True
+2026-06-20,dinner,Jeera rice,32.6,0.9,,True
+2026-06-20,dinner,Chapati,23.1,1.5,,True
+2026-06-20,dinner,Three bean salad,8.2,0.3,,True
+2026-06-20,dinner,Rice kheer,14.2,1.9,,True
+2026-06-21,breakfast,Veg upma,18.6,2.1,,True
+2026-06-21,breakfast,Sambhar,15.5,0.5,,True
+2026-06-21,breakfast,Uttapam,14.5,1.7,,True
+2026-06-21,breakfast,Bread,6.6,0.5,,True
+2026-06-21,breakfast,  boiled egg ,8.7,3.2,,True
+2026-06-21,breakfast,Bhurji,6.8,2.7,,True
+2026-06-21,breakfast,Tea,27.8,14.0,,True
+2026-06-21,breakfast,Hot milk,28.3,8.5,,True
+2026-06-21,lunch,Bhature,28.7,4.1,,True
+2026-06-21,lunch,Black masoor ki dal,31.1,2.7,,True
+2026-06-21,lunch,Steamed rice,37.2,5.0,,True
+2026-06-21,lunch,Green salad,9.7,0.1,,True
+2026-06-21,dinner,White sauce pasta,31.6,5.4,,True
+2026-06-21,dinner,Dal makhani,32.2,6.2,,True
+2026-06-21,dinner,Jeera rice,30.7,0.0,,True
+2026-06-21,dinner,Chapati,21.6,1.8,,True
+2026-06-21,dinner,Sirka onion,7.9,1.6,,True
+2026-06-21,dinner,Rice kheer,15.9,2.9,,True
+2026-06-22,breakfast,Veg upma,21.4,0.6,,True
+2026-06-22,breakfast,Paneer paratha,19.6,2.5,,True
+2026-06-22,breakfast,Bread,10.7,4.7,,True
+2026-06-22,breakfast,Boiled egg,8.4,0.8,,True
+2026-06-22,breakfast,Bhurji,11.0,6.1,,True
+2026-06-22,breakfast,Banana,15.4,7.1,,True
+2026-06-22,breakfast,Tea,35.3,17.3,,True
+2026-06-22,breakfast,Hot milk,37.0,14.2,,True
+2026-06-22,lunch,Mutter paneer,25.5,2.9,,True
+2026-06-22,lunch,Pav,15.4,4.8,,True
+2026-06-22,lunch,Veg biryani,41.6,20.7,,True
+2026-06-22,lunch,Laccha onion,8.0,2.7,,True
+2026-06-22,dinner,Ghiya kofta,34.5,13.0,,True
+2026-06-22,dinner,Dal punjabi,30.4,0.0,,True
+2026-06-22,dinner,Steam rice,36.8,0.4,,True
+2026-06-22,dinner,Fryums,13.9,5.1,,True
+2026-06-22,dinner,Chapati,25.3,4.9,,True
+2026-06-22,dinner,Jalebi,15.8,0.0,,True
+2026-06-23,breakfast,Peanut poha,22.5,4.3,,True
+2026-06-23,breakfast,Aloo paratha,18.3,3.3,,True
+2026-06-23,breakfast,Atta bread,8.2,0.0,,True
+2026-06-23,breakfast,Curd,11.0,0.6,,True
+2026-06-23,breakfast,Boiled egg,10.5,4.1,,True
+2026-06-23,breakfast,Omelette,12.5,1.6,,True
+2026-06-23,breakfast,Cut fruit,11.3,0.4,,True
+2026-06-23,breakfast,Tea,40.2,19.9,,True
+2026-06-23,breakfast,Hot milk,35.2,10.5,,True
+2026-06-23,lunch,Pav bhaji,32.5,10.0,,True
+2026-06-23,lunch,Chole,36.6,13.7,,True
+2026-06-23,lunch,Plain rice,32.7,0.0,,True
+2026-06-23,lunch,Chapati,27.2,0.0,,True
+2026-06-23,lunch,OTC raita,16.5,0.0,,True
+2026-06-23,lunch,Laccha onion,8.1,2.1,,True
+2026-06-23,dinner,Kadhai soya,30.3,3.3,,True
+2026-06-23,dinner,Dal bukhara,31.3,6.9,,True
+2026-06-23,dinner,Veg pulao,40.6,11.3,,True
+2026-06-23,dinner,Chapati,32.7,9.6,,True
+2026-06-23,dinner,Tossed salad,9.4,3.2,,True
+2026-06-23,dinner,Suji halwa,15.7,2.3,,True
+2026-06-24,breakfast,Bombay sandwich,10.8,3.6,,True
+2026-06-24,breakfast,Dal pyaz paratha,22.3,4.6,,True
+2026-06-24,breakfast,Bread,7.2,1.0,,True
+2026-06-24,breakfast,Curd,11.6,0.4,,True
+2026-06-24,breakfast,Boiled egg,9.7,0.3,,True
+2026-06-24,breakfast,Bhurji,10.2,3.4,,True
+2026-06-24,breakfast,Whole fruit,14.2,2.4,,True
+2026-06-24,breakfast,Tea,33.8,14.9,,True
+2026-06-24,breakfast,Hot milk,33.6,8.4,,True
+2026-06-24,lunch,Rajma raseela,30.1,7.1,,True
+2026-06-24,lunch,Aloo mutter,25.1,0.0,,True
+2026-06-24,lunch,Steamed rice,38.2,8.1,,True
+2026-06-24,lunch,Chapati,31.0,4.4,,True
+2026-06-24,lunch,Green salad,9.3,0.3,,True
+2026-06-24,lunch,Mint and cucumber raita,19.6,2.2,,True
+2026-06-24,dinner,Veg kohlapuri,32.5,11.9,,True
+2026-06-24,dinner,Dal panchratan mix,38.6,18.3,,True
+2026-06-24,dinner,Masala pulao,39.0,21.3,,True
+2026-06-24,dinner,Chapati,31.8,4.6,,True
+2026-06-24,dinner,Green salad,9.1,0.8,,True
+2026-06-24,dinner,Jalebi,16.7,1.6,,True
+2026-06-25,breakfast,Macaroni,29.6,1.7,,True
+2026-06-25,breakfast,Mix veg paratha,24.3,0.0,,True
+2026-06-25,breakfast,Bread,11.0,2.8,,True
+2026-06-25,breakfast,Curd,12.0,0.0,,True
+2026-06-25,breakfast,Boiled egg,9.2,0.9,,True
+2026-06-25,breakfast,Omelette,10.3,0.0,,True
+2026-06-25,breakfast,Cut fruit,13.7,0.6,,True
+2026-06-25,breakfast,Tea,41.1,22.8,,True
+2026-06-25,breakfast,Hot milk,44.3,17.5,,True
+2026-06-25,lunch,Aloo beans,26.4,3.5,,True
+2026-06-25,lunch,Punjabi kadhi pakoda,30.3,0.5,,True
+2026-06-25,lunch,Veg biryani,41.1,20.6,,True
+2026-06-25,lunch,Chapati,35.6,11.0,,True
+2026-06-25,lunch,Fryums,10.3,1.7,,True
+2026-06-25,dinner,Ghiya kofta,26.0,22.4,g1,True
+2026-06-25,dinner,Dal panchratan mix,31.6,22.4,g1,True
+2026-06-25,dinner,Mint and onion pulao,40.1,18.6,,True
+2026-06-25,dinner,Tandoori roti,23.6,5.9,,True
+2026-06-25,dinner,Sirka onion,8.4,0.0,,True
+2026-06-25,dinner,Egg curry,13.7,0.2,,True
+2026-06-25,dinner,Fruit custard,15.8,1.4,,True
+2026-06-26,breakfast,Veg upma,25.4,4.6,,True
+2026-06-26,breakfast,Aloo bhaji,21.0,4.0,,True
+2026-06-26,breakfast,Ajwaini paratha,21.7,6.6,,True
+2026-06-26,breakfast,Bread,10.7,2.8,,True
+2026-06-26,breakfast,Boiled egg,10.0,1.8,,True
+2026-06-26,breakfast,Bhurji,10.3,4.2,,True
+2026-06-26,breakfast,Banana,14.4,5.2,,True
+2026-06-26,breakfast,Tea,36.8,17.5,,True
+2026-06-26,breakfast,Hot milk,44.6,14.9,,True
+2026-06-26,lunch,Veg soya keema,31.3,11.4,,True
+2026-06-26,lunch,Black masoor ki dal,33.6,5.3,,True
+2026-06-26,lunch,Mint and cucumber raita,19.5,1.4,,True
+2026-06-26,lunch,Green salad,9.3,0.3,,True
+2026-06-26,lunch,Chapati,33.6,7.5,,True
+2026-06-26,lunch,Steamed rice,38.6,9.4,,True
+2026-06-26,dinner,Malai kofta,29.4,7.0,,True
+2026-06-26,dinner,Black masoor dal,30.7,2.6,,True
+2026-06-26,dinner,Mint and onion pulao,35.4,14.8,,True
+2026-06-26,dinner,Chapati,28.5,5.0,,True
+2026-06-26,dinner,Sprout salad,8.2,0.0,,True
+2026-06-26,dinner,Rice kheer,15.8,1.4,,True
+2026-06-27,breakfast,Bread pakoda,9.3,2.6,,True
+2026-06-27,breakfast,Aloo pyaz paratha,21.9,7.9,,True
+2026-06-27,breakfast,  bread ,8.2,1.1,,True
+2026-06-27,breakfast,Curd,14.0,4.1,,True
+2026-06-27,breakfast,Boiled egg,9.7,1.0,,True
+2026-06-27,breakfast,Omelette,10.2,0.0,,True
+2026-06-27,breakfast,Tea,36.9,18.7,,True
+2026-06-27,breakfast,Hot milk,43.3,14.6,,True
+2026-06-27,lunch,Rajma masala,31.9,0.0,,True
+2026-06-27,lunch,Aloo mutter,26.9,2.1,,True
+2026-06-27,lunch,Plain rice,40.9,4.2,,True
+2026-06-27,lunch,Chapati,31.1,6.8,,True
+2026-06-27,lunch,Green salad,8.0,0.0,,True
+2026-06-27,lunch,OTC raita,17.7,0.0,,True
+2026-06-27,dinner,Mix veg handi,25.3,5.3,,True
+2026-06-27,dinner,Dal punjabi,32.0,10.9,,True
+2026-06-27,dinner,Jeera rice,32.4,0.0,,True
+2026-06-27,dinner,Chapati,29.8,4.0,,True
+2026-06-27,dinner,Three bean salad,7.2,0.0,,True
+2026-06-27,dinner,Rice kheer,14.4,3.2,,True
+2026-06-28,breakfast,Veg upma,19.5,4.1,,True
+2026-06-28,breakfast,Sambhar,19.0,3.1,,True
+2026-06-28,breakfast,Uttapam,15.2,3.3,,True
+2026-06-28,breakfast,Bread,7.8,2.2,,True
+2026-06-28,breakfast,Boiled egg,8.4,2.6,,True
+2026-06-28,breakfast,Bhurji,7.0,2.6,,True
+2026-06-28,breakfast,Tea,27.1,14.1,,True
+2026-06-28,breakfast,Hot milk,32.6,10.7,,True
+2026-06-28,lunch,Bhature,34.6,5.7,,True
+2026-06-28,lunch,Black masoor ki dal,28.2,0.0,,True
+2026-06-28,lunch,Steamed rice,35.7,4.3,,True
+2026-06-28,lunch,Green salad,9.5,0.3,,True
+2026-06-28,dinner,White sauce pasta,33.2,9.1,,True
+2026-06-28,dinner,Dal makhani,26.8,0.0,,True
+2026-06-28,dinner,Jeera rice,26.7,0.0,,True
+2026-06-28,dinner,Chapati,24.1,1.4,,True
+2026-06-28,dinner,Sirka onion,7.5,1.0,,True
+2026-06-28,dinner,Rice kheer,15.4,3.5,,True
+2026-06-29,breakfast,Veg upma,24.7,4.8,,True
+2026-06-29,breakfast,Paneer paratha,16.7,0.0,,True
+2026-06-29,breakfast,Bread,10.4,2.1,,True
+2026-06-29,breakfast,Boiled egg,11.2,3.1,,True
+2026-06-29,breakfast,Bhurji,9.9,4.1,,True
+2026-06-29,breakfast,Banana,13.0,4.0,,True
+2026-06-29,breakfast,Tea,37.1,18.7,,True
+2026-06-29,breakfast,Hot milk,38.9,12.2,,True
+2026-06-29,lunch,Mutter paneer,30.8,0.8,,True
+2026-06-29,lunch,Pav,17.4,3.0,,True
+2026-06-29,lunch,Veg biryani,36.9,12.2,,True
+2026-06-29,lunch,Laccha onion,9.6,4.1,,True
+2026-06-29,dinner,Ghiya kofta,28.1,5.8,,True
+2026-06-29,dinner,Dal punjabi,30.6,3.5,,True
+2026-06-29,dinner,Steam rice,31.9,0.0,,True
+2026-06-29,dinner,Fryums,10.3,3.0,,True
+2026-06-29,dinner,chapathi,24.3,0.0,,True
+2026-06-29,dinner,Jalebi,17.3,2.3,,True
+2026-06-30,breakfast,Peanut poha,22.8,4.4,,True
+2026-06-30,breakfast,Aloo paratha,20.4,4.9,,True
+2026-06-30,breakfast,Atta bread,10.9,2.2,,True
+2026-06-30,breakfast,Curd,11.7,2.2,,True
+2026-06-30,breakfast,Boiled egg,12.1,5.5,,True
+2026-06-30,breakfast,Omelette,10.1,0.0,,True
+2026-06-30,breakfast,Cut fruit,15.0,2.1,,True
+2026-06-30,breakfast,Tea,33.0,16.0,,True
+2026-06-30,breakfast,Hot milk,35.0,12.0,,True
+2026-06-30,lunch,Pav bhaji,30.6,10.9,,True
+2026-06-30,lunch,Chole,27.5,5.7,,True
+2026-06-30,lunch,  plain rice ,33.9,0.8,,True
+2026-06-30,lunch,Chapati,27.3,4.3,,True
+2026-06-30,lunch,OTC raita,17.4,0.0,,True
+2026-06-30,lunch,Laccha onion,8.6,4.0,,True
+2026-06-30,dinner,Kadhai soya,29.5,0.0,,True
+2026-06-30,dinner,Dal bukhara,35.8,9.9,,True
+2026-06-30,dinner,Veg pulao,31.2,4.2,,True
+2026-06-30,dinner,Chapati,24.0,0.0,,True
+2026-06-30,dinner,Tossed salad,9.2,3.0,,True
+2026-06-30,dinner,Suji halwa,16.2,0.4,,True
+2026-07-01,breakfast,Bombay sandwich,15.6,5.6,,True
+2026-07-01,breakfast,Dal pyaz paratha,26.3,0.0,,True
+2026-07-01,breakfast,Bread,15.0,6.7,,True
+2026-07-01,breakfast,Curd,19.4,3.1,,True
+2026-07-01,breakfast,Boiled egg,16.2,4.6,,True
+2026-07-01,breakfast,Bhurji,14.8,6.2,,True
+2026-07-01,breakfast,Whole fruit,23.3,6.6,,True
+2026-07-01,breakfast,  tea ,50.4,23.7,,True
+2026-07-01,breakfast,Hot milk,47.6,8.2,,True
+2026-07-01,lunch,Punjabi kadhi pakoda,52.6,11.6,,True
+2026-07-01,lunch,  aloo mutter ,39.8,4.6,,True
+2026-07-01,lunch,Plain rice,56.7,0.0,,True
+2026-07-01,lunch,Chapati,43.6,4.7,,True
+2026-07-01,lunch,Green salad,11.6,0.0,,True
+2026-07-01,lunch,Mint and cucumber raita,25.1,1.1,,True
+2026-07-01,dinner,Veg kohlapuri,42.1,11.3,,True
+2026-07-01,dinner,Chana dal,42.0,10.7,,True
+2026-07-01,dinner,Masala pulao,46.4,18.2,,True
+2026-07-01,dinner,Chapati,45.9,16.0,,True
+2026-07-01,dinner,Green salad,11.0,0.0,,True
+2026-07-01,dinner,Besan barfi,21.6,5.4,,True
+2026-07-02,breakfast,Macaroni,37.0,0.0,,True
+2026-07-02,breakfast,Mix veg paratha,35.3,0.0,,True
+2026-07-02,breakfast,Bread,16.4,4.6,,True
+2026-07-02,breakfast,Curd,16.7,0.4,,True
+2026-07-02,breakfast,Boiled egg,15.2,4.6,,True
+2026-07-02,breakfast,Omelette,14.0,0.0,,True
+2026-07-02,breakfast,Cut fruit,21.9,4.4,,True
+2026-07-02,breakfast,Tea,52.6,23.5,,True
+2026-07-02,breakfast,Hot milk,54.6,14.4,,True
+2026-07-02,lunch,Aloo beans,43.9,14.0,,True
+2026-07-02,lunch,Punjabi kadhi pakoda,57.8,19.8,,True
+2026-07-02,lunch,Veg biryani,59.8,29.4,,True
+2026-07-02,lunch,Chapati,35.7,0.7,,True
+2026-07-02,lunch,Fryums,17.0,6.1,,True
+2026-07-02,dinner,Kadhai paneer,40.3,0.0,,True
+2026-07-02,dinner,Mix dal,57.7,32.5,,True
+2026-07-02,dinner,Veg fried rice,56.8,20.1,,True
+2026-07-02,dinner,Tandoori roti,40.4,9.7,,True
+2026-07-02,dinner,Sirka onion,10.8,0.0,,True
+2026-07-02,dinner,Egg curry,19.9,2.4,,True
+2026-07-02,dinner,Fruit custard,25.8,2.7,,True
+2026-07-04,breakfast,Bread pakoda,13.6,3.4,,True
+2026-07-04,breakfast,Aloo pyaz paratha,27.9,7.2,,True
+2026-07-04,breakfast,Bread,16.1,5.6,,True
+2026-07-04,breakfast,Curd,17.8,1.9,,True
+2026-07-04,breakfast,Boiled egg,13.3,0.9,,True
+2026-07-04,breakfast,Omelette,11.7,0.0,,True
+2026-07-04,breakfast,Tea,50.6,20.2,,True
+2026-07-04,breakfast,Hot milk,51.9,14.7,,True
+2026-07-04,lunch,Rajma masala,53.0,7.4,,True
+2026-07-04,lunch,Aloo beans,38.5,5.0,,True
+2026-07-04,lunch,Jeera rice,52.2,0.0,,True
+2026-07-04,lunch,Chapati,41.8,9.2,,True
+2026-07-04,lunch,Green salad,11.8,1.2,,True
+2026-07-04,lunch,Mint and cucumber raita,30.6,5.6,,True
+2026-07-04,dinner,Mix veg handi,36.8,8.9,,True
+2026-07-04,dinner,Dal makhani,45.5,4.9,,True
+2026-07-04,dinner,Mint and onion pulao,46.0,17.9,,True
+2026-07-04,dinner,Chapati,36.6,3.8,,True
+2026-07-04,dinner,Three bean salad,10.1,0.0,,True
+2026-07-04,dinner,Fruit custard,21.2,0.0,,True
+2026-07-05,breakfast,Vermicelli,28.2,4.4,,True
+2026-07-05,breakfast,Sambhar,27.3,1.4,,True
+2026-07-05,breakfast,Uttapam,20.3,0.0,,True
+2026-07-05,breakfast,Bread,12.6,4.6,,True
+2026-07-05,breakfast,Boiled egg,12.3,4.5,,True
+2026-07-05,breakfast,Bhurji,11.4,5.6,,True
+2026-07-05,breakfast,Tea,40.2,22.1,,True
+2026-07-05,breakfast,Hot milk,38.7,11.1,,True
+2026-07-05,lunch,Bhature,47.7,9.2,,True
+2026-07-05,lunch,Chole,41.5,9.2,,True
+2026-07-05,lunch,Jeera rice,54.9,0.0,,True
+2026-07-05,lunch,Laccha onion,12.2,3.9,,True
+2026-07-05,dinner,White sauce pasta,33.9,0.0,,True
+2026-07-05,dinner,Black masoor dal,39.9,6.5,,True
+2026-07-05,dinner,  veg fried rice ,61.3,25.4,,True
+2026-07-05,dinner,Chapati,38.1,6.3,,True
+2026-07-05,dinner,  tossed salad ,12.2,2.9,,True
+2026-07-05,dinner,Gulab jamun,20.6,0.0,,True
+2026-07-06,breakfast,Vermicelli,38.0,0.5,,True
+2026-07-06,breakfast,Paneer paratha,31.4,5.0,,True
+2026-07-06,breakfast,Bread,13.8,2.2,,True
+2026-07-06,breakfast,Boiled egg,16.8,3.9,,True
+2026-07-06,breakfast,Bhurji,14.0,6.4,,True
+2026-07-06,breakfast,Banana,20.5,8.2,,True
+2026-07-06,breakfast,Tea,62.5,38.2,,True
+2026-07-06,breakfast,Hot milk,59.5,25.7,,True
+2026-07-06,lunch,Aloo beans,37.7,6.0,,True
+2026-07-06,lunch,Pav,22.8,6.7,,True
+2026-07-06,lunch,Veg biryani,52.4,18.5,,True
+2026-07-06,lunch,Laccha onion,10.3,2.1,,True
+2026-07-06,dinner,Ghiya kofta,38.5,4.8,,True
+2026-07-06,dinner,Dal punjabi,49.3,7.4,,True
+2026-07-06,dinner,Mint and onion pulao,50.3,18.6,,True
+2026-07-06,dinner,Fryums,16.1,5.3,,True
+2026-07-06,dinner,Chapati,43.1,9.3,,True
+2026-07-06,dinner,  jalebi ,26.5,3.4,,True
+2026-07-07,breakfast,Peanut poha,36.8,11.4,,True
+2026-07-07,breakfast,Aloo paratha,27.1,0.0,,True
+2026-07-07,breakfast,Atta bread,13.6,1.7,,True
+2026-07-07,breakfast,Plain curd,16.5,0.0,,True
+2026-07-07,breakfast,Boiled egg,13.0,0.6,,True
+2026-07-07,breakfast,Omelette,13.4,0.0,,True
+2026-07-07,breakfast,Cut fruit,19.7,3.6,,True
+2026-07-07,breakfast,Tea,58.0,31.9,,True
+2026-07-07,breakfast,Hot milk,51.2,9.0,,True
+2026-07-07,lunch,Mutter paneer,38.8,6.8,,True
+2026-07-07,lunch,Chole,33.9,1.8,,True
+2026-07-07,lunch,Plain rice,51.2,2.7,,True
+2026-07-07,lunch,Chapati,45.4,8.4,,True
+2026-07-07,lunch,OTC raita,23.3,0.0,,True
+2026-07-07,lunch,Green salad,10.9,0.0,,True
+2026-07-07,dinner,Kadhai soya,36.9,0.0,,True
+2026-07-07,dinner,Dal bukhara,48.5,15.5,,True
+2026-07-07,dinner,Masala pulao,52.0,28.0,,True
+2026-07-07,dinner,Chapati,41.6,2.4,,True
+2026-07-07,dinner,Tossed salad,13.1,3.3,,True
+2026-07-07,dinner,Suji halwa,26.0,4.4,,True
+2026-07-08,breakfast,Bombay sandwich,13.4,4.0,,True
+2026-07-08,breakfast,Dal pyaz paratha,30.5,5.0,,True
+2026-07-08,breakfast,Bread,15.7,7.7,,True
+2026-07-08,breakfast,Curd,18.9,3.9,,True
+2026-07-08,breakfast,Boiled egg,11.4,1.4,,True
+2026-07-08,breakfast,Bhurji,15.9,7.0,,True
+2026-07-08,breakfast,Whole fruit,18.3,3.0,,True
+2026-07-08,breakfast,Tea,54.5,30.0,,True
+2026-07-08,breakfast,Hot milk,52.3,14.0,,True
+2026-07-08,lunch,Punjabi kadhi pakoda,37.5,2.4,,True
+2026-07-08,lunch,Aloo mutter,42.3,8.1,,True
+2026-07-08,lunch,Plain rice,50.5,0.5,,True
+2026-07-08,lunch,Chapati,35.4,3.7,,True
+2026-07-08,lunch,Green salad,10.8,0.0,,True
+2026-07-08,lunch,Mint and cucumber raita,20.3,0.0,,True
+2026-07-08,dinner,Veg kohlapuri,38.2,7.5,,True
+2026-07-08,dinner,Chana dal,46.5,16.5,,True
+2026-07-08,dinner,Masala pulao,50.3,26.6,,True
+2026-07-08,dinner,Chapati,41.4,9.4,,True
+2026-07-08,dinner,Green salad,11.6,1.8,,True
+2026-07-08,dinner,Besan barfi,22.6,3.5,,True
+2026-07-09,breakfast,Macaroni,34.9,0.0,,True
+2026-07-09,breakfast,Mix veg paratha,27.7,0.0,,True
+2026-07-09,breakfast,Bread,15.3,5.3,,True
+2026-07-09,breakfast,  curd ,17.3,0.3,,True
+2026-07-09,breakfast,Boiled egg,14.1,2.5,,True
+2026-07-09,breakfast,Omelette,13.1,0.0,,True
+2026-07-09,breakfast,Cut fruit,20.1,6.1,,True
+2026-07-09,breakfast,Tea,50.4,25.6,,True
+2026-07-09,breakfast,Hot milk,45.6,10.2,,True
+2026-07-09,lunch,Aloo beans,44.2,11.1,,True
+2026-07-09,lunch,Punjabi kadhi pakoda,44.9,2.2,,True
+2026-07-09,lunch,Veg biryani,56.1,26.7,,True
+2026-07-09,lunch,Chapati,33.7,0.0,,True
+2026-07-09,lunch,Fryums,15.5,2.7,,True
+2026-07-09,dinner,Kadhai paneer,39.8,1.6,,True
+2026-07-09,dinner,Mix dal,46.7,18.6,,True
+2026-07-09,dinner,Veg fried rice,51.6,4.3,,True
+2026-07-09,dinner,Tandoori roti,40.1,11.6,,True
+2026-07-09,dinner,Sirka onion,10.3,0.0,,True
+2026-07-09,dinner,Egg curry,18.7,0.3,,True
+2026-07-09,dinner,Fruit custard,23.4,0.0,,True
+2026-07-10,breakfast,Vermicelli,41.1,2.0,,True
+2026-07-10,breakfast,Aloo bhaji,30.6,7.5,,True
+2026-07-10,breakfast,Ajwaini paratha,31.3,11.1,,True
+2026-07-10,breakfast,Bread,15.0,5.4,,True
+2026-07-10,breakfast,Boiled egg,13.9,2.0,,True
+2026-07-10,breakfast,Bhurji,15.3,6.3,,True
+2026-07-10,breakfast,Banana,23.9,9.8,,True
+2026-07-10,breakfast,Tea,54.6,27.1,,True
+2026-07-10,breakfast,Hot milk,57.1,15.8,,True
+2026-07-10,lunch,Aloo mutter,41.3,2.9,,True
+2026-07-10,lunch,Rajma masala,51.1,2.8,,True
+2026-07-10,lunch,Mix veg raita,25.5,7.2,,True
+2026-07-10,lunch,Green salad,12.3,0.7,,True
+2026-07-10,lunch,Chapati,40.0,8.1,,True
+2026-07-10,lunch,Steamed rice,46.2,4.9,,True
+2026-07-10,dinner,Malai kofta,36.8,1.3,,True
+2026-07-10,dinner,Chana dal,42.1,5.1,,True
+2026-07-10,dinner,Mint and onion pulao,51.1,17.7,,True
+2026-07-10,dinner,Chapati,36.9,0.0,,True
+2026-07-10,dinner,Sprout salad,12.0,0.0,,True
+2026-07-10,dinner,Rice kheer,22.2,0.0,,True
+2026-07-12,breakfast,Vermicelli,25.6,1.5,,True
+2026-07-12,breakfast,Sambhar,25.5,0.0,,True
+2026-07-12,breakfast,Uttapam,20.9,2.4,,True
+2026-07-12,breakfast,Bread,13.7,6.1,,True
+2026-07-12,breakfast,Boiled egg,12.4,4.2,,True
+2026-07-12,breakfast,Bhurji,11.8,5.2,,True
+2026-07-12,breakfast,Tea,46.1,24.1,,True
+2026-07-12,breakfast,Hot milk,41.7,10.5,,True
+2026-07-12,lunch,Bhature,43.2,6.3,,True
+2026-07-12,lunch,Chole,46.5,17.2,,True
+2026-07-12,lunch,Jeera rice,52.6,0.2,,True
+2026-07-12,lunch,Laccha onion,11.2,2.3,,True
+2026-07-12,dinner,White sauce pasta,46.3,4.0,,True
+2026-07-12,dinner,Black masoor dal,39.6,6.3,,True
+2026-07-12,dinner,Veg fried rice,54.1,12.8,,True
+2026-07-12,dinner,Chapati,34.0,1.1,,True
+2026-07-12,dinner,Tossed salad,10.0,1.3,,True
+2026-07-12,dinner,Gulab jamun,19.0,0.0,,True
+2026-07-13,breakfast,Vermicelli,34.3,0.0,,True
+2026-07-13,breakfast,Paneer paratha,32.8,4.2,,True
+2026-07-13,breakfast,Bread,14.4,3.7,,True
+2026-07-13,breakfast,Boiled egg,15.3,4.0,,True
+2026-07-13,breakfast,Bhurji,16.0,8.4,,True
+2026-07-13,breakfast,Banana,24.7,6.8,,True
+2026-07-13,breakfast,Tea,53.5,21.4,,True
+2026-07-13,breakfast,Hot milk,63.7,22.7,,True
+2026-07-13,lunch,Aloo beans,44.1,13.7,,True
+2026-07-13,lunch,Pav,19.2,3.6,,True
+2026-07-13,lunch,Veg biryani,49.1,8.9,,True
+2026-07-13,lunch,Laccha onion,12.4,4.0,,True
+2026-07-13,dinner,Ghiya kofta,47.5,12.4,,True
+2026-07-13,dinner,Dal punjabi,54.6,14.2,,True
+2026-07-13,dinner,Mint and onion pulao,68.0,28.4,,True
+2026-07-13,dinner,Fryums,20.1,8.1,,True
+2026-07-13,dinner,Chapati,39.9,0.0,,True
+2026-07-13,dinner,Jalebi,24.9,3.1,,True
+2026-07-14,breakfast,Peanut poha,34.3,7.9,,True
+2026-07-14,breakfast,Aloo paratha,27.1,0.7,,True
+2026-07-14,breakfast,Atta bread,14.9,1.2,,True
+2026-07-14,breakfast,Plain curd,17.5,0.5,,True
+2026-07-14,breakfast,  boiled egg ,14.4,2.7,,True
+2026-07-14,breakfast,Omelette,17.7,0.0,,True
+2026-07-14,breakfast,Cut fruit,18.2,3.4,,True
+2026-07-14,breakfast,Tea,49.8,21.2,,True
+2026-07-14,breakfast,Hot milk,49.2,11.3,,True
+2026-07-14,lunch,Mutter paneer,39.6,0.2,,True
+2026-07-14,lunch,Chole,44.4,12.8,,True
+2026-07-14,lunch,Plain rice,63.7,13.3,,True
+2026-07-14,lunch,Chapati,36.1,7.7,,True
+2026-07-14,lunch,OTC raita,19.2,0.0,,True
+2026-07-14,lunch,Green salad,12.5,1.0,,True
+2026-07-14,dinner,Kadhai soya,41.6,6.4,,True
+2026-07-14,dinner,Dal bukhara,41.2,3.5,,True
+2026-07-14,dinner,  masala pulao ,51.7,28.2,,True
+2026-07-14,dinner,Chapati,37.2,8.5,,True
+2026-07-14,dinner,Tossed salad,12.5,3.5,,True
+2026-07-14,dinner,Suji halwa,23.6,0.5,,True
+2026-07-15,breakfast,Bombay sandwich,13.3,4.6,,True
+2026-07-15,breakfast,Dal pyaz paratha,30.9,5.9,,True
+2026-07-15,breakfast,  bread ,13.1,4.9,,True
+2026-07-15,breakfast,Curd,17.0,1.1,,True
+2026-07-15,breakfast,Boiled egg,13.9,1.7,,True
+2026-07-15,breakfast,Bhurji,13.4,5.0,,True
+2026-07-15,breakfast,Whole fruit,21.8,8.4,,True
+2026-07-15,breakfast,Tea,42.8,14.1,,True
+2026-07-15,breakfast,Hot milk,52.8,16.1,,True
+2026-07-15,lunch,Punjabi kadhi pakoda,42.4,2.0,,True
+2026-07-15,lunch,Aloo mutter,35.5,0.0,,True
+2026-07-15,lunch,Plain rice,56.4,5.3,,True
+2026-07-15,lunch,Chapati,45.9,3.2,,True
+2026-07-15,lunch,Green salad,12.4,0.0,,True
+2026-07-15,lunch,Mint and cucumber raita,25.5,0.9,,True
+2026-07-15,dinner,Veg kohlapuri,43.0,13.1,,True
+2026-07-15,dinner,Chana dal,46.3,14.8,,True
+2026-07-15,dinner,Masala pulao,58.2,26.9,,True
+2026-07-15,dinner,Chapati,38.0,3.6,,True
+2026-07-15,dinner,Green salad,12.8,1.2,,True
+2026-07-15,dinner,Besan barfi,26.0,7.2,,True
+2026-07-16,breakfast,Macaroni,37.4,0.0,,True
+2026-07-16,breakfast,Mix veg paratha,33.1,0.0,,True
+2026-07-16,breakfast,Bread,14.0,3900 g,,True
+2026-07-16,breakfast,Curd,16.3,0.0,,True
+2026-07-16,breakfast,Boiled egg,13.9,0.8,,True
+2026-07-16,breakfast,Omelette,17.7,0.0,,True
+2026-07-16,breakfast,Cut fruit,23.5,4.7,,True
+2026-07-16,breakfast,Tea,47.0,19.8,,True
+2026-07-16,breakfast,Hot milk,57.4,18.0,,True
+2026-07-16,lunch,Aloo beans,41.3,9.4,,True
+2026-07-16,lunch,Punjabi kadhi pakoda,48.9,11.6,,True
+2026-07-16,lunch,Veg biryani,64.3,33.5,,True
+2026-07-16,lunch,Chapati,51.0,15.5,,True
+2026-07-16,lunch,Fryums,17.8,3.8,,True
+2026-07-16,dinner,Kadhai paneer,36.1,0.0,,True
+2026-07-16,dinner,Mix dal,48.6,23.8,,True
+2026-07-16,dinner,Veg fried rice,50.1,4.2,,True
+2026-07-16,dinner,Tandoori roti,39.6,8.7,,True
+2026-07-16,dinner,Sirka onion,11.6,0.0,,True
+2026-07-16,dinner,Egg curry,19.2,1.2,,True
+2026-07-16,dinner,Fruit custard,24.5,3.4,,True
+2026-07-17,breakfast,Vermicelli,31.9,1.3,,True
+2026-07-17,breakfast,Aloo bhaji,24.0,0.0,,True
+2026-07-17,breakfast,Ajwaini paratha,29.7,7.1,,True
+2026-07-17,breakfast,Bread,15.2,4.5,,True
+2026-07-17,breakfast,Boiled egg,13.1,2.1,,True
+2026-07-17,breakfast,Bhurji,13.1,5.3,,True
+2026-07-17,breakfast,Banana,21.3,9.2,,True
+2026-07-17,breakfast,Tea,54.7,28.4,,True
+2026-07-17,breakfast,Hot milk,51.2,12.9,,True
+2026-07-17,lunch,Aloo mutter,39.8,6.1,,True
+2026-07-17,lunch,Rajma masala,44.0,0.0,,True
+2026-07-17,lunch,Mix veg raita,27.0,9.0,,True
+2026-07-17,lunch,Green salad,11.6,0.4,,True
+2026-07-17,lunch,Chapati,41.7,10.7,,True
+2026-07-17,lunch,Steamed rice,51.4,6.5,,True
+2026-07-17,dinner,Malai kofta,37.1,2.4,,True
+2026-07-17,dinner,Chana dal,51.4,16.8,,True
+2026-07-17,dinner,Mint and onion pulao,47.9,16.2,,True
+2026-07-17,dinner,Chapati,38.8,4.1,,True
+2026-07-17,dinner,Sprout salad,11.7,0.0,,True
+2026-07-17,dinner,Rice kheer,23.3,5.2,,True
+2026-07-18,breakfast,Bread pakoda,11.9,2.8,,True
+2026-07-18,breakfast,Aloo pyaz paratha,29.9,11.0,,True
+2026-07-18,breakfast,Bread,17.1,5.5,,True
+2026-07-18,breakfast,Curd,16.7,0.0,,True
+2026-07-18,breakfast,Boiled egg,17.7,5.3,,True
+2026-07-18,breakfast,Omelette,15.3,0.0,,True
+2026-07-18,breakfast,Tea,55.8,30.5,,True
+2026-07-18,breakfast,Hot milk,52.9,16.8,,True
+2026-07-18,lunch,Rajma masala,44.8,3.9,,True
+2026-07-18,lunch,Aloo beans,45.3,6.6,,True
+2026-07-18,lunch,Jeera rice,56.6,1.6,,True
+2026-07-18,lunch,Chapati,40.9,7.2,,True
+2026-07-18,lunch,Green salad,13.3,0.4,,True
+2026-07-18,lunch,Mint and cucumber raita,27.5,1.1,,True
+2026-07-18,dinner,Mix veg handi,36.7,11.6,,True
+2026-07-18,dinner,Dal makhani,39.7,6.2,,True
+2026-07-18,dinner,Mint and onion pulao,45.5,23.6,,True
+2026-07-18,dinner,Chapati,42.5,15.1,,True
+2026-07-18,dinner,Three bean salad,11.6,2.2,,True
+2026-07-18,dinner,Fruit custard,21.4,1.7,,True
+2026-07-19,breakfast,Vermicelli,26.2,0.0,,True
+2026-07-19,breakfast,Sambhar,25.9,0.7,,True
+2026-07-19,breakfast,Uttapam,21.1,2.5,,True
+2026-07-19,breakfast,Bread,10.6,3.1,,True
+2026-07-19,breakfast,Boiled egg,11.1,4.1,,True
+2026-07-19,breakfast,Bhurji,12.2,5.8,,True
+2026-07-19,breakfast,Tea,41.5,23.2,,True
+2026-07-19,breakfast,Hot milk,34.1,5.7,,True
+2026-07-19,lunch,Bhature,52.1,11.2,,True
+2026-07-19,lunch,Chole,48.0,13900 g,,True
+2026-07-19,lunch,Jeera rice,66.3,1.2,,True
+2026-07-19,lunch,Laccha onion,12.7,3.1,,True
+2026-07-19,dinner,White sauce pasta,43.2,8.8,,True
+2026-07-19,dinner,Black masoor dal,36.5,0.0,,True
+2026-07-19,dinner,Veg fried rice,47.9,8.8,,True
+2026-07-19,dinner,Chapati,38.7,8.6,,True
+2026-07-19,dinner,Tossed salad,11.4,3.1,,True
+2026-07-19,dinner,Gulab jamun,20.2,4.8,,True
+2026-07-20,breakfast,Vermicelli,38.6,8.2,,True
+2026-07-20,breakfast,Paneer paratha,29.1,6.1,,True
+2026-07-20,breakfast,Bread,17.4,7.7,,True
+2026-07-20,breakfast,Boiled egg,13.2,0.0,,True
+2026-07-20,breakfast,Bhurji,14.2,6.9,,True
+2026-07-20,breakfast,Banana,19.9,4.6,,True
+2026-07-20,breakfast,Tea,56.8,28.1,,True
+2026-07-20,breakfast,Hot milk,48.5,13.4,,True
+2026-07-20,lunch,Aloo beans,44.8,13.3,,True
+2026-07-20,lunch,Pav,21.3,3.9,,True
+2026-07-20,lunch,Veg biryani,48.2,21.5,,True
+2026-07-20,lunch,Laccha onion,12.2,4.6,,True
+2026-07-20,dinner,  ghiya kofta ,35.2,2.1,,True
+2026-07-20,dinner,Dal punjabi,46.5,7.1,,True
+2026-07-20,dinner,Mint and onion pulao,44.3,10.8,,True
+2026-07-20,dinner,Fryums,15.4,5.0,,True
+2026-07-20,dinner,Chapati,41.4,11.8,,True
+2026-07-20,dinner,Jalebi,19.0,0.0,,True
+2026-07-21,breakfast,Peanut poha,37.5,8.2,,True
+2026-07-21,breakfast,Aloo paratha,29.9,2.8,,True
+2026-07-21,breakfast,Atta bread,14.7,0.6,,True
+2026-07-21,breakfast,Plain curd,19.5,0.0,,True
+2026-07-21,breakfast,Boiled egg,14.9,4.1,,True
+2026-07-21,breakfast,Omelette,17.3,0.0,,True
+2026-07-21,breakfast,Cut fruit,23.1,6.5,,True
+2026-07-21,breakfast,Tea,62.9,37.1,,True
+2026-07-21,breakfast,Hot milk,65.9,27.4,,True
+2026-07-21,lunch,Mutter paneer,45.4,7.8,,True
+2026-07-21,lunch,Chole,49.6,17.2,,True
+2026-07-21,lunch,Plain rice,70.9,20.4,,True
+2026-07-21,lunch,Chapati,46.2,9.5,,True
+2026-07-21,lunch,OTC raita,26.6,0.0,,True
+2026-07-21,lunch,Green salad,12.5,0.0,,True
+2026-07-21,dinner,Kadhai soya,39.2,17.8,g1,True
+2026-07-21,dinner,Dal bukhara,48.7,17.8,g1,True
+2026-07-21,dinner,Masala pulao,50.7,23.4,,True
+2026-07-21,dinner,chapathi,36.3,0.0,,True
+2026-07-21,dinner,Tossed salad,10.6,0.4,,True
+2026-07-21,dinner,Suji halwa,22.6,1.1,,True
+2026-07-22,breakfast,Bombay sandwich,19.4,9.4,,True
+2026-07-22,breakfast,Dal pyaz paratha,38.0,7.9,,True
+2026-07-22,breakfast,Bread,13.7,4.1,,True
+2026-07-22,breakfast,Curd,22.0,5.2,,True
+2026-07-22,breakfast,Boiled egg,15.3,2.8,,True
+2026-07-22,breakfast,Bhurji,17.9,8.0,,True
+2026-07-22,breakfast,Whole fruit,27.7,12.7,,True
+2026-07-22,breakfast,Tea,58.7,25.4,,True
+2026-07-22,breakfast,Hot milk,57.5,19.3,,True
+2026-07-22,lunch,Punjabi kadhi pakoda,42.2,4.8,,True
+2026-07-22,lunch,Aloo mutter,47.6,9.0,,True
+2026-07-22,lunch,Plain rice,64.5,14.7,,True
+2026-07-22,lunch,Chapati,44.4,6.1,,True
+2026-07-22,lunch,Green salad,12.9,1.3,,True
+2026-07-22,lunch,Mint and cucumber raita,26.8,5.2,,True
+2026-07-22,dinner,Veg kohlapuri,49.8,18.9,,True
+2026-07-22,dinner,Chana dal,40.1,1.9,,True
+2026-07-22,dinner,Masala pulao,58.4,29.7,,True
+2026-07-22,dinner,Chapati,42.7,6.6,,True
+2026-07-22,dinner,Green salad,10.3,0.0,,True
+2026-07-22,dinner,Besan barfi,22.8,0.0,,True
+2026-07-23,breakfast,Macaroni,35.4,0.0,,True
+2026-07-23,breakfast,Mix veg paratha,25.1,0.0,,True
+2026-07-23,breakfast,Bread,17.8,8.4,,True
+2026-07-23,breakfast,  curd ,20.1,3.9,,True
+2026-07-23,breakfast,Boiled egg,18.0,7.1,,True
+2026-07-23,breakfast,Omelette,15.4,0.0,,True
+2026-07-23,breakfast,Cut fruit,20.3,3.0,,True
+2026-07-23,breakfast,Tea,62.2,35.3,,True
+2026-07-23,breakfast,Hot milk,53.3,18.1,,True
+2026-07-23,lunch,Aloo beans,34.5,2.8,,True
+2026-07-23,lunch,Punjabi kadhi pakoda,37.8,1.9,,True
+2026-07-23,lunch,Veg biryani,43.5,14.7,,True
+2026-07-23,lunch,Chapati,43.9,13.1,,True
+2026-07-23,lunch,Fryums,15.9,4.5,,True
+2026-07-23,dinner,Kadhai paneer,39.0,0.0,,True
+2026-07-23,dinner,Mix dal,50.5,26.8,,True
+2026-07-23,dinner,Veg fried rice,56.7,14.0,,True
+2026-07-23,dinner,Tandoori roti,44.1,14.2,,True
+2026-07-23,dinner,Sirka onion,11.2,0.0,,True
+2026-07-23,dinner,Egg curry,20.1,0.5,,True
+2026-07-23,dinner,Fruit custard,26.1,5.1,,True
+2026-07-24,breakfast,Vermicelli,31.4,0.0,,True
+2026-07-24,breakfast,Aloo bhaji,28.8,4.8,,True
+2026-07-24,breakfast,Ajwaini paratha,27.6,6.3,,True
+2026-07-24,breakfast,Bread,13.2,2.8,,True
+2026-07-24,breakfast,Boiled egg,14.4,3.0,,True
+2026-07-24,breakfast,Bhurji,14.0,6.2,,True
+2026-07-24,breakfast,Banana,18.5,5.6,,True
+2026-07-24,breakfast,Tea,45.0,17.5,,True
+2026-07-24,breakfast,Hot milk,57.0,18.5,,True
+2026-07-24,lunch,Aloo mutter,43.8,5.2,,True
+2026-07-24,lunch,  rajma masala ,56.4,12.7,,True
+2026-07-24,lunch,Mix veg raita,21.5,4.0,,True
+2026-07-24,lunch,Green salad,11.1,0.0,,True
+2026-07-24,lunch,Chapati,43.4,3.7,,True
+2026-07-24,lunch,Steamed rice,54.6,15.7,,True
+2026-07-24,dinner,Malai kofta,41.2,9.1,,True
+2026-07-24,dinner,Chana dal,45.6,6.4,,True
+2026-07-24,dinner,Mint and onion pulao,43.6,17.0,,True
+2026-07-24,dinner,Chapati,36.7,0.0,,True
+2026-07-24,dinner,Sprout salad,12.7,0.5,,True
+2026-07-24,dinner,Rice kheer,26.0,8.3,,True
+2026-07-25,breakfast,Bread pakoda,13.6,5.7,,True
+2026-07-25,breakfast,Aloo pyaz paratha,26.0,2.9,,True
+2026-07-25,breakfast,Bread,15.3,4.8,,True
+2026-07-25,breakfast,Curd,17.7,0.0,,True
+2026-07-25,breakfast,Boiled egg,18.1,5.8,,True
+2026-07-25,breakfast,Omelette,18.9,2.2,,True
+2026-07-25,breakfast,Tea,53.7,25.9,,True
+2026-07-25,breakfast,Hot milk,55.8,15.6,,True
+2026-07-25,lunch,Rajma masala,45.0,0.0,,True
+2026-07-25,lunch,Aloo beans,52.5,19.3,,True
+2026-07-25,lunch,Jeera rice,48.6,0.0,,True
+2026-07-25,lunch,Chapati,40.2,3.9,,True
+2026-07-25,lunch,Green salad,12.5,0.0,,True
+2026-07-25,lunch,Mint and cucumber raita,27.0,2.4,,True
+2026-07-25,dinner,Mix veg handi,33.7,4.4,g1,True
+2026-07-25,dinner,Dal makhani,35.5,4.4,g1,True
+2026-07-25,dinner,Mint and onion pulao,45.5,15.1,,True
+2026-07-25,dinner,Chapati,29.6,1.1,,True
+2026-07-25,dinner,Three bean salad,10.2,0.0,,True
+2026-07-25,dinner,Fruit custard,20.3,1.4,,True
+2026-07-26,breakfast,Vermicelli,26.1,1.0,,True
+2026-07-26,breakfast,Sambhar,22.8,0.3,,True
+2026-07-26,breakfast,Uttapam,17.5,0.0,,True
+2026-07-26,breakfast,Bread,11.1,3.6,,True
+2026-07-26,breakfast,Boiled egg,10.1,2.2,,True
+2026-07-26,breakfast,Bhurji,10.8,4.3,,True
+2026-07-26,breakfast,Tea,40.9,15.8,,True
+2026-07-26,breakfast,Hot milk,43.3,14.5,,True
+2026-07-26,lunch,Bhature,37.9,3.2,,True
+2026-07-26,lunch,Chole,41.2,13.2,,True
+2026-07-26,lunch,  jeera rice ,62.1,6.8,,True
+2026-07-26,lunch,Laccha onion,11.4,3.1,,True
+2026-07-26,dinner,White sauce pasta,38.3,0.0,,True
+2026-07-26,dinner,Black masoor dal,44.0,10.4,,True
+2026-07-26,dinner,Veg fried rice,46.1,11.5,,True
+2026-07-26,dinner,Chapati,28.5,0.0,,True
+2026-07-26,dinner,Tossed salad,12.1,3.3,,True
+2026-07-26,dinner,Gulab jamun,23.0,1.8,,True
+2026-07-28,breakfast,Peanut poha,38.0,13.0,,True
+2026-07-28,breakfast,Aloo paratha,30.0,2.7,,True
+2026-07-28,breakfast,Atta bread,13.6,0.0,,True
+2026-07-28,breakfast,Plain curd,17.4,0.9,,True
+2026-07-28,breakfast,Boiled egg,11.7,0.6,,True
+2026-07-28,breakfast,Omelette,14.0,0.0,,True
+2026-07-28,breakfast,Cut fruit,20.7,6.1,,True
+2026-07-28,breakfast,Tea,65.7,36.9,,True
+2026-07-28,breakfast,Hot milk,46.5,13.0,,True
+2026-07-28,lunch,Mutter paneer,43.8,19.0,g1,True
+2026-07-28,lunch,Chole,45.7,19.0,g1,True
+2026-07-28,lunch,Plain rice,54.6,6.9,,True
+2026-07-28,lunch,Chapati,41.5,1.3,,True
+2026-07-28,lunch,OTC raita,26.1,0.0,,True
+2026-07-28,lunch,Green salad,11.9,0.0,,True
+2026-07-28,dinner,  kadhai soya ,39.2,3.2,,True
+2026-07-28,dinner,Dal bukhara,45.0,9.4,,True
+2026-07-28,dinner,Masala pulao,56.7,27.3,,True
+2026-07-28,dinner,Chapati,45.3,4.1,,True
+2026-07-28,dinner,Tossed salad,12.5,3.5,,True
+2026-07-28,dinner,Suji halwa,25.5,2.8,,True
+2026-07-29,breakfast,Bombay sandwich,13.9,3.8,,True
+2026-07-29,breakfast,Dal pyaz paratha,28.4,0.0,,True
+2026-07-29,breakfast,Bread,16.0,7.0,,True
+2026-07-29,breakfast,Curd,17.3,0.3,,True
+2026-07-29,breakfast,Boiled egg,15.4,1.7,,True
+2026-07-29,breakfast,Bhurji,18.2,9.3,,True
+2026-07-29,breakfast,Whole fruit,22.6,5.2,,True
+2026-07-29,breakfast,Tea,65.2,38.0,,True
+2026-07-29,breakfast,Hot milk,52.0,13.4,,True
+2026-07-29,lunch,Punjabi kadhi pakoda,40.2,0.0,,True
+2026-07-29,lunch,Aloo mutter,42.6,5.9,,True
+2026-07-29,lunch,Plain rice,62.0,15.5,,True
+2026-07-29,lunch,Chapati,36.3,0.8,,True
+2026-07-29,lunch,Green salad,12.5,0.4,,True
+2026-07-29,lunch,Mint and cucumber raita,24.5,4.1,,True
+2026-07-29,dinner,Veg kohlapuri,38.1,8.2,,True
+2026-07-29,dinner,Chana dal,39.1,1.4,,True
+2026-07-29,dinner,Masala pulao,41.2,14.3,,True
+2026-07-29,dinner,Chapati,41.4,7.3,,True
+2026-07-29,dinner,Green salad,10.8,0.0,,True
+2026-07-29,dinner,Besan barfi,24.4,5.6,,True
+2026-07-30,breakfast,Macaroni,39.8,0.4,g1,True
+2026-07-30,breakfast,Mix veg paratha,31.2,0.4,g1,True
+2026-07-30,breakfast,Bread,14.1,2.8,,True
+2026-07-30,breakfast,Curd,17.0,1.1,,True
+2026-07-30,breakfast,Boiled egg,13.7,2.9,,True
+2026-07-30,breakfast,Omelette,14.2,0.0,,True
+2026-07-30,breakfast,Cut fruit,20.6,1.7,,True
+2026-07-30,breakfast,Tea,57.2,31.6,,True
+2026-07-30,breakfast,Hot milk,53.2,7.2,,True
+2026-07-30,lunch,Aloo beans,48.3,9.8,,True
+2026-07-30,lunch,Punjabi kadhi pakoda,47.6,6.4,,True
+2026-07-30,lunch,Veg biryani,60.8,23.5,,True
+2026-07-30,lunch,Chapati,48.6,9.5,,True
+2026-07-30,lunch,Fryums,17.5,3.9,,True
+2026-07-30,dinner,Kadhai paneer,37.0,0.0,,True
+2026-07-30,dinner,Mix dal,47.7,21.2,,True
+2026-07-30,dinner,Veg fried rice,43.8,0.0,,True
+2026-07-30,dinner,Tandoori roti,32.1,8.9,,True
+2026-07-30,dinner,Sirka onion,11.8,0.0,,True
+2026-07-30,dinner,Egg curry,20.8,3.5,,True
+2026-07-30,dinner,Fruit custard,21.6,1.4,,True
+2026-07-31,breakfast,Vermicelli,34.9,0.0,,True
+2026-07-31,breakfast,Aloo bhaji,32.8,9.1,,True
+2026-07-31,breakfast,Ajwaini paratha,31.4,9.9,,True
+2026-07-31,breakfast,Bread,17.4,6.1,,True
+2026-07-31,breakfast,Boiled egg,15.0,3.0,,True
+2026-07-31,breakfast,Bhurji,14.5,6.6,,True
+2026-07-31,breakfast,Banana,18.4,5.2,,True
+2026-07-31,breakfast,Tea,45.3,16.8,,True
+2026-07-31,breakfast,Hot milk,46.2,11.9,,True
+2026-07-31,lunch,Aloo mutter,38.7,1.6,,True
+2026-07-31,lunch,Rajma masala,43.5,0.0,,True
+2026-07-31,lunch,Mix veg raita,22.3,4.1,,True
+2026-07-31,lunch,Green salad,11.5,1.2,,True
+2026-07-31,lunch,Chapati,37.8,1.6,,True
+2026-07-31,lunch,Steamed rice,52.5,9.5,,True
+2026-07-31,dinner,Malai kofta,35.2,3.4,,True
+2026-07-31,dinner,Chana dal,41.7,7.7,,True
+2026-07-31,dinner,Mint and onion pulao,58.0,27.8,,True
+2026-07-31,dinner,Chapati,37.6,3.1,,True
+2026-07-31,dinner,Sprout salad,12.3,0.6,,True
+2026-07-31,dinner,Rice kheer,28.1,5.0,,True
+2026-08-01,breakfast,Bread pakoda,13.6,2.6,,True
+2026-08-01,breakfast,Aloo pyaz paratha,37.0,17.6,,True
+2026-08-01,breakfast,  bread ,16.8,4.9,,True
+2026-08-01,breakfast,Plain curd,21.5,4.3,,True
+2026-08-01,breakfast,Boiled egg,16.8,3.6,,True
+2026-08-01,breakfast,Omelette,17.9,0.0,,True
+2026-08-01,breakfast,Tea,69.0,39.8,,True
+2026-08-01,breakfast,Hot milk,58.6,12.4,,True
+2026-08-01,lunch,Chole,49.1,19.0,,True
+2026-08-01,lunch,Aloo beans,51.7,7.5,,True
+2026-08-01,lunch,Veg biryani,61.4,28.1,,True
+2026-08-01,lunch,Chapati,45.7,2.5,,True
+2026-08-01,lunch,Laccha onion,16.4,5.9,,True
+2026-08-01,lunch,OTC raita,29.4,0.0,,True
+2026-08-01,dinner,Mix veg handi,43.4,12.1,,True
+2026-08-01,dinner,Dal punjabi,49.7,6.4,,True
+2026-08-01,dinner,Steam rice,54.0,0.0,,True
+2026-08-01,dinner,Chapati,47.0,10.2,,True
+2026-08-01,dinner,Three bean salad,12.0,0.4,,True
+2026-08-01,dinner,Rice kheer,25.2,6.3,,True
+2026-08-02,breakfast,Vermicelli,32.3,0.0,,True
+2026-08-02,breakfast,Sambhar,29.8,1.4,,True
+2026-08-02,breakfast,Uttapam,27.6,0.0,,True
+2026-08-02,breakfast,Bread,12.9,3.2,,True
+2026-08-02,breakfast,Boiled egg,13.6,1.3,,True
+2026-08-02,breakfast,Bhurji,15.3,7.0,,True
+2026-08-02,breakfast,Tea,43.0,20.3,,True
+2026-08-02,breakfast,Hot milk,62.9,21.5,,True
+2026-08-02,lunch,Bhature,52.1,14.5,,True
+2026-08-02,lunch,Chole,49.3,5.8,,True
+2026-08-02,lunch,Steamed rice,64.6,12.4,,True
+2026-08-02,lunch,Laccha onion,14.5,4.2,,True
+2026-08-02,dinner,White sauce pasta,43.0,2.7,,True
+2026-08-02,dinner,  dal bukhara ,40.7,11.1,,True
+2026-08-02,dinner,Veg fried rice,48.4,8.8,,True
+2026-08-02,dinner,Chapati,50.0,13.3,,True
+2026-08-02,dinner,Green salad,13.1,1.3,,True
+2026-08-02,dinner,Fruit custard,24.3,2.8,,True
+2026-08-03,breakfast,Vermicelli,47.3,1.6,,True
+2026-08-03,breakfast,  paneer paratha ,38.0,4.3,,True
+2026-08-03,breakfast,Bread,16.5,3.4,,True
+2026-08-03,breakfast,Boiled egg,19.4,6.3,,True
+2026-08-03,breakfast,Bhurji,17.8,8.0,,True
+2026-08-03,breakfast,  banana ,24.4,10.4,,True
+2026-08-03,breakfast,Tea,67.7,38.8,,True
+2026-08-03,breakfast,Hot milk,74.3,27.7,,True
+2026-08-03,lunch,Pav bhaji,41.8,13.4,,True
+2026-08-03,lunch,Pav,27.6,6.7,,True
+2026-08-03,lunch,Veg biryani,59.2,25.1,,True
+2026-08-03,lunch,  green salad ,14.1,1.5,,True
+2026-08-03,dinner,Ghiya kofta,45.1,8.9,,True
+2026-08-03,dinner,Dal punjabi,59.1,12.4,,True
+2026-08-03,dinner,Steam rice,61.4,4.0,,True
+2026-08-03,dinner,Fryums,21.5,6.8,,True
+2026-08-03,dinner,Chapati,48.4,14.2,,True
+2026-08-03,dinner,Gulab jamun,25.0,1.5,,True
+2026-08-04,breakfast,Peanut poha,48.2,16.4,,True
+2026-08-04,breakfast,Aloo paratha,37.3,8.9,,True
+2026-08-04,breakfast,Atta bread,18.3,2.0,,True
+2026-08-04,breakfast,Curd,22.3,2.9,,True
+2026-08-04,breakfast,Boiled egg,19.1,2.9,,True
+2026-08-04,breakfast,Omelette,19.2,0.0,,True
+2026-08-04,breakfast,Cut fruit,25.7,6.3,,True
+2026-08-04,breakfast,Tea,68.4,39.6,,True
+2026-08-04,breakfast,Hot milk,69.1,19.8,,True
+2026-08-04,lunch,Mutter paneer,49.2,2.9,,True
+2026-08-04,lunch,Black masoor ki dal,54.8,8.7,,True
+2026-08-04,lunch,Jeera rice,70.0,0.0,,True
+2026-08-04,lunch,Chapati,47.0,0.0,,True
+2026-08-04,lunch,OTC raita,26.2,0.0,,True
+2026-08-04,lunch,Laccha onion,15.5,6.8,,True
+2026-08-04,dinner,Kadhai soya,52.2,8.9,,True
+2026-08-04,dinner,Dal bukhara,50.2,12.3,,True
+2026-08-04,dinner,  veg pulao ,66.9,22.4,,True
+2026-08-04,dinner,Chapati,48.0,11.1,,True
+2026-08-04,dinner,Three bean salad,15.5,1.3,,True
+2026-08-04,dinner,Suji halwa,30.7,0.0,,True
+2026-08-05,breakfast,Bombay sandwich,16.5,4.4,,True
+2026-08-05,breakfast,Dal pyaz paratha,29.3,0.0,,True
+2026-08-05,breakfast,Bread,17.5,7.2,,True
+2026-08-05,breakfast,Plain curd,18.0,0.0,,True
+2026-08-05,breakfast,Boiled egg,16.4,1.8,,True
+2026-08-05,breakfast,Bhurji,16.7,7.3,,True
+2026-08-05,breakfast,Whole fruit,20.8,1.0,,True
+2026-08-05,breakfast,Tea,63.5,32.4,,True
+2026-08-05,breakfast,Hot milk,61.7,17.4,,True
+2026-08-05,lunch,Rajma raseela,56.8,23.3,g1,True
+2026-08-05,lunch,Aloo mutter,55.1,23.3,g1,True
+2026-08-05,lunch,Plain rice,69.8,2.1,,True
+2026-08-05,lunch,Chapati,54.2,12.6,,True
+2026-08-05,lunch,Laccha onion,14.4,4.9,,True
+2026-08-05,lunch,Mix veg raita,30.0,7.0,,True
+2026-08-05,dinner,Kadhai soya,45.0,3.4,,True
+2026-08-05,dinner,Chana dal,49.1,5.1,,True
+2026-08-05,dinner,Masala pulao,62.9,30.6,,True
+2026-08-05,dinner,Chapati,45.0,5.5,,True
+2026-08-05,dinner,Three bean salad,15.4,3.5,,True
+2026-08-05,dinner,Suji halwa,21.4,0.0,,True
+2026-08-06,breakfast,Macaroni,40.1,0.0,,True
+2026-08-06,breakfast,Mix veg paratha,32.3,0.0,,True
+2026-08-06,breakfast,Bread,17.8,3.6,,True
+2026-08-06,breakfast,Plain curd,22.9,2.2,,True
+2026-08-06,breakfast,Boiled egg,18.7,5.5,,True
+2026-08-06,breakfast,Omelette,19.3,0.0,,True
+2026-08-06,breakfast,Cut fruit,22.3,4.9,,True
+2026-08-06,breakfast,Tea,62.9,30.1,,True
+2026-08-06,breakfast,Hot milk,59.9,19.8,,True
+2026-08-06,lunch,Aloo beans,63.2,30.3,g1,True
+2026-08-06,lunch,Punjabi kadhi pakoda,56.9,30.3,g1,True
+2026-08-06,lunch,Jeera rice,70.1,4.2,,True
+2026-08-06,lunch,Chapati,52.5,12.0,,True
+2026-08-06,lunch,Fryums,22.4,9.3,,True
+2026-08-06,dinner,Kadhai paneer,50.1,0.0,,True
+2026-08-06,dinner,Dal makhani,52.3,1.2,,True
+2026-08-06,dinner,Jeera rice,60.0,0.0,,True
+2026-08-06,dinner,Tandoori roti,48.6,13.6,,True
+2026-08-06,dinner,  sirka onion ,13.3,0.0,,True
+2026-08-06,dinner,Egg curry,24.8,2.2,,True
+2026-08-06,dinner,Gulab jamun,33.5,5.4,,True
+2026-08-07,breakfast,Vermicelli,24.9,4.8,,True
+2026-08-07,breakfast,Aloo bhaji,18.5,2.8,,True
+2026-08-07,breakfast,Ajwaini paratha,16.7,3.9,,True
+2026-08-07,breakfast,Bread,9.6,2.8,,True
+2026-08-07,breakfast,Boiled egg,7.6,0.6,,True
+2026-08-07,breakfast,Bhurji,10.5,4.7,,True
+2026-08-07,breakfast,Banana,11.7,2.7,,True
+2026-08-07,breakfast,Tea,36.3,17.3,,True
+2026-08-07,breakfast,Hot milk,30.2,7.5,,True
+2026-08-07,lunch,Veg soya keema,24.8,9.9,,True
+2026-08-07,lunch,Black chana,33.2,5.6,,True
+2026-08-07,lunch,Mix veg raita,14.6,1.5,,True
+2026-08-07,lunch,Green salad,9.9,0.9,,True
+2026-08-07,lunch,Chapati,29.4,5.2,,True
+2026-08-07,lunch,Steamed rice,40.8,11.1,,True
+2026-08-07,dinner,Malai kofta,26.8,6.9,,True
+2026-08-07,dinner,Dal makhani,29.5,0.0,,True
+2026-08-07,dinner,Mint and onion pulao,30.7,9.5,,True
+2026-08-07,dinner,Chapati,25.6,2.6,,True
+2026-08-07,dinner,Sprout salad,7.9,0.0,,True
+2026-08-07,dinner,Ice cream,15.2,5.8,,True
+2026-08-08,breakfast,Bread pakoda,14.9,2.5,,True
+2026-08-08,breakfast,Aloo pyaz paratha,35.7,11.4,,True
+2026-08-08,breakfast,Bread,16.9,6.7,,True
+2026-08-08,breakfast,Plain curd,21.3,0.0,,True
+2026-08-08,breakfast,Boiled egg,16.4,3.1,,True
+2026-08-08,breakfast,Omelette,17.0,0.0,,True
+2026-08-08,breakfast,Tea,70.0,36.9,,True
+2026-08-08,breakfast,Hot milk,68.9,25.1,,True
+2026-08-08,lunch,Chole,56.4,25.3,,True
+2026-08-08,lunch,Aloo beans,51.8,16.7,,True
+2026-08-08,lunch,Veg biryani,56.6,13.1,,True
+2026-08-08,lunch,Chapati,47.3,10.3,,True
+2026-08-08,lunch,Laccha onion,11.9,3.3,,True
+2026-08-08,lunch,OTC raita,27.9,0.0,,True
+2026-08-08,dinner,Mix veg handi,43.2,12.7,,True
+2026-08-08,dinner,Dal punjabi,42.4,0.0,,True
+2026-08-08,dinner,Steam rice,49.0,1.2,,True
+2026-08-08,dinner,Chapati,41.2,3.7,,True
+2026-08-08,dinner,Three bean salad,10.7,0.0,,True
+2026-08-08,dinner,Rice kheer,26.8,4.7,,True
+2026-08-09,breakfast,Vermicelli,29.7,0.0,,True
+2026-08-09,breakfast,Sambhar,29.3,3.6,,True
+2026-08-09,breakfast,Uttapam,27.4,3.2,,True
+2026-08-09,breakfast,  bread ,11.1,2.6,,True
+2026-08-09,breakfast,Boiled egg,12.4,2.0,,True
+2026-08-09,breakfast,Bhurji,11.5,4.5,,True
+2026-08-09,breakfast,Tea,39.8,19.2,,True
+2026-08-09,breakfast,Hot milk,41.4,10.3,,True
+2026-08-09,lunch,Bhature,51.3,22.9,g1,True
+2026-08-09,lunch,Chole,55.6,22.9,g1,True
+2026-08-09,lunch,Steamed rice,76.6,12.1,,True
+2026-08-09,lunch,Laccha onion,17.8,7.3,,True
+2026-08-09,dinner,White sauce pasta,47.5,13.1,g1,True
+2026-08-09,dinner,Dal bukhara,47.5,13.1,g1,True
+2026-08-09,dinner,Veg fried rice,55.5,11.9,,True
+2026-08-09,dinner,Chapati,48.4,10.9,,True
+2026-08-09,dinner,Green salad,13.2,1.3,,True
+2026-08-09,dinner,Fruit custard,25.5,2.3,,True
+2026-08-10,breakfast,Vermicelli,38.4,0.0,,True
+2026-08-10,breakfast,  paneer paratha ,39.4,5.1,,True
+2026-08-10,breakfast,Bread,19.4,6.9,,True
+2026-08-10,breakfast,Boiled egg,18.2,4.1,,True
+2026-08-10,breakfast,Bhurji,15.7,4.7,,True
+2026-08-10,breakfast,Banana,22.5,6.4,,True
+2026-08-10,breakfast,Tea,60.5,27.9,,True
+2026-08-10,breakfast,  hot milk ,66.6,22.3,,True
+2026-08-10,lunch,Pav bhaji,50.4,18.7,,True
+2026-08-10,lunch,Pav,25.6,4.9,,True
+2026-08-10,lunch,Veg biryani,55.0,17.9,,True
+2026-08-10,lunch,Green salad,16.6,1.9,,True
+2026-08-10,dinner,Ghiya kofta,50.5,8.3,,True
+2026-08-10,dinner,Dal punjabi,56.1,4.2,,True
+2026-08-10,dinner,Steam rice,75.4,15.3,,True
+2026-08-10,dinner,Fryums,20.4,5.6,,True
+2026-08-10,dinner,Chapati,52.3,7.5,,True
+2026-08-10,dinner,Gulab jamun,31.3,4.6,,True
+2026-08-11,breakfast,Peanut poha,43.2,11.5,,True
+2026-08-11,breakfast,Aloo paratha,33.5,0.4,,True
+2026-08-11,breakfast,Atta bread,19.9,6.3,,True
+2026-08-11,breakfast,Curd,21.2,2.0,,True
+2026-08-11,breakfast,Boiled egg,19.8,4.5,,True
+2026-08-11,breakfast,Omelette,17.5,0.0,,True
+2026-08-11,breakfast,Cut fruit,30.4,8.2,,True
+2026-08-11,breakfast,Tea,58.3,25.7,,True
+2026-08-11,breakfast,Hot milk,70.3,24.9,,True
+2026-08-11,lunch,Mutter paneer,46.4,6.5,,True
+2026-08-11,lunch,Black masoor ki dal,46.4,6.2,,True
+2026-08-11,lunch,Jeera rice,58.4,0.0,,True
+2026-08-11,lunch,Chapati,44.2,2.4,,True
+2026-08-11,lunch,OTC raita,27.6,0.0,,True
+2026-08-11,lunch,Laccha onion,13.2,3.5,,True
+2026-08-11,dinner,Kadhai soya,40.3,1.8,g1,True
+2026-08-11,dinner,Dal bukhara,44.2,1.8,g1,True
+2026-08-11,dinner,Veg pulao,56.2,20.0,,True
+2026-08-11,dinner,Chapati,41.1,4.1,,True
+2026-08-11,dinner,Three bean salad,13.0,1.5,,True
+2026-08-11,dinner,Suji halwa,26.0,0.0,,True
+2026-08-12,breakfast,  bombay sandwich ,20.6,8.9,,True
+2026-08-12,breakfast,Dal pyaz paratha,35.2,6.3,,True
+2026-08-12,breakfast,Bread,17.6,8.2,,True
+2026-08-12,breakfast,Plain curd,18.2,0.0,,True
+2026-08-12,breakfast,Boiled egg,17.4,1.7,,True
+2026-08-12,breakfast,Bhurji,15.8,5.1,,True
+2026-08-12,breakfast,Whole fruit,23.8,4.9,,True
+2026-08-12,breakfast,Tea,61.9,32.2,,True
+2026-08-12,breakfast,Hot milk,57.0,13.7,,True
+2026-08-12,lunch,Rajma raseela,52.8,16.4,,True
+2026-08-12,lunch,Aloo mutter,52.3,0.3,,True
+2026-08-12,lunch,Plain rice,62.4,10.5,,True
+2026-08-12,lunch,Chapati,44.6,0.0,,True
+2026-08-12,lunch,Laccha onion,17.7,7.8,,True
+2026-08-12,lunch,Mix veg raita,32.0,9.7,,True
+2026-08-12,dinner,Kadhai soya,43.3,0.0,,True
+2026-08-12,dinner,Chana dal,54.1,9.0,,True
+2026-08-12,dinner,Masala pulao,48.9,17.8,,True
+2026-08-12,dinner,Chapati,44.3,2.1,,True
+2026-08-12,dinner,Three bean salad,13.8,0.1,,True
+2026-08-12,dinner,Suji halwa,34.2,11.4,,True
+2026-08-13,breakfast,Macaroni,46.5,4.6,,True
+2026-08-13,breakfast,Mix veg paratha,34.8,0.0,,True
+2026-08-13,breakfast,Bread,21.4,9.6,,True
+2026-08-13,breakfast,Plain curd,19.4,0.0,,True
+2026-08-13,breakfast,Boiled egg,21.9,9.1,,True
+2026-08-13,breakfast,Omelette,21.5,0.6,,True
+2026-08-13,breakfast,Cut fruit,26.0,2.2,,True
+2026-08-13,breakfast,Tea,72.7,38.0,,True
+2026-08-13,breakfast,Hot milk,70.1,15.8,,True
+2026-08-13,lunch,Aloo beans,49.4,16.1,,True
+2026-08-13,lunch,Punjabi kadhi pakoda,49.8,9.4,,True
+2026-08-13,lunch,Jeera rice,65.4,2.3,,True
+2026-08-13,lunch,Chapati,49.1,10.5,,True
+2026-08-13,lunch,Fryums,19.3,5.3,,True
+2026-08-13,dinner,Kadhai paneer,41.9,0.0,,True
+2026-08-13,dinner,Dal makhani,55.3,15.2,,True
+2026-08-13,dinner,Jeera rice,53.2,0.0,,True
+2026-08-13,dinner,Tandoori roti,49.2,11.5,,True
+2026-08-13,dinner,Sirka onion,13.9,0.0,,True
+2026-08-13,dinner,Egg curry,20.8,0.0,,True
+2026-08-13,dinner,Gulab jamun,25.4,0.0,,True
+2026-08-14,breakfast,Vermicelli,45.2,0.0,,True
+2026-08-14,breakfast,Aloo bhaji,36.8,9.0,,True
+2026-08-14,breakfast,Ajwaini paratha,43.9,18.9,,True
+2026-08-14,breakfast,Bread,16.5,3.9,,True
+2026-08-14,breakfast,Boiled egg,16.7,3.6,,True
+2026-08-14,breakfast,Bhurji,18.6,7.6,,True
+2026-08-14,breakfast,Banana,24.9,11.6,,True
+2026-08-14,breakfast,Tea,69.9,41.0,,True
+2026-08-14,breakfast,Hot milk,61.6,18.5,,True
+2026-08-14,lunch,Veg soya keema,46.0,20.4,,True
+2026-08-14,lunch,Black chana,57.9,12.1,,True
+2026-08-14,lunch,Mix veg raita,30.8,9.9,,True
+2026-08-14,lunch,Green salad,13.3,0.0,,True
+2026-08-14,lunch,Chapati,50.2,14.0,,True
+2026-08-14,lunch,Steamed rice,62.3,17.7,,True
+2026-08-14,dinner,Malai kofta,46.3,10.1,,True
+2026-08-14,dinner,Dal makhani,52.3,1.0,,True
+2026-08-14,dinner,Mint and onion pulao,59.3,27.1,,True
+2026-08-14,dinner,Chapati,51.2,4.0,,True
+2026-08-14,dinner,Sprout salad,14.0,0.0,,True
+2026-08-14,dinner,Ice cream,29.9,11.4,,True
+2026-08-15,breakfast,Bread pakoda,12.3,0.0,,True
+2026-08-15,breakfast,Aloo pyaz paratha,33.7,10.0,,True
+2026-08-15,breakfast,Bread,16.5,4.3,,True
+2026-08-15,breakfast,Plain curd,20.9,2.8,,True
+2026-08-15,breakfast,Boiled egg,16.4,1.4,,True
+2026-08-15,breakfast,Omelette,17.0,0.0,,True
+2026-08-15,breakfast,Tea,52.6,23.9,,True
+2026-08-15,breakfast,Hot milk,71.0,32.4,,True
+2026-08-15,lunch,Chole,53.6,18.7,,True
+2026-08-15,lunch,Aloo beans,48.1,9.7,,True
+2026-08-15,lunch,Veg biryani,70.8,32.9,,True
+2026-08-15,lunch,Chapati,44.7,6.8,,True
+2026-08-15,lunch,Laccha onion,13.7,5.4,,True
+2026-08-15,lunch,OTC raita,32.4,0.0,,True
+2026-08-15,dinner,Mix veg handi,42.0,6.7,,True
+2026-08-15,dinner,Dal punjabi,44.5,6.9,,True
+2026-08-15,dinner,Steam rice,46.4,0.0,,True
+2026-08-15,dinner,Chapati,43.3,5.7,,True
+2026-08-15,dinner,Three bean salad,12.4,0.0,,True
+2026-08-15,dinner,Rice kheer,25.3,0.0,,True
+2026-08-16,breakfast,Vermicelli,26.8,0.0,g1,True
+2026-08-16,breakfast,Sambhar,28.1,0.0,g1,True
+2026-08-16,breakfast,Uttapam,22.9,0.0,,True
+2026-08-16,breakfast,Bread,14.9,6.2,,True
+2026-08-16,breakfast,Boiled egg,13.7,4.0,,True
+2026-08-16,breakfast,Bhurji,13.0,6.3,,True
+2026-08-16,breakfast,Tea,50.8,30.5,,True
+2026-08-16,breakfast,Hot milk,51.9,21.0,,True
+2026-08-16,lunch,Bhature,51.4,11.4,,True
+2026-08-16,lunch,Chole,58.9,20.4,,True
+2026-08-16,lunch,  steamed rice ,60.3,3.4,,True
+2026-08-16,lunch,Laccha onion,12.6,4.2,,True
+2026-08-16,dinner,White sauce pasta,50.9,1.4,,True
+2026-08-16,dinner,Dal bukhara,41.5,2.5,,True
+2026-08-16,dinner,Veg fried rice,57.7,15.3,,True
+2026-08-16,dinner,Chapati,45.4,9.0,,True
+2026-08-16,dinner,Green salad,10.6,0.0,,True
+2026-08-16,dinner,Fruit custard,20.5,0.0,,True
+2026-08-17,breakfast,Vermicelli,27.5,1.9,,True
+2026-08-17,breakfast,Paneer paratha,20.0,1.3,,True
+2026-08-17,breakfast,Bread,8.8,1.0,,True
+2026-08-17,breakfast,Boiled egg,10.1,3.0,,True
+2026-08-17,breakfast,Bhurji,11.4,5.7,,True
+2026-08-17,breakfast,Banana,14.2,5.0,,True
+2026-08-17,breakfast,Tea,32.3,12.3,,True
+2026-08-17,breakfast,Hot milk,33.6,7.5,,True
+2026-08-17,lunch,Pav bhaji,26.8,9.8,,True
+2026-08-17,lunch,Pav,11.6,2.4,,True
+2026-08-17,lunch,Veg biryani,34.8,16.1,,True
+2026-08-17,lunch,Green salad,7.6,0.9,,True
+2026-08-17,dinner,Ghiya kofta,28.7,6.9,,True
+2026-08-17,dinner,Dal punjabi,29.4,4.9,,True
+2026-08-17,dinner,Steam rice,31.1,0.0,,True
+2026-08-17,dinner,Fryums,9.6,2.7,,True
+2026-08-17,dinner,Chapati,29.7,5.7,,True
+2026-08-17,dinner,Gulab jamun,14.3,1.0,,True
+2026-08-18,breakfast,Peanut poha,48.4,13.5,,True
+2026-08-18,breakfast,Aloo paratha,35.7,3.2,,True
+2026-08-18,breakfast,Atta bread,19.3,3.3,,True
+2026-08-18,breakfast,Curd,19.7,1.6,,True
+2026-08-18,breakfast,Boiled egg,17.9,3.5,,True
+2026-08-18,breakfast,Omelette,17.0,0.0,,True
+2026-08-18,breakfast,Cut fruit,19.6,0.0,,True
+2026-08-18,breakfast,Tea,65.4,30.2,,True
+2026-08-18,breakfast,Hot milk,66.4,20.3,,True
+2026-08-18,lunch,Mutter paneer,47.2,2.0,,True
+2026-08-18,lunch,  black masoor ki dal ,55.3,11.1,,True
+2026-08-18,lunch,Jeera rice,62.2,0.0,,True
+2026-08-18,lunch,Chapati,49.2,10.7,,True
+2026-08-18,lunch,OTC raita,33.6,0.0,,True
+2026-08-18,lunch,Laccha onion,17.8,9.5,,True
+2026-08-18,dinner,Kadhai soya,43.5,4.2,,True
+2026-08-18,dinner,Dal bukhara,49.8,15.4,,True
+2026-08-18,dinner,Veg pulao,61.3,24.0,,True
+2026-08-18,dinner,Chapati,43.0,7.8,,True
+2026-08-18,dinner,Three bean salad,13.3,0.9,,True
+2026-08-18,dinner,Suji halwa,29.4,3.5,,True
+2026-08-19,breakfast,Bombay sandwich,19.7,9.2,,True
+2026-08-19,breakfast,Dal pyaz paratha,37.6,7.6,,True
+2026-08-19,breakfast,Bread,16.9,6.7,,True
+2026-08-19,breakfast,Plain curd,18.5,0.0,,True
+2026-08-19,breakfast,Boiled egg,15.0,1.9,,True
+2026-08-19,breakfast,Bhurji,20.0,10.0,,True
+2026-08-19,breakfast,Whole fruit,23.0,5.2,,True
+2026-08-19,breakfast,Tea,58.5,28.4,,True
+2026-08-19,breakfast,Hot milk,59.0,14.2,,True
+2026-08-19,lunch,Rajma raseela,60.1,27.9,g1,True
+2026-08-19,lunch,Aloo mutter,50.0,27.9,g1,True
+2026-08-19,lunch,Plain rice,72.7,23.8,,True
+2026-08-19,lunch,Chapati,50.8,10.7,,True
+2026-08-19,lunch,Laccha onion,15.9,7.2,,True
+2026-08-19,lunch,Mix veg raita,32.1,9.8,,True
+2026-08-19,dinner,Kadhai soya,50.4,8.7,,True
+2026-08-19,dinner,Chana dal,61.1,18.5,,True
+2026-08-19,dinner,Masala pulao,58.5,21.9,,True
+2026-08-19,dinner,Chapati,49.2,2.3,,True
+2026-08-19,dinner,Three bean salad,14.2,2.1,,True
+2026-08-19,dinner,Suji halwa,28.1,1.8,,True
+2026-08-20,breakfast,Macaroni,35.6,0.0,,True
+2026-08-20,breakfast,Mix veg paratha,33.6,0.0,,True
+2026-08-20,breakfast,Bread,17.5,4.9,,True
+2026-08-20,breakfast,Plain curd,24.7,4.9,,True
+2026-08-20,breakfast,Boiled egg,17.6,3.6,,True
+2026-08-20,breakfast,Omelette,16.6,0.0,,True
+2026-08-20,breakfast,Cut fruit,26.8,6.1,,True
+2026-08-20,breakfast,Tea,49.8,20.9,,True
+2026-08-20,breakfast,Hot milk,69.7,28.4,,True
+2026-08-20,lunch,  aloo beans ,51.1,9.4,,True
+2026-08-20,lunch,Punjabi kadhi pakoda,42.8,0.0,,True
+2026-08-20,lunch,Jeera rice,75.2,0.0,,True
+2026-08-20,lunch,Chapati,52.8,14.4,,True
+2026-08-20,lunch,Fryums,17.5,3.7,,True
+2026-08-20,dinner,Kadhai paneer,55.0,9200 g,,True
+2026-08-20,dinner,Dal makhani,60.8,17.0,,True
+2026-08-20,dinner,Jeera rice,59.6,0.0,,True
+2026-08-20,dinner,Tandoori roti,44.5,7.8,,True
+2026-08-20,dinner,Sirka onion,15.4,1.3,,True
+2026-08-20,dinner,Egg curry,26.4,5.4,,True
+2026-08-20,dinner,  gulab jamun ,27.8,2.2,,True
+2026-08-21,breakfast,Vermicelli,43.1,0.0,,True
+2026-08-21,breakfast,Aloo bhaji,30.9,3.3,,True
+2026-08-21,breakfast,Ajwaini paratha,35.3,12.5,,True
+2026-08-21,breakfast,Bread,16.4,3.6,,True
+2026-08-21,breakfast,Boiled egg,16.9,3.0,,True
+2026-08-21,breakfast,Bhurji,18.8,10.7,,True
+2026-08-21,breakfast,Banana,23.6,6.7,,True
+2026-08-21,breakfast,Tea,54.8,26.9,,True
+2026-08-21,breakfast,Hot milk,58.4,20.2,,True
+2026-08-21,lunch,Veg soya keema,53.9,24.6,,True
+2026-08-21,lunch,Black chana,50.3,2.6,,True
+2026-08-21,lunch,Mix veg raita,33.0,9.4,,True
+2026-08-21,lunch,Green salad,15.6,1.6,,True
+2026-08-21,lunch,Chapati,44.0,0.0,,True
+2026-08-21,lunch,Steamed rice,74.2,24.0,,True
+2026-08-21,dinner,Malai kofta,43.1,6.8,,True
+2026-08-21,dinner,Dal makhani,49.0,0.0,,True
+2026-08-21,dinner,Mint and onion pulao,67.4,26.7,,True
+2026-08-21,dinner,Chapati,55.6,19.5,,True
+2026-08-21,dinner,Sprout salad,13.1,0.0,,True
+2026-08-21,dinner,Ice cream,30.4,13.7,,True
+2026-08-22,breakfast,Bread pakoda,15.1,4.2,,True
+2026-08-22,breakfast,Aloo pyaz paratha,39.8,16.6,,True
+2026-08-22,breakfast,Bread,17.6,5.7,,True
+2026-08-22,breakfast,Plain curd,20.9,0.0,,True
+2026-08-22,breakfast,Boiled egg,16.3,0.8,,True
+2026-08-22,breakfast,Omelette,15.7,0.0,,True
+2026-08-22,breakfast,Tea,68.9,32.8,,True
+2026-08-22,breakfast,Hot milk,74.3,30.8,,True
+2026-08-22,lunch,Chole,60.0,20.5,,True
+2026-08-22,lunch,Aloo beans,47.5,4.2,,True
+2026-08-22,lunch,Veg biryani,62.0,18.9,,True
+2026-08-22,lunch,Chapati,49.7,5.5,,True
+2026-08-22,lunch,Laccha onion,16.6,6.9,,True
+2026-08-22,lunch,OTC raita,33.8,0.0,,True
+2026-08-22,dinner,Mix veg handi,36.3,6.4,,True
+2026-08-22,dinner,Dal punjabi,39.8,0.0,,True
+2026-08-22,dinner,Steam rice,46.0,5.4,,True
+2026-08-22,dinner,Chapati,43.3,7.2,,True
+2026-08-22,dinner,Three bean salad,11.0,0.0,,True
+2026-08-22,dinner,Rice kheer,18.9,0.0,,True
+2026-08-23,breakfast,Vermicelli,27.4,0.0,,True
+2026-08-23,breakfast,Sambhar,28.0,1.4,,True
+2026-08-23,breakfast,Uttapam,25.5,5.8,,True
+2026-08-23,breakfast,Bread,14.7,7.0,,True
+2026-08-23,breakfast,Boiled egg,10.9,2.0,,True
+2026-08-23,breakfast,Bhurji,13.6,7.7,,True
+2026-08-23,breakfast,Tea,54.9,35.3,,True
+2026-08-23,breakfast,Hot milk,41.0,10.6,,True
+2026-08-23,lunch,Bhature,53.1,15.0,,True
+2026-08-23,lunch,Chole,45.2,14.9,,True
+2026-08-23,lunch,Steamed rice,60.6,11.0,,True
+2026-08-23,lunch,Laccha onion,14.9,6.0,,True
+2026-08-23,dinner,White sauce pasta,55.9,8.5,,True
+2026-08-23,dinner,Dal bukhara,61.2,22.7,,True
+2026-08-23,dinner,Veg fried rice,63.4,18.8,,True
+2026-08-23,dinner,Chapati,44.6,9.2,,True
+2026-08-23,dinner,Green salad,13.2,0.0,,True
+2026-08-23,dinner,Fruit custard,25.9,0.0,,True
+2026-08-24,breakfast,Vermicelli,39.3,0.0,,True
+2026-08-24,breakfast,Paneer paratha,40.8,11.4,,True
+2026-08-24,breakfast,Bread,16.3,4.9,,True
+2026-08-24,breakfast,Boiled egg,18.8,2.9,,True
+2026-08-24,breakfast,Bhurji,22.2,12.1,,True
+2026-08-24,breakfast,Banana,26.3,8.8,,True
+2026-08-24,breakfast,Tea,65.8,33.1,,True
+2026-08-24,breakfast,Hot milk,56.0,13.5,,True
+2026-08-24,lunch,Pav bhaji,60.2,28.8,,True
+2026-08-24,lunch,Pav,25.7,4.0,,True
+2026-08-24,lunch,Veg biryani,62.9,29.2,,True
+2026-08-24,lunch,Green salad,12.5,0.0,,True
+2026-08-24,dinner,Ghiya kofta,49.8,13.6,,True
+2026-08-24,dinner,Dal punjabi,56.5,4.9,,True
+2026-08-24,dinner,Steam rice,68.3,6.6,,True
+2026-08-24,dinner,Fryums,17.8,3.2,,True
+2026-08-24,dinner,Chapati,49.5,8.0,,True
+2026-08-24,dinner,Gulab jamun,32.2,5.5,,True
+2026-08-25,breakfast,Peanut poha,22.1,4.1,,True
+2026-08-25,breakfast,Aloo paratha,19.9,2.7,,True
+2026-08-25,breakfast,Atta bread,10.1,1.7,,True
+2026-08-25,breakfast,Curd,13.4,3.6,,True
+2026-08-25,breakfast,Boiled egg,9.9,2.4,,True
+2026-08-25,breakfast,Omelette,10.3,0.0,,True
+2026-08-25,breakfast,Cut fruit,15.2,2.6,,True
+2026-08-25,breakfast,Tea,37.1,19.9,,True
+2026-08-25,breakfast,Hot milk,41.5,13.3,,True
+2026-08-25,lunch,Mutter paneer,28.5,8.3,,True
+2026-08-25,lunch,Black masoor ki dal,27.9,4.9,,True
+2026-08-25,lunch,Jeera rice,35.2,0.0,,True
+2026-08-25,lunch,Chapati,28.2,6.9,,True
+2026-08-25,lunch,OTC raita,15.1,0.0,,True
+2026-08-25,lunch,Laccha onion,8.2,2.7,,True
+2026-08-25,dinner,Kadhai soya,28.2,4.6,,True
+2026-08-25,dinner,Dal bukhara,29.1,6.0,,True
+2026-08-25,dinner,Veg pulao,39.5,14.8,,True
+2026-08-25,dinner,Chapati,28.2,4.5,,True
+2026-08-25,dinner,Three bean salad,8.0,0.9,,True
+2026-08-25,dinner,Suji halwa,15.2,0.0,,True
+2026-08-26,breakfast,Bombay sandwich,14.3,5.1,g1,True
+2026-08-26,breakfast,  dal pyaz paratha ,37.6,5.1,g1,True
+2026-08-26,breakfast,Bread,16.8,7.5,,True
+2026-08-26,breakfast,Plain curd,17.6,0.0,,True
+2026-08-26,breakfast,Boiled egg,16.7,2.2,,True
+2026-08-26,breakfast,Bhurji,17.3,7.8,,True
+2026-08-26,breakfast,Whole fruit,22.6,4.1,,True
+2026-08-26,breakfast,Tea,64.1,30.3,,True
+2026-08-26,breakfast,Hot milk,64.8,24.7,,True
+2026-08-26,lunch,Rajma raseela,58.8,23.0,,True
+2026-08-26,lunch,Aloo mutter,41.9,0.0,,True
+2026-08-26,lunch,Plain rice,68.3,4.5,,True
+2026-08-26,lunch,Chapati,47.1,5.3,,True
+2026-08-26,lunch,Laccha onion,15.4,6.5,,True
+2026-08-26,lunch,Mix veg raita,27.8,4.9,,True
+2026-08-26,dinner,Kadhai soya,46.1,1.8,,True
+2026-08-26,dinner,Chana dal,52.2,11.6,,True
+2026-08-26,dinner,Masala pulao,58.5,25.7,,True
+2026-08-26,dinner,Chapati,42.2,7.5,,True
+2026-08-26,dinner,Three bean salad,12.5,1.4,,True
+2026-08-26,dinner,Suji halwa,24.8,1.2,,True
+2026-08-27,breakfast,Macaroni,37.7,0.0,,True
+2026-08-27,breakfast,Mix veg paratha,29.9,0.0,,True
+2026-08-27,breakfast,Bread,18.5,7.3,,True
+2026-08-27,breakfast,Plain curd,18.2,0.0,,True
+2026-08-27,breakfast,Boiled egg,19.4,5.9,,True
+2026-08-27,breakfast,Omelette,19.6,1.4,,True
+2026-08-27,breakfast,Cut fruit,26.9,8.0,,True
+2026-08-27,breakfast,Tea,54.4,23.5,,True
+2026-08-27,breakfast,Hot milk,69.3,27.5,,True
+2026-08-27,lunch,Aloo beans,59.7,13.0,,True
+2026-08-27,lunch,Punjabi kadhi pakoda,58.8,9.5,,True
+2026-08-27,lunch,Jeera rice,64.4,2.4,,True
+2026-08-27,lunch,Chapati,50.9,8.7,,True
+2026-08-27,lunch,Fryums,21.9,7.9,,True
+2026-08-27,dinner,Kadhai paneer,40.9,0.0,,True
+2026-08-27,dinner,Dal makhani,58.3,13.9,,True
+2026-08-27,dinner,Jeera rice,63.3,0.1,,True
+2026-08-27,dinner,Tandoori roti,38.5,4.2,,True
+2026-08-27,dinner,Sirka onion,13.5,1.9,,True
+2026-08-27,dinner,Egg curry,26.3,1.6,,True
+2026-08-27,dinner,Gulab jamun,30.2,2.8,,True
+2026-08-28,breakfast,Vermicelli,44.7,0.0,,True
+2026-08-28,breakfast,Aloo bhaji,41.1,17.2,,True
+2026-08-28,breakfast,Ajwaini paratha,35.4,6.9,,True
+2026-08-28,breakfast,Bread,20.4,5.7,,True
+2026-08-28,breakfast,Boiled egg,17.3,0.0,,True
+2026-08-28,breakfast,Bhurji,21.1,10.6,,True
+2026-08-28,breakfast,Banana,26.0,8.6,,True
+2026-08-28,breakfast,Tea,75.5,41.2,,True
+2026-08-28,breakfast,Hot milk,72.1,22.1,,True
+2026-08-28,lunch,Veg soya keema,50.2,23.2,,True
+2026-08-28,lunch,Black chana,52.8,1.6,,True
+2026-08-28,lunch,Mix veg raita,26.2,4.1,,True
+2026-08-28,lunch,Green salad,14.9,1.0,,True
+2026-08-28,lunch,Chapati,53.4,6.7,,True
+2026-08-28,lunch,Steamed rice,64.7,12.2,,True
+2026-08-28,dinner,  malai kofta ,47.0,17.9,g1,True
+2026-08-28,dinner,Dal makhani,55.1,17.9,g1,True
+2026-08-28,dinner,Mint and onion pulao,63.0,21.8,,True
+2026-08-28,dinner,Chapati,47.4,5.0,,True
+2026-08-28,dinner,Sprout salad,15.9,0.0,,True
+2026-08-28,dinner,Ice cream,24.8,5.3,,True
+2026-08-29,breakfast,Bread pakoda,11.5,1.3,,True
+2026-08-29,breakfast,Aloo pyaz paratha,36.0,14.1,,True
+2026-08-29,breakfast,Bread,17.4,5.7,,True
+2026-08-29,breakfast,Plain curd,20.6,3.4,,True
+2026-08-29,breakfast,Boiled egg,14.9,1.4,,True
+2026-08-29,breakfast,Omelette,17.5,0.0,,True
+2026-08-29,breakfast,Tea,49.3,22.7,,True
+2026-08-29,breakfast,Hot milk,49.6,2.7,,True
+2026-08-29,lunch,Chole,57.2,21.7,,True
+2026-08-29,lunch,Aloo beans,49.8,3.3,,True
+2026-08-29,lunch,Veg biryani,53.0,12.7,,True
+2026-08-29,lunch,Chapati,43.0,4.8,,True
+2026-08-29,lunch,Laccha onion,14.5,5.1,,True
+2026-08-29,lunch,OTC raita,24.8,0.0,,True
+2026-08-29,dinner,Mix veg handi,40.8,6.2,,True
+2026-08-29,dinner,Dal punjabi,45.1,6.2,,True
+2026-08-29,dinner,Steam rice,65.4,17.3,,True
+2026-08-29,dinner,Chapati,37.2,0.1,,True
+2026-08-29,dinner,Three bean salad,11.6,0.0,,True
+2026-08-29,dinner,Rice kheer,23.7,2.0,,True
+2026-08-30,breakfast,Vermicelli,25.1,0.0,,True
+2026-08-30,breakfast,Sambhar,27.8,0.0,,True
+2026-08-30,breakfast,Uttapam,25.2,3.6,,True
+2026-08-30,breakfast,Bread,12.7,3.6,,True
+2026-08-30,breakfast,Boiled egg,11.9,2.6,,True
+2026-08-30,breakfast,Bhurji,11.5,4.0,,True
+2026-08-30,breakfast,Tea,44.0,20.1,,True
+2026-08-30,breakfast,Hot milk,46.8,13.7,,True
+2026-08-30,lunch,Bhature,52.8,33.6,g1,True
+2026-08-30,lunch,Chole,64.6,33.6,g1,True
+2026-08-30,lunch,Steamed rice,63.6,5.2,,True
+2026-08-30,lunch,Laccha onion,15.2,5.8,,True
+2026-08-30,dinner,White sauce pasta,53.7,8.6,,True
+2026-08-30,dinner,Dal bukhara,45.0,8.9,,True
+2026-08-30,dinner,Veg fried rice,55.5,14.5,,True
+2026-08-30,dinner,Chapati,43.0,7.8,,True
+2026-08-30,dinner,Green salad,11.0,0.0,,True
+2026-08-30,dinner,Fruit custard,24.6,1.8,,True
+2026-08-31,breakfast,Vermicelli,41.3,0.0,,True
+2026-08-31,breakfast,Paneer paratha,33.5,5.2,,True
+2026-08-31,breakfast,Bread,21.1,10.2,,True
+2026-08-31,breakfast,Boiled egg,17.9,2.6,,True
+2026-08-31,breakfast,Bhurji,18.1,8.3,,True
+2026-08-31,breakfast,Banana,24.2,9.5,,True
+2026-08-31,breakfast,Tea,59.1,30.6,,True
+2026-08-31,breakfast,Hot milk,67.1,23.6,,True
+2026-08-31,lunch,Pav bhaji,53.1,20.6,,True
+2026-08-31,lunch,Pav,25.1,6.6,,True
+2026-08-31,lunch,Veg biryani,70.6,27.9,,True
+2026-08-31,lunch,  green salad ,15.1,0.1,,True
+2026-08-31,dinner,Ghiya kofta,45.0,10.8,,True
+2026-08-31,dinner,Dal punjabi,65.1,12.6,,True
+2026-08-31,dinner,Steam rice,63.0,0.2,,True
+2026-08-31,dinner,Fryums,19.7,2.0,,True
+2026-08-31,dinner,Chapati,50.3,6.2,,True
+2026-08-31,dinner,Gulab jamun,27.3,0.0,,True
+2026-09-01,breakfast,Veg upma,42.6,14.2,g1,True
+2026-09-01,breakfast,Aloo paratha,37.8,14.2,g1,True
+2026-09-01,breakfast,Atta bread,18.9,1.8,,True
+2026-09-01,breakfast,Plain curd,20.6,1.7,,True
+2026-09-01,breakfast,Boiled egg,17.5,3.2,,True
+2026-09-01,breakfast,Omelette,17.4,0.0,,True
+2026-09-01,breakfast,Cut fruit,20.3,1.0,,True
+2026-09-01,breakfast,Tea,74.7,42.2,,True
+2026-09-01,breakfast,Hot milk,54.2,9.1,,True
+2026-09-01,lunch,Pav bhaji,48.5,13.6,,True
+2026-09-01,lunch,Chole,56.7,21.6,,True
+2026-09-01,lunch,Veg biryani,55.3,12.0,,True
+2026-09-01,lunch,Chapati,46.5,6.8,,True
+2026-09-01,lunch,OTC raita,29.4,0.0,,True
+2026-09-01,lunch,Green salad,14.0,0.0,,True
+2026-09-01,dinner,Kadhai soya,49.6,23.0,,True
+2026-09-01,dinner,Dal bukhara,54.4,11.3,,True
+2026-09-01,dinner,Veg pulao,71.8,20.6,,True
+2026-09-01,dinner,Chapati,47.8,5.8,,True
+2026-09-01,dinner,Tossed salad,14.4,3.6,,True
+2026-09-01,dinner,Jalebi,25.2,0.0,,True
+2026-09-02,breakfast,Bombay sandwich,19.3,7.1,,True
+2026-09-02,breakfast,Dal pyaz paratha,32.7,2.8,,True
+2026-09-02,breakfast,Bread,14.8,5.4,,True
+2026-09-02,breakfast,Curd,17.7,2.3,,True
+2026-09-02,breakfast,Boiled egg,15.4,1.7,,True
+2026-09-02,breakfast,Bhurji,19.5,9.2,,True
+2026-09-02,breakfast,Whole fruit,25.4,6.6,,True
+2026-09-02,breakfast,Tea,65.5,36.9,,True
+2026-09-02,breakfast,Hot milk,61.6,17.7,,True
+2026-09-02,lunch,Rajma raseela,53.1,12.6,,True
+2026-09-02,lunch,Aloo mutter,47.6,4.8,,True
+2026-09-02,lunch,Plain rice,61.2,0.7,,True
+2026-09-02,lunch,Chapati,46.9,1.4,,True
+2026-09-02,lunch,Green salad,14.2,0.5,,True
+2026-09-02,lunch,Mint and cucumber raita,28.1,2.6,,True
+2026-09-02,dinner,Veg kohlapuri,45.5,13.0,,True
+2026-09-02,dinner,Chana dal,50.7,10.5,,True
+2026-09-02,dinner,Masala pulao,66.3,37.8,,True
+2026-09-02,dinner,Chapati,48.6,5.5,,True
+2026-09-02,dinner,Green salad,15.1,2.8,,True
+2026-09-02,dinner,Besan barfi,25.3,3.1,,True
+2026-09-03,breakfast,Macaroni,44.7,0.3,,True
+2026-09-03,breakfast,Mix veg paratha,38.2,0.0,,True
+2026-09-03,breakfast,Bread,16.8,5.2,,True
+2026-09-03,breakfast,Curd,21.7,3.1,,True
+2026-09-03,breakfast,Boiled egg,16.3,3.4,,True
+2026-09-03,breakfast,  omelette ,15.5,0.0,,True
+2026-09-03,breakfast,Cut fruit,25.2,3.3,,True
+2026-09-03,breakfast,Tea,60.4,29.5,,True
+2026-09-03,breakfast,Hot milk,71.0,26.8,,True
+2026-09-03,lunch,Veg soya keema,53.1,25.1,,True
+2026-09-03,lunch,Punjabi kadhi pakoda,59.1,6.1,,True
+2026-09-03,lunch,Plain rice,67.0,10.9,,True
+2026-09-03,lunch,Chapati,56.4,8.4,,True
+2026-09-03,lunch,Fryums,19.8,6.1,,True
+2026-09-03,dinner,Kadhai paneer,56.2,0.0,,True
+2026-09-03,dinner,Mix dal,66.7,31.1,,True
+2026-09-03,dinner,Steam rice,65.2,5.4,,True
+2026-09-03,dinner,Tandoori roti,48.4,8.6,,True
+2026-09-03,dinner,Sirka onion,16.9,1.3,,True
+2026-09-03,dinner,Egg curry,25.0,2.2,,True
+2026-09-03,dinner,Fruit custard,26.5,0.0,,True
+2026-09-04,breakfast,Peanut poha,40.4,8.2,,True
+2026-09-04,breakfast,Aloo bhaji,33.6,5.1,,True
+2026-09-04,breakfast,Ajwaini paratha,32.4,6.1,,True
+2026-09-04,breakfast,Bread,17.0,4.4,,True
+2026-09-04,breakfast,Boiled egg,17.4,4.3,,True
+2026-09-04,breakfast,Bhurji,17.6,6.7,,True
+2026-09-04,breakfast,Banana,22.9,8.3,,True
+2026-09-04,breakfast,Tea,60.7,34.1,,True
+2026-09-04,breakfast,Hot milk,68.8,24.4,,True
+2026-09-04,lunch,Veg soya keema,39.7,15.2,,True
+2026-09-04,lunch,Black chana,49.8,13.9,,True
+2026-09-04,lunch,Mix veg raita,28.3,8.2,,True
+2026-09-04,lunch,Green salad,15.3,2.6,,True
+2026-09-04,lunch,Chapati,48.1,8.4,,True
+2026-09-04,lunch,Plain rice,49.6,0.0,,True
+2026-09-04,dinner,Veg kohlapuri,45.2,10.5,,True
+2026-09-04,dinner,Black masoor dal,52.1,2.6,,True
+2026-09-04,dinner,Mint and onion pulao,65.2,23.1,,True
+2026-09-04,dinner,Chapati,40.3,4.0,,True
+2026-09-04,dinner,Sprout salad,13.0,0.3,,True
+2026-09-04,dinner,Ice cream,25.4,8.1,,True
+2026-09-05,breakfast,Bread pakoda,15.2,4.5,,True
+2026-09-05,breakfast,Aloo pyaz paratha,31.4,12.3,,True
+2026-09-05,breakfast,Bread,17.7,3.8,,True
+2026-09-05,breakfast,Plain curd,23.2,6.1,,True
+2026-09-05,breakfast,Boiled egg,17.1,3.1,,True
+2026-09-05,breakfast,Omelette,16.4,0.0,,True
+2026-09-05,breakfast,Tea,61.9,29.7,,True
+2026-09-05,breakfast,Hot milk,67.0,21.1,,True
+2026-09-05,lunch,Rajma masala,52.3,0.0,,True
+2026-09-05,lunch,Aloo beans,45.6,13.9,,True
+2026-09-05,lunch,  plain rice ,51.3,0.3,,True
+2026-09-05,lunch,Chapati,41.4,0.2,,True
+2026-09-05,lunch,Green salad,13.5,0.4,,True
+2026-09-05,lunch,OTC raita,25.0,0.0,,True
+2026-09-05,dinner,Mix veg handi,35.9,6.8,,True
+2026-09-05,dinner,Dal panchratan mix,47.5,23.5,,True
+2026-09-05,dinner,Jeera rice,67.9,11.2,,True
+2026-09-05,dinner,Chapati,43.8,3.2,,True
+2026-09-05,dinner,Sprout salad,10.7,0.0,,True
+2026-09-05,dinner,Rice kheer,22.9,0.0,,True
+2026-09-06,breakfast,Veg upma,29.9,7.1,,True
+2026-09-06,breakfast,Sambhar,30.7,5.2,,True
+2026-09-06,breakfast,Uttapam,21.6,0.0,,True
+2026-09-06,breakfast,Bread,12.8,5.7,,True
+2026-09-06,breakfast,Boiled egg,14.4,4.7,,True
+2026-09-06,breakfast,Bhurji,12.7,6.3,,True
+2026-09-06,breakfast,Tea,48.3,21.3,,True
+2026-09-06,breakfast,Hot milk,51.3,16.2,,True
+2026-09-06,lunch,Bhature,51.4,11.3,,True
+2026-09-06,lunch,Punjabi kadhi pakoda,53.3,2.2,,True
+2026-09-06,lunch,Steamed rice,57.9,0.8,,True
+2026-09-06,lunch,Green salad,13.0,0.0,,True
+2026-09-06,dinner,White sauce pasta,48.8,0.0,,True
+2026-09-06,dinner,Dal punjabi,51.4,3.7,,True
+2026-09-06,dinner,Veg fried rice,59.5,20.7,,True
+2026-09-06,dinner,Chapati,41.7,3.7,,True
+2026-09-06,dinner,Sirka onion,15.7,2.3,,True
+2026-09-06,dinner,Gulab jamun,27.1,0.1,,True
+2026-09-07,breakfast,Macaroni,39.9,0.0,,True
+2026-09-07,breakfast,Paneer paratha,35.5,10.3,,True
+2026-09-07,breakfast,Bread,17.3,3.8,,True
+2026-09-07,breakfast,Boiled egg,14.2,1.8,,True
+2026-09-07,breakfast,Bhurji,20.5,11.1,,True
+2026-09-07,breakfast,Banana,31.4,15.8,,True
+2026-09-07,breakfast,Tea,53.2,19.1,,True
+2026-09-07,breakfast,Hot milk,64.8,16.4,,True
+2026-09-07,lunch,Veg soya keema,49.2,23.6,,True
+2026-09-07,lunch,Pav,24.1,4.2,,True
+2026-09-07,lunch,Steamed rice,56.6,5.1,,True
+2026-09-07,lunch,Laccha onion,12.2,3.3,,True
+2026-09-07,dinner,Ghiya kofta,48.3,13.0,,True
+2026-09-07,dinner,Dal panchratan mix,59.2,26.5,,True
+2026-09-07,dinner,Steam rice,68.0,10.6,,True
+2026-09-07,dinner,Fryums,19.4,5.1,,True
+2026-09-07,dinner,Chapati,46.5,6.4,,True
+2026-09-07,dinner,Jalebi,26.7,1.0,,True
+2026-09-08,breakfast,Veg upma,42.6,8.8,,True
+2026-09-08,breakfast,Aloo paratha,37.3,5.8,,True
+2026-09-08,breakfast,Atta bread,15.8,0.0,,True
+2026-09-08,breakfast,Plain curd,25.7,6.0,,True
+2026-09-08,breakfast,Boiled egg,16.4,2.5,,True
+2026-09-08,breakfast,Omelette,18.6,0.0,,True
+2026-09-08,breakfast,Cut fruit,22.9,2.4,,True
+2026-09-08,breakfast,Tea,68.7,35.8,,True
+2026-09-08,breakfast,Hot milk,60.1,13.5,,True
+2026-09-08,lunch,Pav bhaji,52.4,19.2,,True
+2026-09-08,lunch,Chole,45.6,9.4,,True
+2026-09-08,lunch,Veg biryani,55.9,22.7,,True
+2026-09-08,lunch,Chapati,40.6,0.0,,True
+2026-09-08,lunch,OTC raita,28.5,0.0,,True
+2026-09-08,lunch,Green salad,13.8,0.0,,True
+2026-09-08,dinner,Kadhai soya,46.6,18.0,,True
+2026-09-08,dinner,Dal bukhara,66.7,24.1,,True
+2026-09-08,dinner,Veg pulao,64.5,21.6,,True
+2026-09-08,dinner,Chapati,41.1,2.6,,True
+2026-09-08,dinner,Tossed salad,12.9,1.0,,True
+2026-09-08,dinner,Jalebi,31.3,2.7,,True
+2026-09-09,breakfast,Bombay sandwich,18.4,6.0,,True
+2026-09-09,breakfast,Dal pyaz paratha,37.0,7.1,,True
+2026-09-09,breakfast,Bread,17.9,7.6,,True
+2026-09-09,breakfast,Curd,21.7,3.4,,True
+2026-09-09,breakfast,Boiled egg,19.1,6.5,,True
+2026-09-09,breakfast,Bhurji,15.2,5.4,,True
+2026-09-09,breakfast,Whole fruit,29.2,9.7,,True
+2026-09-09,breakfast,Tea,57.4,27.1,,True
+2026-09-09,breakfast,Hot milk,61.6,17.0,,True
+2026-09-09,lunch,Rajma raseela,53.4,18.7,,True
+2026-09-09,lunch,Aloo mutter,45.2,2.5,,True
+2026-09-09,lunch,Plain rice,66.9,9.8,,True
+2026-09-09,lunch,Chapati,42.5,0.0,,True
+2026-09-09,lunch,Green salad,15.3,1.4,,True
+2026-09-09,lunch,Mint and cucumber raita,26.7,0.0,,True
+2026-09-09,dinner,  veg kohlapuri ,53.2,18.9,,True
+2026-09-09,dinner,Chana dal,47.5,5.6,,True
+2026-09-09,dinner,Masala pulao,59.5,27.3,,True
+2026-09-09,dinner,Chapati,41.1,2.0,,True
+2026-09-09,dinner,  green salad ,12.2,0.0,,True
+2026-09-09,dinner,Besan barfi,24.9,4.2,,True
+2026-09-10,breakfast,Macaroni,40.2,0.0,,True
+2026-09-10,breakfast,Mix veg paratha,34.5,0.0,,True
+2026-09-10,breakfast,Bread,16.3,4.6,,True
+2026-09-10,breakfast,Curd,20.7,2.0,,True
+2026-09-10,breakfast,Boiled egg,17.2,4.0,,True
+2026-09-10,breakfast,Omelette,14.5,0.0,,True
+2026-09-10,breakfast,Cut fruit,21.7,1.7,,True
+2026-09-10,breakfast,Tea,66.3,34.3,,True
+2026-09-10,breakfast,Hot milk,54.1,12.7,,True
+2026-09-10,lunch,Veg soya keema,50.9,26.5,,True
+2026-09-10,lunch,Punjabi kadhi pakoda,69.8,17.6,,True
+2026-09-10,lunch,Plain rice,61.9,0.0,,True
+2026-09-10,lunch,Chapati,54.6,8.9,,True
+2026-09-10,lunch,Fryums,21.3,7.4,,True
+2026-09-10,dinner,Kadhai paneer,47.5,0.0,,True
+2026-09-10,dinner,Mix dal,53.1,19.0,,True
+2026-09-10,dinner,Steam rice,63.4,6.7,,True
+2026-09-10,dinner,Tandoori roti,47.7,14.7,,True
+2026-09-10,dinner,Sirka onion,16.4,3.6,,True
+2026-09-10,dinner,Egg curry,20.9,0.0,,True
+2026-09-10,dinner,Fruit custard,27.8,1.0,,True
+2026-09-11,breakfast,Peanut poha,40.8,8.7,,True
+2026-09-11,breakfast,Aloo bhaji,34.5,7.4,,True
+2026-09-11,breakfast,Ajwaini paratha,39.8,17.2,,True
+2026-09-11,breakfast,Bread,19.6,7.7,,True
+2026-09-11,breakfast,Boiled egg,20.2,7.9,,True
+2026-09-11,breakfast,Bhurji,15.9,6.3,,True
+2026-09-11,breakfast,Banana,23.1,7.2,,True
+2026-09-11,breakfast,Tea,58.3,28.2,,True
+2026-09-11,breakfast,Hot milk,56.1,13.9,,True
+2026-09-11,lunch,Veg soya keema,57.3,30.1,,True
+2026-09-11,lunch,Black chana,57.3,5.3,,True
+2026-09-11,lunch,Mix veg raita,33.1,7.4,,True
+2026-09-11,lunch,Green salad,14.8,3.5,,True
+2026-09-11,lunch,Chapati,61.1,7.0,,True
+2026-09-11,lunch,Plain rice,58.7,0.0,,True
+2026-09-11,dinner,Veg kohlapuri,48.3,12.3,,True
+2026-09-11,dinner,Black masoor dal,53.8,4.8,,True
+2026-09-11,dinner,Mint and onion pulao,58.3,18.2,,True
+2026-09-11,dinner,Chapati,49.7,7.1,,True
+2026-09-11,dinner,Sprout salad,13.7,0.0,,True
+2026-09-11,dinner,Ice cream,32.8,15.1,,True
+2026-09-12,breakfast,Bread pakoda,11.5,0.0,,True
+2026-09-12,breakfast,Aloo pyaz paratha,32.7,8.4,,True
+2026-09-12,breakfast,Bread,16.8,3.9,,True
+2026-09-12,breakfast,Plain curd,22.6,2.8,,True
+2026-09-12,breakfast,Boiled egg,19.4,5.8,,True
+2026-09-12,breakfast,Omelette,18.8,0.0,,True
+2026-09-12,breakfast,Tea,61.5,30.3,,True
+2026-09-12,breakfast,Hot milk,59.6,13.9,,True
+2026-09-12,lunch,Rajma masala,62.0,1.4,,True
+2026-09-12,lunch,Aloo beans,51.4,12.4,,True
+2026-09-12,lunch,Plain rice,80.4,17.9,,True
+2026-09-12,lunch,Chapati,51.3,8.2,,True
+2026-09-12,lunch,Green salad,13.2,0.0,,True
+2026-09-12,lunch,OTC raita,33.3,0.0,,True
+2026-09-12,dinner,Mix veg handi,38.3,11.4,,True
+2026-09-12,dinner,Dal panchratan mix,45.5,17.6,,True
+2026-09-12,dinner,Jeera rice,48.9,0.0,,True
+2026-09-12,dinner,Chapati,43.0,10.9,,True
+2026-09-12,dinner,Sprout salad,13.1,0.2,,True
+2026-09-12,dinner,Rice kheer,23.7,0.2,,True
+2026-09-13,breakfast,Veg upma,33.4,4.6,,True
+2026-09-13,breakfast,Sambhar,34.8,5.4,,True
+2026-09-13,breakfast,Uttapam,22.1,0.0,,True
+2026-09-13,breakfast,Bread,13.1,2.4,,True
+2026-09-13,breakfast,Boiled egg,15.5,6.1,,True
+2026-09-13,breakfast,Bhurji,11.9,4.3,,True
+2026-09-13,breakfast,Tea,55.0,33.4,,True
+2026-09-13,breakfast,Hot milk,44.2,15.5,,True
+2026-09-13,lunch,Bhature,55.0,9.1,,True
+2026-09-13,lunch,Punjabi kadhi pakoda,56.4,1.2,,True
+2026-09-13,lunch,Steamed rice,70.3,9.1,,True
+2026-09-13,lunch,Green salad,12.8,0.0,,True
+2026-09-13,dinner,White sauce pasta,47.5,2.8,,True
+2026-09-13,dinner,Dal punjabi,43.5,4.7,,True
+2026-09-13,dinner,Veg fried rice,53.0,11700 g,,True
+2026-09-13,dinner,Chapati,48.3,15.1,,True
+2026-09-13,dinner,Sirka onion,10.7,0.0,,True
+2026-09-13,dinner,Gulab jamun,23.1,3.9,,True
+2026-09-14,breakfast,Macaroni,41.2,0.0,,True
+2026-09-14,breakfast,Paneer paratha,29.4,0.6,,True
+2026-09-14,breakfast,Bread,17.7,6.4,,True
+2026-09-14,breakfast,Boiled egg,16.0,2.5,,True
+2026-09-14,breakfast,Bhurji,16.2,7.4,,True
+2026-09-14,breakfast,Banana,25.5,11.8,,True
+2026-09-14,breakfast,Tea,61.9,33.0,,True
+2026-09-14,breakfast,Hot milk,59.2,11.6,,True
+2026-09-14,lunch,Veg soya keema,55.2,29.1,,True
+2026-09-14,lunch,Pav,23.9,5.1,,True
+2026-09-14,lunch,Steamed rice,59.9,6.7,,True
+2026-09-14,lunch,Laccha onion,16.0,7.9,,True
+2026-09-14,dinner,Ghiya kofta,44.1,9.2,,True
+2026-09-14,dinner,Dal panchratan mix,50.9,22.6,,True
+2026-09-14,dinner,Steam rice,56.4,0.0,,True
+2026-09-14,dinner,Fryums,17.7,3.3,,True
+2026-09-14,dinner,Chapati,43.1,4.9,,True
+2026-09-14,dinner,Jalebi,36.5,11.3,,True
+2026-09-15,breakfast,Veg upma,45.8,11.2,,True
+2026-09-15,breakfast,Aloo paratha,34.2,3.2,,True
+2026-09-15,breakfast,Atta bread,21.9,7.0,,True
+2026-09-15,breakfast,Plain curd,19.7,0.0,,True
+2026-09-15,breakfast,Boiled egg,17.0,1.7,,True
+2026-09-15,breakfast,Omelette,19.2,0.0,,True
+2026-09-15,breakfast,Cut fruit,27.5,5.6,,True
+2026-09-15,breakfast,Tea,62.3,24.2,,True
+2026-09-15,breakfast,Hot milk,65.7,15.5,,True
+2026-09-15,lunch,Pav bhaji,52.7,20.8,,True
+2026-09-15,lunch,Chole,53.1,18.6,,True
+2026-09-15,lunch,Veg biryani,62.2,23.7,,True
+2026-09-15,lunch,Chapati,52.0,6.2,,True
+2026-09-15,lunch,OTC raita,26.2,0.0,,True
+2026-09-15,lunch,Green salad,16.9,2.0,,True
+2026-09-15,dinner,Kadhai soya,46.5,18.0,,True
+2026-09-15,dinner,  dal bukhara ,57.9,17.8,,True
+2026-09-15,dinner,Veg pulao,50.9,6.7,,True
+2026-09-15,dinner,Chapati,51.0,1.6,,True
+2026-09-15,dinner,Tossed salad,14.6,1.7,,True
+2026-09-15,dinner,Jalebi,32.5,1.7,,True
+2026-09-16,breakfast,Bombay sandwich,16.0,4.5,,True
+2026-09-16,breakfast,Dal pyaz paratha,38.2,11.3,,True
+2026-09-16,breakfast,Bread,17.9,7.2,,True
+2026-09-16,breakfast,Curd,22.5,3.8,,True
+2026-09-16,breakfast,Boiled egg,22.2,9.2,,True
+2026-09-16,breakfast,Bhurji,15.5,5.5,,True
+2026-09-16,breakfast,Whole fruit,25.3,6.8,,True
+2026-09-16,breakfast,Tea,61.5,34.5,,True
+2026-09-16,breakfast,Hot milk,63.3,13.3,,True
+2026-09-16,lunch,Rajma raseela,59.7,14.4,,True
+2026-09-16,lunch,Aloo mutter,44.2,0.0,,True
+2026-09-16,lunch,Plain rice,70.1,2.4,,True
+2026-09-16,lunch,Chapati,54.8,7.8,,True
+2026-09-16,lunch,Green salad,13.6,0.0,,True
+2026-09-16,lunch,Mint and cucumber raita,31.2,0.1,,True
+2026-09-16,dinner,Veg kohlapuri,48.7,18.5,,True
+2026-09-16,dinner,Chana dal,46.2,8.7,,True
+2026-09-16,dinner,Masala pulao,54.6,25.8,,True
+2026-09-16,dinner,Chapati,45.7,7.1,,True
+2026-09-16,dinner,Green salad,13.0,0.0,,True
+2026-09-16,dinner,Besan barfi,26.0,5.8,,True
+2026-09-17,breakfast,Macaroni,42.0,0.7,,True
+2026-09-17,breakfast,Mix veg paratha,31.0,0.0,,True
+2026-09-17,breakfast,Bread,18.3,6.6,,True
+2026-09-17,breakfast,Curd,25.4,6.0,,True
+2026-09-17,breakfast,Boiled egg,16.6,3.2,,True
+2026-09-17,breakfast,Omelette,20.6,0.0,,True
+2026-09-17,breakfast,Cut fruit,22.7,1.1,,True
+2026-09-17,breakfast,Tea,59.2,27.1,,True
+2026-09-17,breakfast,Hot milk,57.4,10.9,,True
+2026-09-17,lunch,Veg soya keema,51.6,27.8,,True
+2026-09-17,lunch,Punjabi kadhi pakoda,55.8,11.8,,True
+2026-09-17,lunch,Plain rice,64.7,0.0,,True
+2026-09-17,lunch,Chapati,56.6,14.6,,True
+2026-09-17,lunch,Fryums,20.7,6.4,,True
+2026-09-17,dinner,Kadhai paneer,43.0,0.0,,True
+2026-09-17,dinner,Mix dal,47.2,18.5,,True
+2026-09-17,dinner,Steam rice,66.4,8.1,,True
+2026-09-17,dinner,Tandoori roti,49.4,15.4,,True
+2026-09-17,dinner,  sirka onion ,12.6,0.0,,True
+2026-09-17,dinner,Egg curry,25.1,6.8,,True
+2026-09-17,dinner,Fruit custard,31.0,3.2,,True
+2026-09-18,breakfast,Peanut poha,41.3,11.7,,True
+2026-09-18,breakfast,Aloo bhaji,35.1,6.1,,True
+2026-09-18,breakfast,Ajwaini paratha,36.5,12.8,,True
+2026-09-18,breakfast,Bread,16.7,4.2,,True
+2026-09-18,breakfast,Boiled egg,18.9,3.8,,True
+2026-09-18,breakfast,Bhurji,17.8,7.6,,True
+2026-09-18,breakfast,Banana,23.6,5.7,,True
+2026-09-18,breakfast,Tea,68.0,37.4,,True
+2026-09-18,breakfast,Hot milk,65.9,23.8,,True
+2026-09-18,lunch,Veg soya keema,50.4,20.4,,True
+2026-09-18,lunch,Black chana,48.7,3.0,,True
+2026-09-18,lunch,Mix veg raita,30.5,4.7,,True
+2026-09-18,lunch,Green salad,13.5,0.0,,True
+2026-09-18,lunch,Chapati,53.3,11.0,,True
+2026-09-18,lunch,Plain rice,64.5,0.9,,True
+2026-09-18,dinner,Veg kohlapuri,48.6,11.2,,True
+2026-09-18,dinner,Black masoor dal,46.9,3.9,,True
+2026-09-18,dinner,Mint and onion pulao,51.9,7.5,,True
+2026-09-18,dinner,Chapati,47.4,0.0,,True
+2026-09-18,dinner,Sprout salad,14.6,0.0,,True
+2026-09-18,dinner,Ice cream,30.2,12.7,,True
+2026-09-19,breakfast,Bread pakoda,16.2,3.6,,True
+2026-09-19,breakfast,Aloo pyaz paratha,41.5,20.1,,True
+2026-09-19,breakfast,Bread,16.2,5.3,,True
+2026-09-19,breakfast,Plain curd,21.4,0.0,,True
+2026-09-19,breakfast,Boiled egg,18.9,5.8,,True
+2026-09-19,breakfast,Omelette,15.6,0.0,,True
+2026-09-19,breakfast,Tea,61.5,33.2,,True
+2026-09-19,breakfast,Hot milk,56.4,9.4,,True
+2026-09-19,lunch,Rajma masala,47.8,0.0,,True
+2026-09-19,lunch,Aloo beans,50.2,7.6,,True
+2026-09-19,lunch,Plain rice,64.9,2.0,,True
+2026-09-19,lunch,Chapati,44.2,2.5,,True
+2026-09-19,lunch,Green salad,14.8,1.2,,True
+2026-09-19,lunch,OTC raita,35.1,0.0,,True
+2026-09-19,dinner,Mix veg handi,50.0,20.2,,True
+2026-09-19,dinner,Dal panchratan mix,50.1,24.2,,True
+2026-09-19,dinner,Jeera rice,54.7,2.5,,True
+2026-09-19,dinner,Chapati,41.2,3.3,,True
+2026-09-19,dinner,Sprout salad,11.3,0.0,,True
+2026-09-19,dinner,Rice kheer,23.9,0.0,,True
+2026-09-20,breakfast,Veg upma,14.4,0.4,,True
+2026-09-20,breakfast,Sambhar,14.7,0.0,,True
+2026-09-20,breakfast,Uttapam,13.7,0.6,,True
+2026-09-20,breakfast,Bread,6.9,1.6,,True
+2026-09-20,breakfast,Boiled egg,8.5,3.1,,True
+2026-09-20,breakfast,Bhurji,6.9,3.2,,True
+2026-09-20,breakfast,Tea,26.3,13.5,,True
+2026-09-20,breakfast,Hot milk,25.0,6.4,,True
+2026-09-20,lunch,Bhature,24.4,0.0,,True
+2026-09-20,lunch,Punjabi kadhi pakoda,35.8,4.6,,True
+2026-09-20,lunch,Steamed rice,33.8,3.8,,True
+2026-09-20,lunch,Green salad,8.4,0.6,,True
+2026-09-20,dinner,White sauce pasta,26.5,4.8,,True
+2026-09-20,dinner,Dal punjabi,23.8,1.6,,True
+2026-09-20,dinner,Veg fried rice,30.6,6.8,,True
+2026-09-20,dinner,Chapati,24.1,4.3,,True
+2026-09-20,dinner,Sirka onion,7.7,1.3,,True
+2026-09-20,dinner,Gulab jamun,12.8,0.0,,True
+2026-09-21,breakfast,Macaroni,48.4,0.0,,True
+2026-09-21,breakfast,Paneer paratha,39.0,10.3,,True
+2026-09-21,breakfast,Bread,17.4,5.5,,True
+2026-09-21,breakfast,Boiled egg,15.7,0.0,,True
+2026-09-21,breakfast,Bhurji,16.5,7.0,,True
+2026-09-21,breakfast,Banana,20.6,4.2,,True
+2026-09-21,breakfast,Tea,61.1,27.5,,True
+2026-09-21,breakfast,Hot milk,53.1,18.1,,True
+2026-09-21,lunch,Veg soya keema,60.5,31.7,,True
+2026-09-21,lunch,Pav,25.9,3.3,,True
+2026-09-21,lunch,Steamed rice,56.6,0.0,,True
+2026-09-21,lunch,Laccha onion,18.5,9.2,,True
+2026-09-21,dinner,Ghiya kofta,56.2,8.1,,True
+2026-09-21,dinner,Dal panchratan mix,48.9,10.4,,True
+2026-09-21,dinner,Steam rice,73.9,14.5,,True
+2026-09-21,dinner,Fryums,21.5,5.4,,True
+2026-09-21,dinner,Chapati,52.1,8.5,,True
+2026-09-21,dinner,Jalebi,31.8,0.1,,True
+2026-09-22,breakfast,Veg upma,47.6,6.6,,True
+2026-09-22,breakfast,Aloo paratha,40.4,8.4,,True
+2026-09-22,breakfast,Atta bread,19.4,1.8,,True
+2026-09-22,breakfast,Plain curd,23.7,3.5,,True
+2026-09-22,breakfast,Boiled egg,17.4,0.0,,True
+2026-09-22,breakfast,Omelette,21.4,0.0,,True
+2026-09-22,breakfast,Cut fruit,28.4,5.2,,True
+2026-09-22,breakfast,Tea,65.3,33.4,,True
+2026-09-22,breakfast,Hot milk,80.0,27.2,,True
+2026-09-22,lunch,Pav bhaji,49.2,14.9,,True
+2026-09-22,lunch,Chole,52.3,16.5,,True
+2026-09-22,lunch,Veg biryani,55.4,18.1,,True
+2026-09-22,lunch,Chapati,47.9,1.1,,True
+2026-09-22,lunch,OTC raita,28.3,0.0,,True
+2026-09-22,lunch,Green salad,13.7,0.7,,True
+2026-09-22,dinner,Kadhai soya,55.6,24.1,,True
+2026-09-22,dinner,Dal bukhara,56.2,13.1,,True
+2026-09-22,dinner,Veg pulao,77.3,19.3,,True
+2026-09-22,dinner,Chapati,45.0,0.0,,True
+2026-09-22,dinner,Tossed salad,15.4,1.8,,True
+2026-09-22,dinner,Jalebi,34.7,4.8,,True
+2026-09-23,breakfast,Bombay sandwich,19.4,7.7,,True
+2026-09-23,breakfast,Dal pyaz paratha,36.0,3.4,,True
+2026-09-23,breakfast,Bread,18.4,6.7,,True
+2026-09-23,breakfast,Curd,20.7,0.0,,True
+2026-09-23,breakfast,Boiled egg,22.7,6.0,,True
+2026-09-23,breakfast,Bhurji,17.7,6.5,,True
+2026-09-23,breakfast,Whole fruit,33.3,12.2,,True
+2026-09-23,breakfast,Tea,73.3,32.3,,True
+2026-09-23,breakfast,Hot milk,59.8,9.3,,True
+2026-09-23,lunch,Rajma raseela,54.1,9.4,,True
+2026-09-23,lunch,Aloo mutter,54.0,0.3,,True
+2026-09-23,lunch,Plain rice,78.5,16.1,,True
+2026-09-23,lunch,Chapati,52.0,0.0,,True
+2026-09-23,lunch,Green salad,16.8,0.2,,True
+2026-09-23,lunch,Mint and cucumber raita,32.6,0.0,,True
+2026-09-23,dinner,Veg kohlapuri,56.0,20.8,g1,True
+2026-09-23,dinner,Chana dal,50.3,20.8,g1,True
+2026-09-23,dinner,Masala pulao,62.8,29.8,,True
+2026-09-23,dinner,Chapati,47.7,3.9,,True
+2026-09-23,dinner,Green salad,13.3,0.0,,True
+2026-09-23,dinner,Besan barfi,24.5,1.0,,True
+2026-09-24,breakfast,Macaroni,49.9,0.0,,True
+2026-09-24,breakfast,Mix veg paratha,32.8,0.0,,True
+2026-09-24,breakfast,Bread,20.1,7.2,,True
+2026-09-24,breakfast,Curd,27.6,7.4,,True
+2026-09-24,breakfast,Boiled egg,20.2,3.3,,True
+2026-09-24,breakfast,Omelette,18.9,0.0,,True
+2026-09-24,breakfast,Cut fruit,28.4,4.4,,True
+2026-09-24,breakfast,Tea,69.4,32.6,,True
+2026-09-24,breakfast,Hot milk,56.4,6.6,,True
+2026-09-24,lunch,Veg soya keema,45.9,16.4,,True
+2026-09-24,lunch,Punjabi kadhi pakoda,48.0,0.0,,True
+2026-09-24,lunch,Plain rice,68.3,8.9,,True
+2026-09-24,lunch,Chapati,52.3,8.5,,True
+2026-09-24,lunch,Fryums,20.8,4.5,,True
+2026-09-24,dinner,Kadhai paneer,46.7,0.0,,True
+2026-09-24,dinner,Mix dal,44.7,6.8,,True
+2026-09-24,dinner,Steam rice,55.4,2.9,,True
+2026-09-24,dinner,Tandoori roti,46.9,13.5,,True
+2026-09-24,dinner,Sirka onion,14.1,1.7,,True
+2026-09-24,dinner,Egg curry,22.3,1.2,,True
+2026-09-24,dinner,Fruit custard,25.6,0.5,,True
+2026-09-25,breakfast,Peanut poha,37.9,5.3,,True
+2026-09-25,breakfast,Aloo bhaji,34.7,8.7,,True
+2026-09-25,breakfast,Ajwaini paratha,35.5,11.3,,True
+2026-09-25,breakfast,Bread,15.6,3.0,,True
+2026-09-25,breakfast,Boiled egg,20.9,7.7,,True
+2026-09-25,breakfast,Bhurji,17.0,6.9,,True
+2026-09-25,breakfast,Banana,24.9,7.9,,True
+2026-09-25,breakfast,Tea,61.4,31.0,,True
+2026-09-25,breakfast,Hot milk,61.0,16.0,,True
+2026-09-25,lunch,Veg soya keema,51.4,21.2,,True
+2026-09-25,lunch,Black chana,61.9,6.4,,True
+2026-09-25,lunch,Mix veg raita,23.9,1.7,,True
+2026-09-25,lunch,Green salad,17.7,2.7,,True
+2026-09-25,lunch,Chapati,51.1,7.2,,True
+2026-09-25,lunch,Plain rice,68.7,7.3,,True
+2026-09-25,dinner,Veg kohlapuri,63.5,24.8,,True
+2026-09-25,dinner,Black masoor dal,62.0,13.1,,True
+2026-09-25,dinner,Mint and onion pulao,55.6,9.1,,True
+2026-09-25,dinner,Chapati,47.7,1.2,,True
+2026-09-25,dinner,Sprout salad,13.9,0.0,,True
+2026-09-25,dinner,Ice cream,35.5,14.7,,True
+2026-09-26,breakfast,Bread pakoda,16.7,5.5,,True
+2026-09-26,breakfast,Aloo pyaz paratha,32.7,7.7,,True
+2026-09-26,breakfast,Bread,17.9,3.7,,True
+2026-09-26,breakfast,Plain curd,21.8,1.8,,True
+2026-09-26,breakfast,Boiled egg,18.2,3.1,,True
+2026-09-26,breakfast,Omelette,20.2,0.0,,True
+2026-09-26,breakfast,Tea,64.1,30.6,,True
+2026-09-26,breakfast,Hot milk,63.3,10.8,,True
+2026-09-26,lunch,Rajma masala,54.2,0.0,,True
+2026-09-26,lunch,Aloo beans,57.0,0.0,,True
+2026-09-26,lunch,Plain rice,74.9,11.8,,True
+2026-09-26,lunch,Chapati,50.7,0.0,,True
+2026-09-26,lunch,Green salad,20.7,2.7,,True
+2026-09-26,lunch,OTC raita,36.7,0.0,,True
+2026-09-26,dinner,Mix veg handi,47.3,15.9,,True
+2026-09-26,dinner,Dal panchratan mix,46.8,10.9,,True
+2026-09-26,dinner,Jeera rice,53.3,0.0,,True
+2026-09-26,dinner,Chapati,38.2,0.4,,True
+2026-09-26,dinner,Sprout salad,13.6,0.2,,True
+2026-09-26,dinner,Rice kheer,28.4,8.6,,True
+2026-09-27,breakfast,Veg upma,35.7,9.8,,True
+2026-09-27,breakfast,Sambhar,26.8,0.0,,True
+2026-09-27,breakfast,Uttapam,29.3,3.9,,True
+2026-09-27,breakfast,Bread,14.3,4.9,,True
+2026-09-27,breakfast,Boiled egg,11.6,0.3,,True
+2026-09-27,breakfast,Bhurji,12.6,5.5,,True
+2026-09-27,breakfast,Tea,48.4,24.6,,True
+2026-09-27,breakfast,Hot milk,53.9,11.7,,True
+2026-09-27,lunch,Bhature,56.1,16.7,g1,True
+2026-09-27,lunch,Punjabi kadhi pakoda,60.3,16.7,g1,True
+2026-09-27,lunch,Steamed rice,75.0,18.0,,True
+2026-09-27,lunch,Green salad,15.9,0.0,,True
+2026-09-27,dinner,White sauce pasta,45.2,0.0,,True
+2026-09-27,dinner,Dal punjabi,51.2,2.7,,True
+2026-09-27,dinner,Veg fried rice,57.2,4.2,,True
+2026-09-27,dinner,Chapati,43.5,4.7,,True
+2026-09-27,dinner,Sirka onion,12.3,0.0,,True
+2026-09-27,dinner,Gulab jamun,24.7,0.0,,True
+2026-09-28,breakfast,Macaroni,43.6,2.6,,True
+2026-09-28,breakfast,Paneer paratha,39.2,14.5,,True
+2026-09-28,breakfast,Bread,16.9,5.4,,True
+2026-09-28,breakfast,Boiled egg,16.1,2.0,,True
+2026-09-28,breakfast,Bhurji,16.5,5.6,,True
+2026-09-28,breakfast,Banana,27.9,12.8,,True
+2026-09-28,breakfast,Tea,64.0,31.3,,True
+2026-09-28,breakfast,Hot milk,62.0,21.3,,True
+2026-09-28,lunch,Veg soya keema,42.8,11.4,,True
+2026-09-28,lunch,Pav,25.2,6.1,,True
+2026-09-28,lunch,Steamed rice,70.8,19.1,,True
+2026-09-28,lunch,Laccha onion,13.4,2.0,,True
+2026-09-28,dinner,Ghiya kofta,43.9,4.3,,True
+2026-09-28,dinner,Dal panchratan mix,47.8,18.1,,True
+2026-09-28,dinner,Steam rice,62.8,5.4,,True
+2026-09-28,dinner,Fryums,18.2,4.6,,True
+2026-09-28,dinner,Chapati,50.2,4.8,,True
+2026-09-28,dinner,Jalebi,26.1,0.5,,True
+2026-09-29,breakfast,Veg upma,44.8,10.6,,True
+2026-09-29,breakfast,Aloo paratha,37.7,7.7,,True
+2026-09-29,breakfast,Atta bread,18.0,1.7,,True
+2026-09-29,breakfast,Plain curd,21.4,2.3,,True
+2026-09-29,breakfast,Boiled egg,21.0,7.6,,True
+2026-09-29,breakfast,Omelette,17.3,0.0,,True
+2026-09-29,breakfast,Cut fruit,24.3,1.7,,True
+2026-09-29,breakfast,Tea,63.0,31.4,,True
+2026-09-29,breakfast,Hot milk,61.2,11.3,,True
+2026-09-29,lunch,Pav bhaji,49.0,32.7,g1,True
+2026-09-29,lunch,Chole,56.1,32.7,g1,True
+2026-09-29,lunch,  veg biryani ,70.1,31.7,,True
+2026-09-29,lunch,Chapati,39.6,0.0,,True
+2026-09-29,lunch,OTC raita,24.3,0.0,,True
+2026-09-29,lunch,Green salad,11.0,0.0,,True
+2026-09-29,dinner,Kadhai soya,44.2,15.0,,True
+2026-09-29,dinner,Dal bukhara,45.4,4.4,,True
+2026-09-29,dinner,Veg pulao,66.7,18.2,,True
+2026-09-29,dinner,Chapati,49.9,3.4,,True
+2026-09-29,dinner,Tossed salad,11.7,0.0,,True
+2026-09-29,dinner,Jalebi,27.8,5.1,,True
+2026-09-30,breakfast,Bombay sandwich,17.4,6.1,,True
+2026-09-30,breakfast,  dal pyaz paratha ,37.8,5.2,,True
+2026-09-30,breakfast,Bread,18.6,9.5,,True
+2026-09-30,breakfast,Curd,23.6,1.6,,True
+2026-09-30,breakfast,Boiled egg,18.1,2.5,,True
+2026-09-30,breakfast,Bhurji,16.8,7.5,,True
+2026-09-30,breakfast,Whole fruit,26.1,8.5,,True
+2026-09-30,breakfast,Tea,66.1,38.7,,True
+2026-09-30,breakfast,Hot milk,66.6,22.5,,True
+2026-09-30,lunch,Rajma raseela,51.6,10.6,,True
+2026-09-30,lunch,Aloo mutter,53.0,10.6,,True
+2026-09-30,lunch,Plain rice,69.4,8.0,,True
+2026-09-30,lunch,Chapati,47.6,0.7,,True
+2026-09-30,lunch,Green salad,14.5,1.7,,True
+2026-09-30,lunch,Mint and cucumber raita,27.9,0.0,,True
+2026-09-30,dinner,  veg kohlapuri ,49.9,16.1,,True
+2026-09-30,dinner,Chana dal,50.7,11.4,,True
+2026-09-30,dinner,Masala pulao,53.0,22.2,,True
+2026-09-30,dinner,Chapati,51.4,9.9,,True
+2026-09-30,dinner,Green salad,13.7,0.3,,True
+2026-09-30,dinner,Besan barfi,27.1,7200 g,,True

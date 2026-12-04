@@ -1,0 +1,17 @@
+dish,meal,flag,date,explanation
+Boiled egg,breakfast,demand_up,2026-09-30,pop_any=0.047 lowered it by 3.3 g/head; pop_last=0.047 lowered it by 1.8 g/head; n_prev=179 raised it by 1.4 g/head
+Chapati,lunch,demand_up,2026-09-30,n_prev=179 raised it by 3.4 g/head; partner_pop=1.047 raised it by 0.9 g/head; cat_pop_last=0.105 raised it by 0.6 g/head
+Cut fruit,breakfast,demand_up,2026-09-29,pop_last=0.072 raised it by 4.0 g/head; pop_any=0.072 lowered it by 0.7 g/head; partner_pop=1.095 raised it by 0.4 g/head
+Ghiya kofta,dinner,demand_down,2026-09-28,n_prev=28 lowered it by 1.0 g/head; pop_any=0.094 raised it by 0.9 g/head; pop_last=0.094 raised it by 0.8 g/head
+Hot milk,breakfast,demand_up,2026-09-30,pop_any=0.162 raised it by 8.4 g/head; pop_last=0.162 raised it by 6.0 g/head; n_prev=179 raised it by 4.6 g/head
+Kadhai soya,dinner,demand_down,2026-09-29,pop_any=0.071 lowered it by 5.2 g/head; n_prev=29 lowered it by 2.8 g/head; pop_last=0.071 lowered it by 2.2 g/head
+Macaroni,breakfast,demand_up,2026-09-28,pop_any=0.152 raised it by 8.6 g/head; pop_last=0.152 raised it by 5.0 g/head; ran_out_prev=0.667 raised it by 1.2 g/head
+Mix veg handi,dinner,demand_down,2026-09-26,pop_any=0.082 lowered it by 2.9 g/head; special_day=exam raised it by 2.3 g/head; pop_last=0.082 lowered it by 0.4 g/head
+Paneer paratha,breakfast,demand_down,2026-09-28,n_prev=24 lowered it by 1.2 g/head; cat_pop_last=0.094 lowered it by 0.4 g/head; pop_any=0.096 raised it by 0.3 g/head
+Punjabi kadhi pakoda,lunch,demand_up,2026-09-27,n_dishes=4 raised it by 2.4 g/head; pop_any=0.114 raised it by 2.1 g/head; special_day=exam raised it by 1.6 g/head
+Sambhar,breakfast,demand_down,2026-09-27,pop_any=0.121 raised it by 2.3 g/head; special_day=exam raised it by 1.5 g/head; cat_pop_last=0.124 raised it by 1.0 g/head
+Boiled egg,breakfast,leftover_up,2026-09-30,pop_any=0.047 lowered it by 3.3 g/head; pop_last=0.047 lowered it by 1.8 g/head; n_prev=179 raised it by 1.4 g/head
+Jeera rice,dinner,leftover_up,2026-09-26,pop_any=0.151 raised it by 7.2 g/head; pop_last=0.151 raised it by 4.8 g/head; n_prev=51 raised it by 1.2 g/head
+Kadhai soya,dinner,leftover_up,2026-09-29,pop_any=0.071 lowered it by 5.2 g/head; n_prev=29 lowered it by 2.8 g/head; pop_last=0.071 lowered it by 2.2 g/head
+Plain curd,breakfast,leftover_up,2026-09-29,pop_last=0.067 raised it by 4.2 g/head; pop_any=0.067 lowered it by 0.6 g/head; special_day=normal lowered it by 0.1 g/head
+Veg soya keema,lunch,leftover_up,2026-09-28,pop_any=0.067 lowered it by 3.2 g/head; n_dishes=4 raised it by 0.5 g/head; partner_pop=0.875 raised it by 0.5 g/head

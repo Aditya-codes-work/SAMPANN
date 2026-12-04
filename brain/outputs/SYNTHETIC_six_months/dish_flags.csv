@@ -1,0 +1,33 @@
+dish,meal,flag,detail,first_alarm,last_date,ewma,cusum_pos,cusum_neg,n_points,is_synthetic
+Boiled egg,breakfast,demand_up,taken more than forecast (EWMA/CUSUM on forecast errors since 2026-09-24),2026-09-24,2026-09-30,0.58,4.46,0.0,89.0,True
+Chapati,lunch,demand_up,taken more than forecast (EWMA/CUSUM on forecast errors since 2026-09-16),2026-09-16,2026-09-30,0.9,7.06,0.0,64.0,True
+Cut fruit,breakfast,demand_up,taken more than forecast (EWMA/CUSUM on forecast errors since 2026-09-24),2026-09-24,2026-09-29,1.14,5.75,0.0,26.0,True
+Ghiya kofta,dinner,demand_down,taken less than forecast (EWMA/CUSUM on forecast errors since 2026-09-07),2026-09-07,2026-09-28,-0.43,0.72,4.01,12.0,True
+Hot milk,breakfast,demand_up,taken more than forecast (EWMA/CUSUM on forecast errors since 2026-09-27),2026-09-27,2026-09-30,0.65,3.98,0.0,89.0,True
+Kadhai soya,dinner,demand_down,taken less than forecast (EWMA/CUSUM on forecast errors since 2026-09-01),2026-09-01,2026-09-29,-4.37,0.0,25.25,17.0,True
+Macaroni,breakfast,demand_up,taken more than forecast (EWMA/CUSUM on forecast errors since 2026-09-24),2026-09-24,2026-09-28,1.05,4.28,0.0,17.0,True
+Mix veg handi,dinner,demand_down,taken less than forecast (EWMA/CUSUM on forecast errors since 2026-09-12),2026-09-12,2026-09-26,-1.44,0.0,6.03,12.0,True
+Paneer paratha,breakfast,demand_down,taken less than forecast (EWMA/CUSUM on forecast errors since 2026-09-28),2026-09-28,2026-09-28,-1.28,0.0,4.93,12.0,True
+Punjabi kadhi pakoda,lunch,demand_up,taken more than forecast (EWMA/CUSUM on forecast errors since 2026-09-06),2026-09-06,2026-09-27,1.52,11.14,0.0,22.0,True
+Sambhar,breakfast,demand_down,taken less than forecast (EWMA/CUSUM on forecast errors since 2026-09-27),2026-09-27,2026-09-27,-1.16,0.0,4.17,13.0,True
+Boiled egg,breakfast,leftover_up,more left in the pot than usual since 2026-09-13 (usual 20% of cooked),2026-09-13,2026-09-30,-0.13,0.02,0.17,180.0,True
+Jeera rice,dinner,leftover_up,more left in the pot than usual since 2026-09-05 (usual 1% of cooked),2026-09-05,2026-09-26,0.74,5.23,0.0,29.0,True
+Kadhai soya,dinner,leftover_up,more left in the pot than usual since 2026-09-08 (usual 11% of cooked),2026-09-08,2026-09-29,2.84,15.62,0.0,30.0,True
+Plain curd,breakfast,leftover_up,more left in the pot than usual since 2026-09-08 (usual 5% of cooked),2026-09-08,2026-09-29,0.62,4.84,0.0,44.0,True
+Veg soya keema,lunch,leftover_up,more left in the pot than usual since 2026-09-14 (usual 43% of cooked),2026-09-14,2026-09-28,-0.79,0.97,3.45,24.0,True
+Macaroni,,high_bin_rate,about 33% of what is served ends up in the bin (other grain_dish dishes: 6%). Register-only estimate.,,,,,,,True
+Dal bukhara,,high_bin_rate,about 33% of what is served ends up in the bin (other dal_legume dishes: 10%). Register-only estimate.,,,,,,,True
+Ghiya kofta,,high_bin_rate,about 30% of what is served ends up in the bin (other sabzi dishes: 11%). Register-only estimate.,,,,,,,True
+Ajwaini paratha; Aloo bhaji,,inseparable,"always served together, so the register can't split their bin waste. Vision can.",,,,,,,True
+Aloo paratha; Atta bread,,inseparable,"always served together, so the register can't split their bin waste. Vision can.",,,,,,,True
+Aloo pyaz paratha; Bread pakoda,,inseparable,"always served together, so the register can't split their bin waste. Vision can.",,,,,,,True
+Bombay sandwich; Dal pyaz paratha; Whole fruit,,inseparable,"always served together, so the register can't split their bin waste. Vision can.",,,,,,,True
+Egg curry; Tandoori roti,,inseparable,"always served together, so the register can't split their bin waste. Vision can.",,,,,,,True
+Sambhar; Uttapam,,inseparable,"always served together, so the register can't split their bin waste. Vision can.",,,,,,,True
+Atta bread; Boiled egg; Cut fruit; Omelette; Veg upma,breakfast,taken_not_eaten,after-photos show a lot left on plates (mean level 2.4 of 3),,,,,,,True
+Banana; Bhurji; Boiled egg; Bread; Macaroni,breakfast,taken_not_eaten,after-photos show a lot left on plates (mean level 2.6 of 3),,,,,,,True
+Banana; Bhurji; Boiled egg; Bread; Peanut poha,breakfast,taken_not_eaten,after-photos show a lot left on plates (mean level 2.3 of 3),,,,,,,True
+Bhurji; Boiled egg; Bombay sandwich; Bread; Whole fruit,breakfast,taken_not_eaten,after-photos show a lot left on plates (mean level 2.1 of 3),,,,,,,True
+Bhurji; Boiled egg; Bread; Veg upma,breakfast,taken_not_eaten,after-photos show a lot left on plates (mean level 2.0 of 3),,,,,,,True
+Boiled egg; Bread; Bread pakoda; Omelette,breakfast,taken_not_eaten,after-photos show a lot left on plates (mean level 2.2 of 3),,,,,,,True
+Boiled egg; Bread; Cut fruit; Macaroni; Omelette,breakfast,taken_not_eaten,after-photos show a lot left on plates (mean level 2.7 of 3),,,,,,,True
